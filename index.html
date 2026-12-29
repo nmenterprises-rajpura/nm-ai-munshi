@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://ai.nmenterprisesindia.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0b7a71">
+<script>try{if(localStorage.getItem("nm-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <title>NM Enterprises — Websites & Naiyer AI Automation</title>
 <link rel="canonical" href="https://nmenterprisesindia.com/">
 <meta property="og:type" content="website">
@@ -367,7 +371,7 @@ body.menu-open #sidebar{transform:none}
 #ncChips button{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;color:var(--teal);font:inherit;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;cursor:pointer}
 #ncChips button:hover{border-color:var(--teal);background:var(--mint)}
 #ncForm{display:flex;gap:9px;padding:12px 14px 8px;background:var(--paper)}
-#ncInput{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:99px;padding:13px 17px;font:inherit;font-size:15px;background:#fff;color:var(--ink);outline:none}
+#ncInput{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:99px;padding:13px 17px;font:inherit;font-size:16px;background:#fff;color:var(--ink);outline:none}
 #ncInput:focus{border-color:var(--violet)}
 #ncSend{width:50px;height:50px;flex:0 0 50px;border:0;border-radius:50%;cursor:pointer;color:#fff;font-size:20px;background:linear-gradient(135deg,var(--coral),var(--violet));box-shadow:0 12px 26px rgba(109,93,246,.35)}
 .nc-note{padding:0 18px calc(12px + env(safe-area-inset-bottom));background:var(--paper);color:var(--mut2);font-size:11.5px;text-align:center;line-height:1.45}
@@ -796,9 +800,10 @@ html[data-theme="dark"] #ncInput{background:rgba(22,34,60,.8);color:var(--ink)}
 <input required name="phone" type="tel" maxlength="30" pattern="[+0-9 ()-]{7,20}" title="Valid phone / WhatsApp number" autocomplete="tel" placeholder="Phone / WhatsApp number" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
 <input name="business" maxlength="100" placeholder="Your business (gym, shop, salon…)" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
 <textarea name="message" rows="3" maxlength="2000" placeholder="What do you need?" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit"></textarea>
+<input name="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <button class="btn btn-main" type="submit" style="justify-content:center">Send — we will contact you</button>
 <p id="leadMsg" style="text-align:center;font-weight:700"></p></form>
-<script>(function(){var f=document.getElementById("leadForm");f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);var lead={name:d.get("name"),phone:d.get("phone"),business:d.get("business"),message:d.get("message")};var m=document.getElementById("leadMsg");m.textContent="Sending…";fetch("https://ai.nmenterprisesindia.com/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)}).then(function(r){if(!r.ok)throw new Error("x");m.textContent="Done ✓ NM Enterprises will contact you soon.";f.reset();}).catch(function(){window.location.href="mailto:info@nmenterprisesindia.com?subject="+encodeURIComponent("New enquiry from website")+"&body="+encodeURIComponent("Name: "+lead.name+"\nPhone: "+lead.phone+"\nBusiness: "+lead.business+"\nMessage: "+lead.message);m.textContent="Your email app is opening — just press send.";});});})();</script>
+<script>(function(){var f=document.getElementById("leadForm");var sending=false;f.addEventListener("submit",function(e){e.preventDefault();if(sending)return;sending=true;var btn=f.querySelector('button[type="submit"]');if(btn)btn.disabled=true;var d=new FormData(f);var lead={name:d.get("name"),phone:d.get("phone"),business:d.get("business"),message:d.get("message"),hp:d.get("hp")||""};var m=document.getElementById("leadMsg");m.textContent="Sending…";fetch("https://ai.nmenterprisesindia.com/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)}).then(function(r){if(!r.ok)throw new Error("x");m.textContent="Done ✓ NM Enterprises will contact you soon.";f.reset();}).catch(function(){sending=false;if(btn)btn.disabled=false;m.textContent="Could not send right now. Please email info@nmenterprisesindia.com or DM on Instagram @nm.enterprises.rajpura.";});});})();</script>
 </div></div></section>
 
 <footer><div class="wrap foot">
@@ -943,13 +948,16 @@ var saved="en";try{saved=localStorage.getItem("nm-lang")||"en"}catch(e){}
 if(saved!=="en")setLang(saved);
 
 /* catalogue cards (inside the website) */
+function escHtml(v){return String(v||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 $("#catGrid").innerHTML=MODELS.map(function(m){
+  var img=/^data:image\//.test(m.img||"")?m.img:"";
   var msg=encodeURIComponent("Hello NM Enterprises, I want wholesale price for: "+m.n+" ("+m.s+", "+m.w+").");
-  return '<article class="cat-card"><img src="'+m.img+'" alt="'+m.n+' steel almirah" loading="lazy">'
-  +'<div class="cat-body"><h4>'+m.n+'</h4><p>'+m.s+' · '+m.w+' · Powder-coated</p>'
+  return '<article class="cat-card"><img src="'+img+'" alt="'+escHtml(m.n)+' steel almirah" loading="lazy">'
+  +'<div class="cat-body"><h4>'+escHtml(m.n)+'</h4><p>'+escHtml(m.s)+' · '+escHtml(m.w)+' · Powder-coated</p>'
   +'<div class="cat-row"><span class="cat-price">Price on enquiry</span>'
-  +'<a class="cat-enq" target="_blank" rel="noopener" href="https://wa.me/919513021000?text='+msg+'">Enquire</a></div></div></article>';
+  +'<a class="cat-enq" href="#contact" data-enq="'+msg+'">Enquire</a></div></div></article>';
 }).join("");
+$$(".cat-enq").forEach(function(a){a.addEventListener("click",function(){var t=document.querySelector('#leadForm textarea[name="message"]');if(t&&!t.value){try{t.value=decodeURIComponent(a.dataset.enq||"")}catch(e){}}})});
 
 /* loader */
 var loader=$("#loader");
@@ -1093,7 +1101,7 @@ function naiyerAnswer(raw){
   var PRICE=["See pricing","#pricing"];
   var DM=["Instagram DM","https://www.instagram.com/nm.enterprises.rajpura/"];
   var MAIL=["Email NM Enterprises","mailto:info@nmenterprisesindia.com"];
-  var CAT=["Steel catalogue","https://tinyurl.com/nm-almirah-catalogue"];
+  var CAT=["Steel catalogue","#catalogue"];
   var NAIYER=["About Naiyer AI","#naiyer-ai"];
 
   if(has("how are you","how r u","how is it going","hows it going","how's it going","whats up","what's up","kaise ho","kaisa hai","kya haal","haal chaal","good afternoon")&&!has("price","gym","website","almirah","almari","demo","package","shop","retail","steel"))
@@ -1191,6 +1199,7 @@ function addLinks(links){
   if(!links||!links.length)return;
   var row=document.createElement("div");row.className="nc-links";
   links.forEach(function(l){
+    if(!/^(https:\/\/|mailto:|#)/.test(l[1]||""))return;
     var a=document.createElement("a");a.textContent=l[0];a.href=l[1];
     if(l[1].charAt(0)!=="#"){a.target="_blank";a.rel="noopener"}
     else{a.addEventListener("click",function(){toggle(false)})}
@@ -1198,14 +1207,16 @@ function addLinks(links){
   });
   msgs.appendChild(row);scrollDown();
 }
-var ncHistory=[];
+var ncHistory=[];var ncBusy=false;
+function pushHistory(u,a){ncHistory.push({role:"user",content:u},{role:"assistant",content:a});if(ncHistory.length>24)ncHistory=ncHistory.slice(-24)}
 function ask(text){
-  text=String(text||"").trim();if(!text)return;
+  text=String(text||"").trim();if(!text||ncBusy)return;ncBusy=true;
+  var sendBtn=document.getElementById("ncSend");if(sendBtn)sendBtn.disabled=true;
   addMsg(text,"user");
   var t=document.createElement("div");t.className="nc-msg nc-bot nc-typing";
   t.innerHTML="<i></i><i></i><i></i>";msgs.appendChild(t);scrollDown();
   var done=false;
-  function fallback(){if(done)return;done=true;t.remove();var r=naiyerAnswer(text);addMsg(r.text,"bot");addLinks(r.links);ncHistory.push({role:"user",content:text},{role:"assistant",content:r.text});}
+  function fallback(){if(done)return;done=true;ncBusy=false;if(sendBtn)sendBtn.disabled=false;t.remove();var r=naiyerAnswer(text);addMsg(r.text,"bot");addLinks(r.links);pushHistory(text,r.text);}
   var ctrl=("AbortController" in window)?new AbortController():null;
   var timer=setTimeout(function(){if(ctrl)ctrl.abort();fallback();},20000);
   fetch("https://ai.nmenterprisesindia.com/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:text,history:ncHistory.slice(-6)}),signal:ctrl?ctrl.signal:undefined})
@@ -1214,9 +1225,9 @@ function ask(text){
     if(done)return;
     var reply=(data&&data.reply)?String(data.reply).trim():"";
     if(!reply)throw new Error("empty");
-    done=true;clearTimeout(timer);t.remove();
+    done=true;ncBusy=false;if(sendBtn)sendBtn.disabled=false;clearTimeout(timer);t.remove();
     addMsg(reply,"bot");
-    ncHistory.push({role:"user",content:text},{role:"assistant",content:reply});
+    pushHistory(text,reply);
   })
   .catch(function(){clearTimeout(timer);fallback();});
 }
@@ -1228,7 +1239,7 @@ function toggle(open){
     if(!greeted){greeted=true;
       addMsg("Hello! I am Naiyer AI ✦\nAsk me anything about the gym system, website, package price, demo or steel almirahs. Clear price, no guess.","bot");
     }
-    setTimeout(function(){input.focus()},350);
+    if(window.matchMedia&&window.matchMedia("(pointer:fine)").matches)setTimeout(function(){input.focus()},350);
   }
 }
 btn.addEventListener("click",function(){toggle(panel.classList.contains("nc-hidden"))});
@@ -1242,7 +1253,10 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-naiyer-open]"),fun
   b.addEventListener("click",function(e){e.preventDefault();toggle(true)});
 });
 document.addEventListener("click",function(e){if(panel.classList.contains("nc-hidden"))return;if(panel.contains(e.target)||btn.contains(e.target))return;toggle(false);});
+var ncHumanBusy=false;
 document.getElementById("ncHuman").addEventListener("click",function(){
+  if(ncHumanBusy)return;ncHumanBusy=true;var hb=document.getElementById("ncHuman");hb.disabled=true;
+  setTimeout(function(){ncHumanBusy=false;hb.disabled=false},60000);
   addMsg("Connecting you to a real person from NM Enterprises…","bot");
   var convo=ncHistory.map(function(h){return (h.role==="user"?"Visitor: ":"Naiyer AI: ")+h.content}).join("\n");
   fetch("https://ai.nmenterprisesindia.com/talk",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({conversation:convo})})
@@ -1254,5 +1268,5 @@ window.NaiyerAIChat={ask:ask,open:function(){toggle(true)},answer:naiyerAnswer};
 })();
 </script>
 
-<script>(function(){var b=document.getElementById("themeBtn");function set(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="dark"?"☀️":"🌙";try{localStorage.setItem("nm-theme",t)}catch(e){}}var saved="light";try{saved=localStorage.getItem("nm-theme")||"light"}catch(e){}set(saved);b.addEventListener("click",function(){set(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark")});})();</script>
+<script>(function(){var b=document.getElementById("themeBtn");function set(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="dark"?"☀️":"🌙";try{localStorage.setItem("nm-theme",t)}catch(e){}}var saved="light";try{saved=localStorage.getItem("nm-theme")==="dark"?"dark":"light"}catch(e){}set(saved);b.addEventListener("click",function(){set(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark")});})();</script>
 </body></html>
