@@ -1039,7 +1039,7 @@ function naiyerAnswer(raw){
   var q=" "+String(raw||"").toLowerCase().replace(/[?.,!]/g," ")+" ";
   var hinglish=/[\u0900-\u097F]/.test(q)||/\b(kya|kitna|kitne|kitni|hai|hain|mujhe|chahiye|batao|btao|kaise|kab|kahan|kha|almari|dukan|wala|wali|karna|hoga|milega|lagega|nahi|aata|dusre|saal|ka|ki|ke|mera|meri|price kya|rate kya)\b/.test(q);
   function has(){for(var i=0;i<arguments.length;i++){if(q.indexOf(arguments[i])>-1)return true}return false}
-  function ans(en,hi,links){return{text:hinglish?hi:en,links:links||[]}}
+  function ans(en,hi,links){return{text:en,links:links||[]}}
   var DEMO=["See 2-minute demo","https://nmenterprises-rajpura.github.io/nm-gym-demo/"];
   var APP=["Start Free gym app","https://ironvault.nmenterprisessteel.workers.dev/"];
   var PRICE=["See pricing","#pricing"];
