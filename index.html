@@ -374,6 +374,15 @@ body.menu-open #sidebar{transform:none}
 @media(max-width:640px){#naiyerChatBtn{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:8px 15px 8px 8px;font-size:14px}#naiyerChat{right:12px;left:12px;width:auto;bottom:calc(78px + env(safe-area-inset-bottom));height:min(640px,calc(100dvh - 96px))}}
 @media(prefers-reduced-motion:reduce){#naiyerChat,#naiyerChatBtn,.nc-msg{transition:none;animation:none}.nc-typing i{animation:none}}
 
+
+/* liquid glass chat */
+#naiyerChat{background:rgba(255,255,255,.55);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.65);box-shadow:0 34px 80px rgba(22,35,63,.28),inset 0 1px 0 rgba(255,255,255,.8)}
+.nc-head{background:linear-gradient(135deg,rgba(109,93,246,.82),rgba(11,122,116,.82));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+#ncMsgs{background:radial-gradient(320px 200px at 100% 0%,rgba(233,229,255,.55),transparent 65%),radial-gradient(300px 200px at 0% 100%,rgba(220,245,232,.55),transparent 65%),rgba(255,255,255,.25)}
+.nc-bot{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7)}
+#ncChips,#ncForm,.nc-note{background:rgba(255,255,255,.35);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+#ncInput{background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.8)}
+#naiyerChatBtn{background:linear-gradient(135deg,rgba(109,93,246,.85),rgba(11,122,116,.85));backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.55)}
 </style></head>
 <body>
 <div id="progress"></div>
@@ -785,7 +794,7 @@ body.menu-open #sidebar{transform:none}
 <!-- Naiyer AI chat -->
 <button id="naiyerChatBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="naiyerChat"><span class="nc-orb">✦<span class="nc-dot"></span></span>Ask Naiyer AI</button>
 <section id="naiyerChat" class="nc-hidden" role="dialog" aria-label="Naiyer AI chat" aria-hidden="true">
-  <div class="nc-head"><span class="nc-orb">✦</span><span><b>Naiyer AI</b><small>● NM Enterprises assistant · answers from this website</small></span><button class="nc-close" id="ncClose" type="button" aria-label="Close Naiyer AI chat">×</button></div>
+  <div class="nc-head"><span class="nc-orb">✦</span><span><b>Naiyer AI</b><small>● Online · NM Enterprises assistant</small></span><button class="nc-close" id="ncClose" type="button" aria-label="Close Naiyer AI chat">×</button></div>
   <div id="ncMsgs" aria-live="polite"></div>
   <div id="ncChips">
     <button type="button">Gym system price?</button>
@@ -796,7 +805,7 @@ body.menu-open #sidebar{transform:none}
     <button type="button">How do I start?</button>
   </div>
   <form id="ncForm"><input id="ncInput" type="text" autocomplete="off" placeholder="Ask Naiyer AI anything…" aria-label="Ask Naiyer AI"><button id="ncSend" type="submit" aria-label="Send message">➤</button></form>
-  <p class="nc-note">Naiyer AI answers from this website's information. Final price and quote are always confirmed by NM Enterprises in writing.</p>
+  <button id="ncHuman" type="button" style="margin:2px 14px 8px;border:1.5px solid var(--teal);background:var(--mint);color:var(--teal);font:inherit;font-weight:850;font-size:14px;padding:11px;border-radius:14px;cursor:pointer">Talk to a real person</button><p class="nc-note">Naiyer AI answers from this website's information. Final price and quote are always confirmed by NM Enterprises in writing.</p>
 </section>
 
 
@@ -1168,14 +1177,26 @@ function addLinks(links){
   });
   msgs.appendChild(row);scrollDown();
 }
+var ncHistory=[];
 function ask(text){
   text=String(text||"").trim();if(!text)return;
   addMsg(text,"user");
   var t=document.createElement("div");t.className="nc-msg nc-bot nc-typing";
   t.innerHTML="<i></i><i></i><i></i>";msgs.appendChild(t);scrollDown();
-  setTimeout(function(){
-    t.remove();var r=naiyerAnswer(text);addMsg(r.text,"bot");addLinks(r.links);
-  },480);
+  var done=false;
+  function fallback(){if(done)return;done=true;t.remove();var r=naiyerAnswer(text);addMsg(r.text,"bot");addLinks(r.links);ncHistory.push({role:"user",content:text},{role:"assistant",content:r.text});}
+  var ctrl=("AbortController" in window)?new AbortController():null;
+  var timer=setTimeout(function(){if(ctrl)ctrl.abort();fallback();},20000);
+  fetch("https://ai.nmenterprisesindia.com/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:text,history:ncHistory.slice(-6)}),signal:ctrl?ctrl.signal:undefined})
+  .then(function(res){if(!res.ok)throw new Error("ai");return res.json();})
+  .then(function(data){
+    if(done)return;done=true;clearTimeout(timer);t.remove();
+    var reply=(data&&data.reply)?String(data.reply).trim():"";
+    if(!reply)throw new Error("empty");
+    addMsg(reply,"bot");
+    ncHistory.push({role:"user",content:text},{role:"assistant",content:reply});
+  })
+  .catch(function(){clearTimeout(timer);fallback();});
 }
 function toggle(open){
   panel.classList.toggle("nc-hidden",!open);
@@ -1183,7 +1204,7 @@ function toggle(open){
   btn.setAttribute("aria-expanded",open?"true":"false");
   if(open){
     if(!greeted){greeted=true;
-      addMsg("Hello! I am Naiyer AI ✦\nAsk me anything about the gym system, website, package price, demo or steel almirahs. I answer from this website — clear price, no guess.","bot");
+      addMsg("Hello! I am Naiyer AI ✦\nAsk me anything about the gym system, website, package price, demo or steel almirahs. Clear price, no guess.","bot");
     }
     setTimeout(function(){input.focus()},350);
   }
@@ -1197,6 +1218,15 @@ Array.prototype.forEach.call(document.querySelectorAll("#ncChips button"),functi
 });
 Array.prototype.forEach.call(document.querySelectorAll("[data-naiyer-open]"),function(b){
   b.addEventListener("click",function(e){e.preventDefault();toggle(true)});
+});
+document.addEventListener("click",function(e){if(panel.classList.contains("nc-hidden"))return;if(panel.contains(e.target)||btn.contains(e.target))return;toggle(false);});
+document.getElementById("ncHuman").addEventListener("click",function(){
+  addMsg("Connecting you to a real person from NM Enterprises…","bot");
+  var convo=ncHistory.map(function(h){return (h.role==="user"?"Visitor: ":"Naiyer AI: ")+h.content}).join("\n");
+  fetch("https://ai.nmenterprisesindia.com/talk",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({conversation:convo})})
+  .then(function(r){if(!r.ok)throw new Error("x");return r.json();})
+  .then(function(){addMsg("Done. NM Enterprises has been informed that you are waiting. Please also drop your phone number here, or email contact@nmenterprisesindia.com — reply will come soon.","bot");})
+  .catch(function(){addMsg("Please tap below to email us directly — we will reply soon.","bot");addLinks([["Email NM Enterprises","mailto:contact@nmenterprisesindia.com?subject="+encodeURIComponent("Person waiting on website chat")+"&body="+encodeURIComponent("Hello NM Enterprises, I was chatting with Naiyer AI on your website and want to talk to a real person.\n\n"+convo)]]);});
 });
 window.NaiyerAIChat={ask:ask,open:function(){toggle(true)},answer:naiyerAnswer};
 })();
