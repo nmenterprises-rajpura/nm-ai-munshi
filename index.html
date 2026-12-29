@@ -792,10 +792,10 @@ html[data-theme="dark"] #ncInput{background:rgba(22,34,60,.8);color:var(--ink)}
 <a class="btn btn-white" style="width:auto;padding:14px 24px" href="https://www.instagram.com/nm.enterprises.rajpura/" target="_blank" rel="noopener" data-i18n="get_quote">Get quote</a>
 <a class="btn btn-white" style="width:auto;padding:14px 24px" href="mailto:contact@nmenterprisesindia.com" data-i18n="cta_b2">Email us</a>
 </div><form id="leadForm" style="max-width:520px;margin:26px auto 0;display:grid;gap:10px;position:relative;text-align:left">
-<input required name="name" placeholder="Your name" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
-<input required name="phone" type="tel" placeholder="Phone / WhatsApp number" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
-<input name="business" placeholder="Your business (gym, shop, salon…)" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
-<textarea name="message" rows="3" placeholder="What do you need?" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit"></textarea>
+<input required name="name" maxlength="100" autocomplete="name" placeholder="Your name" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
+<input required name="phone" type="tel" maxlength="30" pattern="[+0-9 ()-]{7,20}" title="Valid phone / WhatsApp number" autocomplete="tel" placeholder="Phone / WhatsApp number" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
+<input name="business" maxlength="100" placeholder="Your business (gym, shop, salon…)" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
+<textarea name="message" rows="3" maxlength="2000" placeholder="What do you need?" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit"></textarea>
 <button class="btn btn-main" type="submit" style="justify-content:center">Send — we will contact you</button>
 <p id="leadMsg" style="text-align:center;font-weight:700"></p></form>
 <script>(function(){var f=document.getElementById("leadForm");f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);var lead={name:d.get("name"),phone:d.get("phone"),business:d.get("business"),message:d.get("message")};var m=document.getElementById("leadMsg");m.textContent="Sending…";fetch("https://ai.nmenterprisesindia.com/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)}).then(function(r){if(!r.ok)throw new Error("x");m.textContent="Done ✓ NM Enterprises will contact you soon.";f.reset();}).catch(function(){window.location.href="mailto:info@nmenterprisesindia.com?subject="+encodeURIComponent("New enquiry from website")+"&body="+encodeURIComponent("Name: "+lead.name+"\nPhone: "+lead.phone+"\nBusiness: "+lead.business+"\nMessage: "+lead.message);m.textContent="Your email app is opening — just press send.";});});})();</script>
@@ -822,7 +822,7 @@ html[data-theme="dark"] #ncInput{background:rgba(22,34,60,.8);color:var(--ink)}
     <button type="button">Is WhatsApp automatic?</button>
     <button type="button">How do I start?</button>
   </div>
-  <form id="ncForm"><input id="ncInput" type="text" autocomplete="off" placeholder="Ask Naiyer AI anything…" aria-label="Ask Naiyer AI"><button id="ncSend" type="submit" aria-label="Send message">➤</button></form>
+  <form id="ncForm"><input id="ncInput" type="text" maxlength="1000" autocomplete="off" placeholder="Ask Naiyer AI anything…" aria-label="Ask Naiyer AI"><button id="ncSend" type="submit" aria-label="Send message">➤</button></form>
   <button id="ncHuman" type="button" style="margin:2px 14px 8px;border:1.5px solid var(--teal);background:var(--mint);color:var(--teal);font:inherit;font-weight:850;font-size:14px;padding:11px;border-radius:14px;cursor:pointer">Talk to a real person</button><p class="nc-note">Naiyer AI answers from this website's information. Final price and quote are always confirmed by NM Enterprises in writing.</p>
 </section>
 
@@ -1096,6 +1096,9 @@ function naiyerAnswer(raw){
   var CAT=["Steel catalogue","https://tinyurl.com/nm-almirah-catalogue"];
   var NAIYER=["About Naiyer AI","#naiyer-ai"];
 
+  if(has("how are you","how r u","how is it going","hows it going","how's it going","whats up","what's up","kaise ho","kaisa hai","kya haal","haal chaal","good afternoon")&&!has("price","gym","website","almirah","almari","demo","package","shop","retail","steel"))
+    return ans("I'm doing great, thank you for asking! I'm Naiyer AI from NM Enterprises, ready to help. How can I help you today — gym system, shop system, website, package price, demo, or steel almirahs?",
+      "Main bilkul badhiya hu, poochhne ke liye shukriya! Main Naiyer AI hu, NM Enterprises se, madad ke liye taiyaar. Aaj main aapki kya madad karu — gym system, dukaan system, website, package price, demo, ya steel almirah?",[]);
   if(has("almirah","almari","steel","catalogue","catalog"))
     return ans("Steel almirahs are wholesale, price on enquiry — because the final bill is exact scale weight × the daily steel rate. Terms on this website: 50% advance, 50% at dispatch, GST invoice, all-India dispatch with transport extra. I will not guess today's rate; ask on DM/email for today's rate.",
       "Steel almirah wholesale hai, price enquiry par milega — kyunki final bill exact scale weight × daily steel rate hota hai. Website ke hisaab se 50% advance, 50% dispatch par, GST invoice, all-India dispatch aur transport extra. Aaj ka rate main guess nahi karunga; DM/email par poochho, wahi sahi rate milega.",[CAT,DM,MAIL]);
@@ -1165,9 +1168,9 @@ function naiyerAnswer(raw){
   if(has(" price"," rate","cost","kitna","kitne","charges","charge","₹","rs"))
     return ans("Clear prices: Gym app Free ₹0 always, Basic ₹299, Pro ₹599, Premium ₹999/month. Website ₹4,999 / ₹9,999 / ₹19,999. Complete package (website + system) ₹7,999 or ₹15,999 first year. Custom system by quote. Steel almirah price on enquiry (daily rate × exact weight). Which business do you run? Ask me that and I will give the exact one.",
       "Saaf price ye hai: Gym app Free ₹0 hamesha, Basic ₹299, Pro ₹599, Premium ₹999/month. Website ₹4,999 / ₹9,999 / ₹19,999. Complete package (website + system) ₹7,999 ya ₹15,999 first year. Custom system quote par. Steel almirah price enquiry par (daily rate × exact weight). Aap kya chalate ho? Wo batao, exact price dunga.",[PRICE,DEMO]);
-  if(has("hello","hi ","hey","namaste","sat sri","good morning","good evening"))
-    return ans("Hello! I am Naiyer AI from NM Enterprises. Ask me about gym system, website, package price, demo, or steel almirahs — or tap a question below.",
-      "Namaste! Main Naiyer AI hu, NM Enterprises se. Gym system, website, package price, demo ya steel almirah — kuch bhi poochho, ya neeche wala sawal tap karo.",[]);
+  if(has("hello","hi ","hey","namaste","sat sri","good morning","good afternoon","good evening"))
+    return ans("Hello! Great to see you. I am Naiyer AI from NM Enterprises — how can I help you today? Ask me about gym system, website, package price, demo, or steel almirahs — or tap a question below.",
+      "Namaste! Aapse milkar khushi hui. Main Naiyer AI hu, NM Enterprises se — aaj main aapki kya madad karu? Gym system, website, package price, demo ya steel almirah — kuch bhi poochho, ya neeche wala sawal tap karo.",[]);
   if(has("thank","dhanyavad","shukriya","thik hai","theek hai"," ok "," okay"))
     return ans("You are welcome. Whenever you are ready, see the demo first and then decide — no pressure.",
       "Koi baat nahi. Jab ready ho, pehle demo dekho phir decide karo — koi pressure nahi.",[DEMO]);
@@ -1208,9 +1211,10 @@ function ask(text){
   fetch("https://ai.nmenterprisesindia.com/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:text,history:ncHistory.slice(-6)}),signal:ctrl?ctrl.signal:undefined})
   .then(function(res){if(!res.ok)throw new Error("ai");return res.json();})
   .then(function(data){
-    if(done)return;done=true;clearTimeout(timer);t.remove();
+    if(done)return;
     var reply=(data&&data.reply)?String(data.reply).trim():"";
     if(!reply)throw new Error("empty");
+    done=true;clearTimeout(timer);t.remove();
     addMsg(reply,"bot");
     ncHistory.push({role:"user",content:text},{role:"assistant",content:reply});
   })
