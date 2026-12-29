@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://nmenterprises-rajpura.github.io/nm-ai-munshi/sitemap.xml
+Sitemap: https://nmenterprisesindia.com/sitemap.xml
