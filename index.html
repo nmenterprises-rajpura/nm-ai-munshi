@@ -376,13 +376,24 @@ body.menu-open #sidebar{transform:none}
 
 
 /* liquid glass chat */
-#naiyerChat{background:rgba(255,255,255,.55);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.65);box-shadow:0 34px 80px rgba(22,35,63,.28),inset 0 1px 0 rgba(255,255,255,.8)}
+#naiyerChat{padding:0;background:rgba(255,255,255,.55);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.65);box-shadow:0 34px 80px rgba(22,35,63,.28),inset 0 1px 0 rgba(255,255,255,.8)}
 .nc-head{background:linear-gradient(135deg,rgba(109,93,246,.82),rgba(11,122,116,.82));backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
 #ncMsgs{background:radial-gradient(320px 200px at 100% 0%,rgba(233,229,255,.55),transparent 65%),radial-gradient(300px 200px at 0% 100%,rgba(220,245,232,.55),transparent 65%),rgba(255,255,255,.25)}
 .nc-bot{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7)}
 #ncChips,#ncForm,.nc-note{background:rgba(255,255,255,.35);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 #ncInput{background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.8)}
 #naiyerChatBtn{background:linear-gradient(135deg,rgba(109,93,246,.85),rgba(11,122,116,.85));backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.55)}
+
+/* dark mode + more liquid glass */
+*{transition:background-color .6s ease,color .6s ease,border-color .6s ease}
+html[data-theme="dark"]{--bg:#0b1220;--paper:#111a2e;--card:#16223c;--ink:#eef2ff;--mut:#a9b6cc;--mut2:#7e8da8;--line:#243355;--mint:#123b36;--peach:#3d2620;--lav:#2a2450}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .nc-bot{background:rgba(22,34,60,.72);color:var(--ink)}
+html[data-theme="dark"] #naiyerChat{background:rgba(17,26,46,.55)}
+html[data-theme="dark"] #ncInput{background:rgba(22,34,60,.8);color:var(--ink)}
+#themeBtn{position:fixed;right:18px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:240;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.6);cursor:pointer;font-size:20px;background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);box-shadow:0 14px 34px rgba(22,35,63,.25);transition:transform .45s var(--spring)}
+#themeBtn:hover{transform:scale(1.08) rotate(12deg)}
+@media(max-width:640px){#themeBtn{right:12px;bottom:calc(78px + env(safe-area-inset-bottom))}}
 </style></head>
 <body>
 <div id="progress"></div>
@@ -792,7 +803,7 @@ body.menu-open #sidebar{transform:none}
 </main>
 
 <!-- Naiyer AI chat -->
-<button id="naiyerChatBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="naiyerChat"><span class="nc-orb">✦<span class="nc-dot"></span></span>Ask Naiyer AI</button>
+<button id="themeBtn" type="button" aria-label="Dark mode">🌙</button><button id="naiyerChatBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="naiyerChat"><span class="nc-orb">✦<span class="nc-dot"></span></span>Ask Naiyer AI</button>
 <section id="naiyerChat" class="nc-hidden" role="dialog" aria-label="Naiyer AI chat" aria-hidden="true">
   <div class="nc-head"><span class="nc-orb">✦</span><span><b>Naiyer AI</b><small>● Online · NM Enterprises assistant</small></span><button class="nc-close" id="ncClose" type="button" aria-label="Close Naiyer AI chat">×</button></div>
   <div id="ncMsgs" aria-live="polite"></div>
@@ -1232,4 +1243,5 @@ window.NaiyerAIChat={ask:ask,open:function(){toggle(true)},answer:naiyerAnswer};
 })();
 </script>
 
+<script>(function(){var b=document.getElementById("themeBtn");function set(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="dark"?"☀️":"🌙";try{localStorage.setItem("nm-theme",t)}catch(e){}}var saved="light";try{saved=localStorage.getItem("nm-theme")||"light"}catch(e){}set(saved);b.addEventListener("click",function(){set(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark")});})();</script>
 </body></html>
