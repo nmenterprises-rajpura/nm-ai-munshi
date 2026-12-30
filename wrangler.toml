@@ -1,0 +1,20 @@
+name = "naiyer-ai"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nm-admin-db"
+database_id = "c8c175e6-0d32-4ea4-9b6b-51b5a61a8b21"
+
+
+
+
+
+
+
+
