@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://ai.nmenterprisesindia.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://ai.nmenterprisesindia.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0b7a71">
 <script>try{if(localStorage.getItem("nm-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
@@ -25,7 +25,7 @@
 --sun:#ffc53d;--mint:#dff3ec;--peach:#ffe7dc;--lav:#e9e5ff;--side:272px;
 --spring:cubic-bezier(.22,1.36,.36,1);--ease:cubic-bezier(.22,1,.36,1)}
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth}
+html{scroll-behavior:auto}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden;line-height:1.55}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .serif{font-family:Georgia,serif;font-style:italic;font-weight:500}
@@ -398,6 +398,29 @@ html[data-theme="dark"] #ncInput{background:rgba(22,34,60,.8);color:var(--ink)}
 #themeBtn{position:fixed;right:18px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:240;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.6);cursor:pointer;font-size:20px;background:rgba(255,255,255,.55);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);box-shadow:0 14px 34px rgba(22,35,63,.25);transition:transform .45s var(--spring)}
 #themeBtn:hover{transform:scale(1.08) rotate(12deg)}
 @media(max-width:640px){#themeBtn{right:12px;bottom:calc(78px + env(safe-area-inset-bottom))}}
+:root{--nm-accent:#6d5cff}
+/* NM premium micro-interactions (2026-12-30 design reels, own code, no library):
+   animated theme switch, press feedback, focus/input feedback, skeleton,
+   empty-state fade, contained overscroll. Swipe/hold destructive actions
+   deliberately NOT added (accidental delete/payment risk on phone). */
+html{scroll-behavior:auto}
+body,.card,section,header,nav,button,input,select,textarea{transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .25s ease}
+button,a,[role=button]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{transition:transform .12s ease,box-shadow .2s ease,background-color .2s ease,opacity .2s ease}
+button:active{transform:scale(.97)}
+@media(hover:hover){button:hover{transform:translateY(-1px)} .card:hover{transform:translateY(-2px)}}
+.card{transition:transform .25s ease,box-shadow .25s ease,background-color .35s ease}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--nm-accent,#6d5cff);outline-offset:2px}
+input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease,background-color .35s ease}
+input:user-invalid,select:user-invalid,textarea:user-invalid{border-color:#e5484d!important;box-shadow:0 0 0 3px rgba(229,72,77,.18)}
+input:user-valid{border-color:#2fb67c}
+.nm-skeleton{position:relative;overflow:hidden;background:rgba(140,150,170,.18);border-radius:14px;min-height:18px;color:transparent!important}
+.nm-skeleton::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.45) 50%,transparent 80%);animation:nmShimmer 1.2s infinite;transform:translateX(-100%)}
+@keyframes nmShimmer{to{transform:translateX(100%)}}
+.nm-empty{animation:nmFadeUp .35s ease both}
+@keyframes nmFadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#drawer,#side,.sheet,#aiPanel,#naiyerChat{overscroll-behavior:contain}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style><meta name="google-site-verification" content="CLtPuSvwhwKitnUdQc34QOW-z6y5ifyMb-l5YTKANnk" /></head>
 <body>
 <div id="progress"></div>
@@ -944,7 +967,7 @@ function setLang(lang){
   setTimeout(function(){placePill($("#tabPill"),$(".tab.active"));placePill($("#pricePill"),$(".ptab.active"))},60);
 }
 $$("[data-lang]").forEach(function(s){s.addEventListener("change",function(){setLang(s.value)})});
-var saved="en";try{saved=localStorage.getItem("nm-lang")||"en"}catch(e){}
+var saved="en";try{saved=localStorage.getItem("nm-lang")||"en";if(["en","hi","pa"].indexOf(saved)<0)saved="en"}catch(e){}
 if(saved!=="en")setLang(saved);
 
 /* catalogue cards (inside the website) */
