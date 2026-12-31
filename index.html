@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WbW1VIXYaAnrKhsbpNy2omtmgIqTvamRngxzk58iSCA=' 'sha256-v++4edmwi/CUxYdUb0dLnvDOLGkQjUtIKJfxM169hUg=' 'sha256-6/5r+5RH2lr/12peKqMwNsUzgaLzModyU4Zwx2SAHiM=' 'sha256-4lEOenMOSfTp2BSZrvnzmbucQHK+Sjn1a6EQHVyTZRk=' 'sha256-HyO2ukhffeTvyQGBnku2GeYNR0p3D57wvV7clbMCGPA='; script-src-attr 'none'; style-src 'self' 'sha256-nEYvUNBtbHYH/sVVDcfmo8N9YQTQzXc9/5Y/BdsIvyE='; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://ai.nmenterprisesindia.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WbW1VIXYaAnrKhsbpNy2omtmgIqTvamRngxzk58iSCA=' 'sha256-FaODGQa+fQQEg5nHQ98wto0kTYNnqcRX0QSqNlmnLmQ=' 'sha256-6/5r+5RH2lr/12peKqMwNsUzgaLzModyU4Zwx2SAHiM=' 'sha256-4lEOenMOSfTp2BSZrvnzmbucQHK+Sjn1a6EQHVyTZRk=' 'sha256-iOzofvWsC2G+dS3BLdYTJsdxUlkAEfm58T+XzV7E6OQ=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-LOFqYeqSFcJX5DXETkVp6ZM8LoSO/m6mCm2tWHwKl7o='; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0b7a71">
 <script>try{if(localStorage.getItem("nm-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
@@ -423,7 +423,7 @@ input:user-valid{border-color:#2fb67c}
 .nm-empty{animation:nmFadeUp .35s ease both}
 @keyframes nmFadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 #drawer,#side,.sheet,#aiPanel,#naiyerChat{overscroll-behavior:contain}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 /* NM animation pack (2026-12-31) — own code, no library/copy.
    Animated numbers, AI input, status pill, glass dock, accordion,
@@ -597,6 +597,72 @@ main{touch-action:pan-y}
 body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(38% 32% at 18% 12%,rgba(14,124,114,.20),transparent 70%),radial-gradient(34% 30% at 85% 18%,rgba(124,92,255,.18),transparent 70%),radial-gradient(36% 34% at 55% 92%,rgba(245,158,11,.16),transparent 70%);animation:nmAurora 16s ease-in-out infinite alternate}
 @keyframes nmAurora{from{transform:translate(-2%,-1%) rotate(0deg) scale(1)}to{transform:translate(2%,2%) rotate(4deg) scale(1.08)}}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}.nm-cursor{display:none}}
+:root{--bg:#f6f3ec;--paper:#fffdf7;--card:#ffffff;--ink:#14233c;--mut:#5b6a80;--line:#e7e1d3;--teal:#0c7a68;--teal2:#0f9680;--coral:#df684c;--coral2:#eda07e;--violet:#6558d3;--violet2:#8f83e8;--sun:#e3ac3f;--mint:#e1efe7;--peach:#f7e8dc;--lav:#eae7f8}
+html[data-theme="dark"]{--bg:#0a1120;--paper:#101a2e;--card:#152238;--ink:#eef1f8;--mut:#a7b3c8;--line:#223252;--mint:#11322c;--peach:#38241d;--lav:#232046}
+
+/* NM smooth premium v5 — refined palette + spring physics */
+:root{--nm-gold:#d9a441;--nm-spring-soft:cubic-bezier(.22,1.18,.36,1);--nm-spring-pop:cubic-bezier(.34,1.56,.64,1);--nm-ease-expo:cubic-bezier(.16,1,.3,1)}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:rgba(217,164,65,.38)}
+button,a,.card,.stat,.choice,.chip,.pill,input,select,textarea{transition:transform .5s var(--nm-spring-soft),box-shadow .55s var(--nm-ease-expo),background-color .35s ease,color .35s ease,border-color .35s ease}
+button:active{transform:scale(.965);transition-duration:.16s}
+.card,.stat{box-shadow:0 1px 2px rgba(13,26,43,.05),0 14px 34px -18px rgba(13,26,43,.22)}
+@media(hover:hover){.card:hover,.stat:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(13,26,43,.06),0 24px 44px -20px rgba(13,26,43,.32)}}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 4px rgba(217,164,65,.22);border-color:var(--nm-gold)!important}
+:focus-visible{outline:2px solid var(--nm-gold);outline-offset:2px}
+#drawer,#sidebar,.drawer,.sidebar{transition:transform .62s var(--nm-spring-soft)!important}
+.bottomNav,#bottomnav{transition:transform .62s var(--nm-spring-soft),opacity .45s ease}
+body::before{opacity:.48;animation-duration:28s}
+#loader,#splash{background:linear-gradient(135deg,#08131f,#0c2a30 45%,#0a3a31 78%,#7c5a1e)!important;background-size:220% 220%!important;animation-duration:7.5s!important}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:rgba(110,122,142,.5);border-radius:99px;border:3px solid transparent;background-clip:content-box}::-webkit-scrollbar-track{background:transparent}
+@media(prefers-reduced-motion:reduce){button,a,.card,.stat,input,select,textarea{transition:none}}
+
+
+/* ===== visual hierarchy 2026-12-31: left-aligned, flat colour, restrained radius ===== */
+:root{--r-sm:10px;--r-md:14px;--r-lg:18px;--kb:0px;--vvh:100dvh}
+body{text-align:left}
+section{padding:72px 0}
+h1{max-width:16ch}h2{max-width:24ch;margin-bottom:12px}h3{max-width:32ch;line-height:1.25}
+.lead,.sec-lead{max-width:62ch;text-align:left}
+p,li{text-wrap:pretty}
+#home{background:var(--paper)}
+#progress{background:var(--teal)}
+.logo-mark,.side-card,.dash-main,.btn-teal,#tabPill,#pricePill{background:var(--teal)}
+.btn-main{background:#d94f30}.btn-main:hover{background:#c74528}
+.btn{border-radius:12px;min-height:48px}
+.btn:active,.tab:active,.ptab:active{transform:scale(.97)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+.tabs{border-radius:var(--r-md);padding:4px}.tab,.ptab{border-radius:var(--r-sm);min-height:44px}
+.dash,.panel,#catalogue,.cta-box,.year-box{border-radius:var(--r-lg)}
+.work-card,.step,.price-card,.legal-card,.cat-card,.float-card,.approve-box,.custom-box{border-radius:var(--r-md)}
+.panel-visual,.dash-main,.year-step,.mini,.chart{border-radius:var(--r-sm)}
+.year-box,.cta-box{background:#16233f;color:#fff}
+.bottomNav,#bottomnav{background:#16233f!important;border-radius:16px!important}
+#loader,#splash{background:#0b3b36!important}
+.cta-box{text-align:center;padding:52px 36px}
+.cta-box h2,.cta-box .lead{margin-inline:auto}
+.side-foot,.side-legal,.nc-note{text-align:left}
+#leadMsg{text-align:left!important}
+input,select,textarea{border-radius:var(--r-sm)!important;font-size:16px;scroll-margin-block:120px}
+#ncInput{border-radius:12px!important}
+#naiyerChat{border-radius:var(--r-lg)}
+#naiyerChatBtn{background:var(--teal);border-radius:14px;bottom:calc(18px + var(--kb) + env(safe-area-inset-bottom));transition:bottom .25s ease,transform .2s ease}
+#naiyerChatBtn:active{transform:scale(.96)}
+#ncForm{position:sticky;bottom:0;padding-bottom:calc(10px + env(safe-area-inset-bottom));z-index:2}
+body.kb-open #naiyerChat{height:calc(var(--vvh) - 16px);bottom:8px}
+body.kb-open #leadForm button[type="submit"],body.kb-open #leadForm .btn{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:3}
+.ic,.fic{width:20px;height:20px;font-size:16px;line-height:1;display:inline-grid;place-items:center;flex:none}
+.float-card .fic{width:38px;height:38px;border-radius:var(--r-sm)}
+svg{stroke-width:1.8}
+.cat-card img{aspect-ratio:4/3;height:auto;object-fit:cover}
+.work-card img,.panel-visual img{aspect-ratio:16/10;width:100%;object-fit:cover;border-radius:var(--r-sm)}
+.logo-img{aspect-ratio:1}
+.cards,.steps,.price-cards{gap:16px;margin-top:28px}
+.work-card,.step,.price-card{padding:24px}
+.panel{padding:36px;gap:36px}
+@media(max-width:720px){section{padding:52px 0}.cta-box{padding:40px 20px}.panel{padding:24px;gap:24px}
+#naiyerChatBtn{bottom:calc(12px + var(--kb) + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){#naiyerChatBtn{transition:none}}
 </style><meta name="google-site-verification" content="CLtPuSvwhwKitnUdQc34QOW-z6y5ifyMb-l5YTKANnk" /></head>
 <body>
 <div id="progress"></div>
@@ -1011,10 +1077,10 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 <input name="business" maxlength="100" placeholder="Your business (gym, shop, salon…)" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit">
 <textarea name="message" rows="3" maxlength="2000" placeholder="What do you need?" style="padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.6);background:rgba(255,255,255,.75);font:inherit"></textarea>
 <label style="display:flex;gap:8px;align-items:flex-start;font-size:14px"><input required type="checkbox" name="consent" style="width:auto;margin-top:3px"><span>I am 18 or older and I agree that NM Enterprises may contact me about this enquiry. See <a href="#privacy">Privacy Policy</a>.</span></label>
-<input name="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<div id="turnstileBox" style="margin:4px 0"></div><input name="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <button class="btn btn-main" type="submit" style="justify-content:center">Send — we will contact you</button>
 <p id="leadMsg" style="text-align:center;font-weight:700"></p></form>
-<script>(function(){var f=document.getElementById("leadForm");var sending=false;f.addEventListener("submit",function(e){e.preventDefault();if(sending)return;sending=true;var btn=f.querySelector('button[type="submit"]');if(btn)btn.disabled=true;var d=new FormData(f);var lead={name:d.get("name"),phone:d.get("phone"),business:d.get("business"),message:d.get("message"),consent:d.get("consent")==="on",age_confirmed:d.get("consent")==="on",hp:d.get("hp")||""};var m=document.getElementById("leadMsg");m.textContent="Sending…";fetch("https://ai.nmenterprisesindia.com/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)}).then(function(r){if(!r.ok)throw new Error("x");m.textContent="Done ✓ NM Enterprises will contact you soon.";f.reset();}).catch(function(){sending=false;if(btn)btn.disabled=false;m.textContent="Could not send right now. Please email info@nmenterprisesindia.com or DM on Instagram @nm.enterprises.rajpura.";});});})();</script>
+<script>(function(){var f=document.getElementById("leadForm");window._tsToken="";fetch("https://ai.nmenterprisesindia.com/config").then(function(r){return r.json();}).then(function(cfg){if(!cfg.turnstile_site_key)return;var s=document.createElement("script");s.src="https://challenges.cloudflare.com/turnstile/v0/api.js";s.async=true;s.onload=function(){try{window.turnstile.render("#turnstileBox",{sitekey:cfg.turnstile_site_key,callback:function(tok){window._tsToken=tok;},"expired-callback":function(){window._tsToken="";}});}catch(e){}};document.head.appendChild(s);}).catch(function(){});var sending=false;f.addEventListener("submit",function(e){e.preventDefault();if(sending)return;sending=true;var btn=f.querySelector('button[type="submit"]');if(btn)btn.disabled=true;var d=new FormData(f);var lead={name:d.get("name"),phone:d.get("phone"),business:d.get("business"),message:d.get("message"),consent:d.get("consent")==="on",age_confirmed:d.get("consent")==="on",hp:d.get("hp")||"",turnstile_token:window._tsToken||""};var m=document.getElementById("leadMsg");m.textContent="Sending…";fetch("https://ai.nmenterprisesindia.com/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)}).then(function(r){if(!r.ok)throw new Error("x");m.textContent="Done ✓ NM Enterprises will contact you soon.";f.reset();}).catch(function(){sending=false;if(btn)btn.disabled=false;m.textContent="Could not send right now. Please email info@nmenterprisesindia.com or DM on Instagram @nm.enterprises.rajpura.";});});})();</script>
 </div></div></section>
 
 <footer><div class="wrap foot">
@@ -1889,5 +1955,15 @@ if(matchMedia('(pointer:fine)').matches&&!RM){
   requestAnimationFrame(loop);})();
 }
 })();
+
+/* hierarchy: keyboard-safe sticky actions (visualViewport) */
+(function(){var vv=window.visualViewport;if(!vv)return;var root=document.documentElement;
+function upd(){var kb=Math.max(0,window.innerHeight-vv.height-vv.offsetTop);
+root.style.setProperty('--kb',(kb>80?kb:0)+'px');root.style.setProperty('--vvh',vv.height+'px');
+document.body.classList.toggle('kb-open',kb>80);}
+vv.addEventListener('resize',upd);vv.addEventListener('scroll',upd);upd();
+document.addEventListener('focusin',function(e){var el=e.target;
+if(el&&/INPUT|TEXTAREA|SELECT/.test(el.tagName)){setTimeout(function(){
+try{el.scrollIntoView({block:'center',behavior:'smooth'});}catch(_){}},280);}});})();
 </script>
 </body></html>
