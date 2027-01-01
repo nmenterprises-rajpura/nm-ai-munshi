@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QdbieyMYh0vZ1e1eDIAzhXc4rwteKepp6JCGC0y9wXM=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-GQYLin9kZspCG3sAqGkshWQhwQ/OGr8MeQJ5ZymoDDk=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QdbieyMYh0vZ1e1eDIAzhXc4rwteKepp6JCGC0y9wXM=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-9A6WszIW2xJ0tKW4z5Iy8ss8FwGSlgAOJBRz4uJgxGo=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="description" content="NM Enterprises builds premium business websites from ₹4,999 — a different design for every client, domain and hosting for year 1 in your name, enquiry form and Google-ready pages. New Year Premium website ₹14,999 till 26 January. IronVault and CounterVault apps start Free ₹0 with Naiyer AI inside.">
 <link rel="icon" type="image/png" href="/nm-logo.png">
 <title>NM Enterprises — Websites &amp; Naiyer AI Automation</title>
@@ -426,6 +426,72 @@ a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
   .hero-includes span{white-space:normal}
   .logos{padding:22px 20px 104px}
   .logos-row{gap:10px 20px}
+}
+/* ===== alignment + open-layout pass: no black/grey boxes, one spacing system ===== */
+.section{padding:clamp(76px,10vw,132px) 24px}
+.section-head,.showcase-copy,.contact-copy,.logos,.faq,.footer,.steel-card,.cta-card{
+  background:none !important;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.section-head{max-width:720px;margin:0 0 clamp(40px,5vw,60px);text-align:left;padding:0}
+.section-head p{margin-top:16px;max-width:620px}
+.eyebrow{margin-bottom:14px}
+.btn-outline,.btn-ghost{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.btn-outline:hover,.btn-ghost:hover{background:rgba(255,255,255,.07)}
+.showcase-grid{align-items:start;gap:clamp(40px,6vw,76px)}
+.showcase-copy{text-align:left;padding:0}
+.showcase-copy p{margin-left:0;margin-right:0}
+.includes,.tier-list{margin-top:30px}
+.includes li{padding:13px 0;align-items:baseline}
+.tier-list a{display:grid;grid-template-columns:148px 1fr auto;align-items:baseline;gap:8px 18px;padding:16px 0}
+.tier-list a:hover{background:none}
+.tier-list em{margin-left:0;text-align:right}
+.offer-line{margin-top:22px}
+.dashboard{background:rgba(7,11,26,.34);border:1px solid var(--line);border-radius:20px;
+  box-shadow:none;padding:26px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.dashboard::after{display:none}
+.bubble{background:rgba(255,255,255,.04)}
+.dash-bars{padding:18px 0 0}
+.stats{margin-top:clamp(52px,7vw,84px);gap:0 clamp(24px,4vw,52px)}
+.stat{text-align:left;padding:24px 0 0}
+.feature-grid{gap:0 clamp(36px,4.5vw,60px)}
+.card{padding:34px 0 30px;text-align:left}
+.card-foot{align-items:flex-end;flex-wrap:wrap}
+.note{text-align:left;margin-top:28px;max-width:760px}
+.steel-grid{margin-top:44px}
+.steel-grid div{padding:28px 30px 28px 0}
+.steel-grid div+div{padding-left:30px}
+.cta-card{max-width:780px;margin:0 auto;padding:0;text-align:center}
+.cta-card p{margin-left:auto;margin-right:auto}
+.contact-grid{margin-top:clamp(72px,9vw,116px);align-items:start}
+.contact-copy{padding:0;text-align:left}
+.contact-line{padding:18px 0}
+.form-card{background:rgba(7,11,26,.34);border:1px solid var(--line);border-radius:20px;
+  box-shadow:none;padding:28px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+form.enquiry input,form.enquiry select,form.enquiry textarea{background:rgba(0,0,0,.22)}
+.faq{margin-top:clamp(72px,9vw,112px);padding-left:0;padding-right:0;align-items:start}
+details summary{padding:20px 40px 20px 0}
+details>p{padding:0 40px 22px 0}
+.legal{margin-top:clamp(72px,9vw,112px)}
+.legal-card{padding:30px 0 0}
+.footer{margin-top:clamp(72px,9vw,112px);padding:48px 0 0;align-items:flex-start}
+.copyright{text-align:left;padding-bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(max-width:980px){
+  .showcase-grid{text-align:left}
+  .showcase-copy p,.tier-list,.includes{max-width:none;margin-left:0;margin-right:0}
+  .steel-grid div,.steel-grid div+div{padding:24px 0;border-left:0}
+  .steel-grid div:first-child{padding-top:24px}
+}
+@media(max-width:720px){
+  .section{padding:68px 20px}
+  .section-head{margin-bottom:38px}
+  .tier-list a{grid-template-columns:1fr auto;gap:4px 16px;padding:15px 0}
+  .tier-list span{grid-column:1/-1}
+  .dashboard{padding:20px}
+  .dash-row{grid-template-columns:96px 1fr auto;gap:10px}
+  .card{padding:30px 0 26px}
+  .stats{gap:0 24px}
+  .form-card{padding:20px}
+  .footer{gap:36px}
+  .footer-cols{gap:28px 40px}
 }
 </style>
 </head>
