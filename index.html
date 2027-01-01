@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3+rCkM2zUnIny4Pw/GB6erXT6zKNL4j9DtCerw1fKpA=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-h8PgxBAFiYENmrxY5jKVM4x7SrBeTuwvktbI37V0qmM=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3+rCkM2zUnIny4Pw/GB6erXT6zKNL4j9DtCerw1fKpA=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-OZEoTH3h3cQrzw5gTydwsTEyvQbutp7gfrzLGvOlefM=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="description" content="NM Enterprises builds premium business websites and Naiyer AI systems for gyms, shops, salons and manufacturers. IronVault and CounterVault start Free ₹0. Naiyer AI prepares fees, dues, stock, reminder and report work for one-tap owner confirmation.">
 <link rel="icon" type="image/png" href="/nm-logo.png">
 <title>NM Enterprises — Websites &amp; Naiyer AI Automation</title>
@@ -356,6 +356,46 @@ a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
   [data-reveal]{opacity:1;transform:none;transition:none}
   .dash-bar,.dash-fill,.side-box{animation:none}
   .btn,.card{transition:none}
+}
+
+/* open layout — boxes only where needed (pricing rows, Naiyer demo, enquiry form, quick menu, chat) */
+.section-head,.showcase-copy,.contact-copy,.logos,.faq,.footer{
+  background:radial-gradient(120% 120% at 50% 50%,rgba(4,6,15,.38) 0%,rgba(4,6,15,.16) 60%,transparent 82%);
+  border-radius:0;
+}
+.section-head,.showcase-copy,.contact-copy{padding:0}
+.faq,.footer{padding-left:0;padding-right:0}
+.feature-grid{gap:0 clamp(32px,4vw,56px)}
+.card{padding:36px 0 32px;border:0;border-top:1px solid var(--line-strong);border-radius:0;
+  background:none;backdrop-filter:none;-webkit-backdrop-filter:none;overflow:visible}
+.card::before{display:none}
+.card:hover{transform:none;border-color:var(--line-strong);background:none}
+.card-icon{width:auto;height:auto;border:0;background:none;margin-bottom:16px;place-items:start}
+.card-icon svg{width:30px;height:30px}
+.card h3{font-size:21px}
+.card p{font-size:15.5px}
+.stats{gap:0 clamp(20px,4vw,48px)}
+.stat{padding:28px 6px 0;border:0;border-top:1px solid var(--line-strong);border-radius:0;
+  background:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.steel-card,.cta-card{padding:0;border:0;border-radius:0;background:none;box-shadow:none;
+  backdrop-filter:none;-webkit-backdrop-filter:none}
+.legal-grid{gap:clamp(36px,6vw,72px)}
+.legal-card{padding:30px 0 0;border:0;border-top:1px solid var(--line-strong);border-radius:0;
+  background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.dash-bars{background:none;border:0;padding:16px 0 0}
+.card h3,.card p,.price,.price small,.stat-label,.steel-card h2,.steel-card>p,
+.steel-grid h3,.steel-grid p,.cta-card h2,.cta-card p,.legal-card h2,.legal-card h3,
+.legal-card p,.legal-card li,.legal-updated{
+  text-shadow:0 1px 3px rgba(0,0,0,.95),0 2px 22px rgba(0,0,0,.82),0 0 42px rgba(0,0,0,.55);
+}
+.card p,.steel-card>p,.steel-grid p,.cta-card p,.legal-card p,.legal-card li,.stat-label{
+  color:#e2eaff;font-weight:500;
+}
+.price small,.legal-updated{color:#cdd9f4;font-weight:600}
+@media(max-width:560px){
+  .card{padding:30px 0 26px}
+  .stat{padding-top:24px}
+  .legal-card{padding-top:26px}
 }
 </style>
 </head>
