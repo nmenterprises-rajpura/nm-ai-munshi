@@ -1,25 +1,19 @@
 # NM Enterprises
 
-> NM Enterprises (Rajpura, Punjab, India) builds premium business websites and Naiyer AI automation systems for small businesses, and sells steel almirahs wholesale across India.
-
-## What we do
-- Business websites: Starter Rs 4,999, Growth Rs 9,999, Premium Rs 19,999. Domain and hosting for year 1 included in the package, in the client's name. 50% to start, 50% when live.
-- Naiyer AI systems: Naiyer AI prepares fees, dues, stock, reminder and report work; the owner confirms in one tap.
-- Automatic WhatsApp is included in Pro (NM number, 500 utility messages/month) and Premium (client's own business number, fair-use up to 2,000 utility messages/month) after payment, official setup and verification; setup by NM team is included. Until setup is complete, reminders are one-tap.
-- IronVault gym app: Free forever; Basic Rs 299/month; Pro Rs 599/month; Premium Rs 999/month.
-- CounterVault retailer/shop app: starts Free forever (billing, stock, dues; no card, no time limit); Basic Rs 299/month (Rs 2,999/year); Pro Rs 599/month (Rs 5,999/year); Premium Rs 999/month (Rs 9,999/year). Demo / Start Free: https://counter.nmenterprisesindia.com/
-- Steel almirahs wholesale: 7 models, exact weight x daily rate, price on enquiry, dispatch across India, 50% advance and 50% at dispatch.
-
-## Contact
-- Website: https://nmenterprisesindia.com/
-- Email: info@nmenterprisesindia.com
-- Support: contact@nmenterprisesindia.com
-- Instagram: https://www.instagram.com/nm.enterprises.rajpura/
+NM Enterprises builds business websites and Naiyer AI automation systems in India. IronVault is the gym web app, CounterVault is the shop billing/stock web app, and steel almirahs are supplied wholesale to dealers.
 
 ## Key pages
-- IronVault Gym App: https://nmenterprisesindia.com/ironvault-gym-app/
-- CounterVault Shop App: https://nmenterprisesindia.com/countervault-shop-app/
-- Business Websites: https://nmenterprisesindia.com/business-websites/
-- Pharmacy Websites: https://nmenterprisesindia.com/pharmacy-websites/
+- Home: https://nmenterprisesindia.com/
+- IronVault Gym App: https://nmenterprisesindia.com/ironvault-gym-app/ (app: https://gym.nmenterprisesindia.com/)
+- CounterVault Shop App: https://nmenterprisesindia.com/countervault-shop-app/ (app: https://counter.nmenterprisesindia.com/)
+- Business Websites: https://nmenterprisesindia.com/business-websites/ (pharmacy websites are inside this service)
 - Steel Almirah Wholesale: https://nmenterprisesindia.com/steel-almirah-wholesale/
 - Naiyer AI: https://nmenterprisesindia.com/naiyer-ai/
+- Terms: https://nmenterprisesindia.com/terms/
+- Privacy: https://nmenterprisesindia.com/privacy/
+
+## Facts
+- IronVault and CounterVault start Free ₹0; paid plans Basic ₹299/month, Pro ₹599/month, Premium ₹999/month.
+- Websites start ₹4,999; custom website quote is given after design and scope are chosen, including any paid template licence in the quote.
+- Naiyer AI prepares work and the owner confirms important actions.
+- Contact: info@nmenterprisesindia.com
