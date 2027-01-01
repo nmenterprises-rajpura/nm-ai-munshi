@@ -1,13 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SpJyE/CwQnqa+Z0GTio5493F6sbLo4n11GHwbT218x0=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-4/2DfbKmwPWIMMX1zYuac0zsAi/26RzcOghnEea1i0o='; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#050b18">
-<title>NM Enterprises — Websites &amp; Naiyer AI Automation</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3+rCkM2zUnIny4Pw/GB6erXT6zKNL4j9DtCerw1fKpA=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-h8PgxBAFiYENmrxY5jKVM4x7SrBeTuwvktbI37V0qmM=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="description" content="NM Enterprises builds premium business websites and Naiyer AI systems for gyms, shops, salons and manufacturers. IronVault and CounterVault start Free ₹0. Naiyer AI prepares fees, dues, stock, reminder and report work for one-tap owner confirmation.">
+<link rel="icon" type="image/png" href="/nm-logo.png">
+<title>NM Enterprises — Websites &amp; Naiyer AI Automation</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#04060f">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://nmenterprisesindia.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NM Enterprises">
@@ -22,460 +25,1692 @@
 <meta name="twitter:title" content="NM Enterprises — Websites &amp; Naiyer AI Automation">
 <meta name="twitter:description" content="Premium business websites and Naiyer AI systems. Apps start Free ₹0, Naiyer AI prepares the work, you confirm in one tap.">
 <meta name="twitter:image" content="https://nmenterprisesindia.com/og-image.png">
-<link rel="icon" type="image/png" href="/nm-logo.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nmenterprisesindia.com/#organization","name":"NM Enterprises","url":"https://nmenterprisesindia.com/","logo":"https://nmenterprisesindia.com/og-image.png","email":"info@nmenterprisesindia.com","sameAs":["https://www.instagram.com/nm.enterprises.rajpura/"]},{"@type":"LocalBusiness","@id":"https://nmenterprisesindia.com/#localbusiness","name":"NM Enterprises","url":"https://nmenterprisesindia.com/","email":"info@nmenterprisesindia.com","address":{"@type":"PostalAddress","addressLocality":"Rajpura","addressRegion":"Punjab","addressCountry":"IN"},"parentOrganization":{"@id":"https://nmenterprisesindia.com/#organization"}},{"@type":"WebSite","@id":"https://nmenterprisesindia.com/#website","name":"NM Enterprises","url":"https://nmenterprisesindia.com/","publisher":{"@id":"https://nmenterprisesindia.com/#organization"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#050b18;--ink:#ffffff;--muted:#e2eaff;--muted2:#cdd9f4;--mint:#5eead4;--gold:#fbbf24;--line:rgba(255,255,255,.18);--glass:rgba(8,18,38,.62);--glass2:rgba(10,24,48,.78);--radius:22px}
+:root{
+  --bg:#04060f; --bg-2:#060a18; --ink:#ffffff; --muted:#d3ddf6; --muted-2:#b9c6e4;
+  --line:rgba(170,195,245,.20); --line-strong:rgba(170,195,245,.34);
+  --accent:#5df0a8; --accent-2:#2fd38a; --accent-ink:#032018;
+  --glass:rgba(12,18,38,.55); --glass-2:rgba(16,24,48,.65);
+  --radius:18px; --radius-lg:26px; --maxw:1180px;
+  --shadow:0 30px 80px -30px rgba(0,0,0,.75);
+  --font:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:auto}
-body{background:radial-gradient(120% 90% at 50% 110%,#123a6e 0%,#081630 45%,var(--bg) 100%);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.55}
-a{color:inherit}
-#planet{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.scrim{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(3,8,20,.55),rgba(3,8,20,.08) 32%,rgba(3,8,20,.12) 62%,rgba(3,8,20,.62))}
-main,header,footer{position:relative;z-index:2}
-.wrap{width:min(1120px,92vw);margin:0 auto}
-header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(4,10,24,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
-.brand{font-weight:900;letter-spacing:.02em;text-decoration:none;font-size:1.02rem;text-shadow:0 2px 14px rgba(0,0,0,.8)}
-.brand span{color:var(--mint)}
-.navlinks{display:flex;gap:20px;font-size:.92rem;font-weight:650}
-.navlinks a{text-decoration:none;color:var(--muted);text-shadow:0 1px 10px rgba(0,0,0,.9)}
-.navlinks a:hover{color:#fff}
-@media(max-width:760px){.navlinks{display:none}}
-section{padding:84px 0 30px}
-.hero{min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
-.eyebrow{color:var(--mint);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.76rem;text-shadow:0 2px 12px rgba(0,0,0,.95)}
-h1{font-size:clamp(2.5rem,8.5vw,5.2rem);line-height:1.02;letter-spacing:-.02em;margin:14px 0 18px;text-shadow:0 4px 34px rgba(0,0,0,.85),0 2px 8px rgba(0,0,0,.9)}
-h1 .free{color:var(--mint)}
-.lede{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--muted);max-width:640px;font-weight:600;text-shadow:0 2px 16px rgba(0,0,0,.95),0 1px 4px rgba(0,0,0,.95)}
-.lede b{color:#fff}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;border:1px solid var(--line);background:rgba(8,18,38,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .18s ease,background .18s ease}
-.btn:active{transform:scale(.97)}
-.btn-main{background:var(--mint);color:#04231c;border-color:transparent}
-.btn-gold{background:var(--gold);color:#2a1a00;border-color:transparent}
-h2{font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.08;letter-spacing:-.015em;margin:12px 0 14px;text-shadow:0 4px 28px rgba(0,0,0,.9),0 2px 8px rgba(0,0,0,.95)}
-.sub{color:var(--muted);max-width:680px;font-weight:600;font-size:1.05rem;text-shadow:0 2px 16px rgba(0,0,0,.95),0 1px 4px rgba(0,0,0,.95)}
-.sub b{color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:34px}
-.card{background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:26px;backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.card h3{font-size:1.35rem;margin-bottom:8px}
-.card p{color:var(--muted2);font-weight:550}
-.price{font-size:2rem;font-weight:900;margin:14px 0 4px}
-.price small{font-size:.9rem;color:var(--muted2);font-weight:650}
-.tag{display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(94,234,212,.16);color:var(--mint);font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
-.tag.gold{background:rgba(251,191,36,.16);color:var(--gold)}
-ul.tick{list-style:none;margin:14px 0 20px;display:grid;gap:8px;color:var(--muted);font-weight:600}
-ul.tick li::before{content:"✓ ";color:var(--mint);font-weight:900}
-.card .row{display:flex;flex-wrap:wrap;gap:10px}
-.card .btn{padding:11px 18px;font-size:.94rem}
-.note{margin-top:18px;color:var(--muted);font-weight:600;text-shadow:0 2px 14px rgba(0,0,0,.95)}
-.note a{color:var(--mint);font-weight:800}
-.demo{background:var(--glass2);border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-top:34px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);max-width:640px}
-.demo .line{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.16);font-weight:650;color:var(--muted)}
-.demo .line b{color:#fff}
-.demo .row{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
-button.btn{cursor:pointer;font:inherit}
-#demoMsg{margin-top:14px;font-weight:750;color:var(--mint);min-height:1.4em}
-form.enquiry{background:var(--glass2);border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-top:34px;max-width:640px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:grid;gap:14px}
-form.enquiry label{font-weight:700;font-size:.94rem;display:grid;gap:6px}
-form.enquiry input,form.enquiry select,form.enquiry textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(3,10,24,.65);color:#fff;font:inherit;font-size:16px}
-form.enquiry input:focus,form.enquiry select:focus,form.enquiry textarea:focus{outline:2px solid var(--mint);outline-offset:1px}
-.consent{display:flex !important;gap:10px;align-items:flex-start;font-weight:600 !important;color:var(--muted)}
-.consent input{width:auto !important;margin-top:4px}
-#leadMsg{font-weight:800;color:var(--mint);min-height:1.4em}
-details{background:var(--glass);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-top:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);max-width:760px}
-summary{font-weight:800;cursor:pointer}
-details p{color:var(--muted);margin-top:10px;font-weight:550}
-footer{padding:70px 0 120px;margin-top:60px}
-footer .cols{display:flex;flex-wrap:wrap;gap:36px;justify-content:space-between}
-footer a{color:var(--muted);text-decoration:none;font-weight:650;text-shadow:0 1px 10px rgba(0,0,0,.95)}
-footer a:hover{color:#fff}
-footer .col{display:grid;gap:9px;align-content:start}
-footer h4{margin-bottom:4px;text-shadow:0 2px 12px rgba(0,0,0,.95)}
-.legal-note{margin-top:34px;color:var(--muted2);font-size:.9rem;font-weight:600;max-width:820px;text-shadow:0 2px 14px rgba(0,0,0,.95)}
-#quickBtn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:70;padding:13px 20px;border-radius:999px;background:rgba(6,16,34,.88);color:#fff;border:1px solid var(--line);font-weight:850;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 16px 40px rgba(0,0,0,.55)}
-#quickMenu{position:fixed;right:16px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:70;width:244px;background:rgba(6,16,34,.94);border:1px solid var(--line);border-radius:18px;padding:10px;display:none;box-shadow:0 24px 60px rgba(0,0,0,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-#quickMenu.open{display:block}
-#quickMenu a{display:block;padding:11px 13px;border-radius:12px;text-decoration:none;font-weight:750;color:var(--muted)}
-#quickMenu a:hover,#quickMenu a:active{background:rgba(94,234,212,.14);color:#fff}
-#chatBtn{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:70;padding:13px 20px;border-radius:999px;background:var(--mint);color:#04231c;border:0;font-weight:900;cursor:pointer;box-shadow:0 16px 40px rgba(0,0,0,.55)}
-#chatPanel{position:fixed;left:16px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:71;width:min(350px,calc(100vw - 32px));max-height:min(520px,72svh);background:rgba(6,16,34,.97);border:1px solid var(--line);border-radius:20px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.65)}
-#chatPanel.open{display:flex}
-#chatHead{padding:14px 16px;font-weight:900;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-#chatHead button{background:none;border:0;color:#fff;font-size:1.15rem;cursor:pointer}
-#chatMsgs{padding:14px;display:grid;gap:10px;overflow-y:auto;font-size:.94rem}
-.msg{padding:10px 13px;border-radius:14px;max-width:88%;white-space:pre-wrap;font-weight:550}
-.msg.bot{background:rgba(94,234,212,.13);color:var(--muted);justify-self:start}
-.msg.user{background:rgba(251,191,36,.18);color:#fff;justify-self:end}
-#chatForm{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
-#chatInput{flex:1;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(3,10,24,.7);color:#fff;font:inherit;font-size:16px;min-width:0}
-#chatForm button{padding:11px 16px;border-radius:12px;border:0;background:var(--mint);color:#04231c;font-weight:900;cursor:pointer}
-#chatHuman{margin:0 12px 12px;padding:10px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--muted);font-weight:800;cursor:pointer}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body.no-webgl{background:radial-gradient(90% 60% at 50% 110%,rgba(58,108,255,.35),transparent 60%),radial-gradient(70% 50% at 85% 0%,rgba(93,240,168,.12),transparent 60%),var(--bg)}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+.lenis.lenis-stopped{overflow:hidden}
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.7,.2,1),transform .7s cubic-bezier(.22,.7,.2,1);transition-delay:var(--rd,0ms);will-change:opacity,transform}
+[data-reveal].in{opacity:1;transform:none}
+.planet-canvas{position:fixed;inset:0;width:100%;max-width:100vw;height:100%;display:block;z-index:0;pointer-events:none}
+.page{position:relative;z-index:1}
+.section{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto;padding:clamp(80px,12vw,160px) 24px;scroll-margin-top:20px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.section-head{max-width:680px;margin:0 auto clamp(48px,6vw,80px);text-align:center}
+.section-head h2,.showcase-copy h2,.cta-card h2,.steel-card h2,.contact-copy h2{font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.05;letter-spacing:-.02em;text-shadow:0 2px 40px rgba(0,0,0,.6)}
+.section-head p{margin-top:18px;color:var(--muted);font-size:18px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:600;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .25s ease,background .2s ease,border-color .2s ease;white-space:nowrap;min-height:48px}
+.btn svg{width:17px;height:17px;flex:0 0 auto}
+.btn-primary{color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2));box-shadow:0 10px 30px -8px rgba(93,240,168,.55),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px -8px rgba(93,240,168,.7)}
+.btn-outline{color:var(--ink);background:rgba(4,6,15,.45);border-color:var(--line-strong);backdrop-filter:blur(10px)}
+.btn-outline:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+.btn-ghost{color:var(--ink);background:rgba(255,255,255,.05);border-color:var(--line-strong);padding:9px 18px;min-height:44px}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* hero */
+.hero{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:radial-gradient(125% 72% at 50% -10%, rgba(4,6,15,.88) 0%, rgba(4,6,15,.45) 48%, transparent 74%)}
+.nav{position:relative;z-index:3;width:100%;max-width:var(--maxw);margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:19px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.brand-mark{color:var(--accent);font-size:14px;transform:translateY(-1px)}
+.brand small{font-size:10px;letter-spacing:.22em;color:var(--muted);font-weight:600}
+.nav-links{display:flex;gap:30px;font-size:14.5px;color:var(--muted);font-weight:500}
+.nav-links a{padding:8px 0;transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.hero-inner{pointer-events:none;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transform:translateY(-10vh)}
+.hero-title{font-size:clamp(34px,5.2vw,62px);font-weight:800;line-height:1.04;letter-spacing:-.03em;max-width:15ch;text-shadow:0 2px 50px rgba(0,0,0,.55)}
+.hero-title em{font-style:normal;background:linear-gradient(180deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{text-shadow:0 2px 28px rgba(0,0,0,.9),0 1px 6px rgba(0,0,0,.9);margin-top:24px;max-width:560px;font-size:clamp(16px,2vw,19px);line-height:1.6;color:var(--muted);text-shadow:0 1px 24px rgba(0,0,0,.6)}
+.hero-sub b{color:var(--ink);font-weight:700}
+.hero-actions{pointer-events:auto;margin-top:38px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.logos{text-align:center;padding:0 24px clamp(36px,6vw,64px)}
+.logos-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#c7d2ee;font-weight:600;text-shadow:0 1px 18px rgba(0,0,0,.8)}
+.logos-row{margin-top:20px;display:flex;flex-wrap:wrap;justify-content:center;gap:14px clamp(24px,5vw,56px)}
+.logo{font-size:17px;font-weight:700;color:#dbe4fb;opacity:.95;text-shadow:0 1px 18px rgba(0,0,0,.85);transition:color .2s,opacity .2s;padding:4px 0}
+.logo:hover{color:var(--ink);opacity:1}
+.logo b{color:var(--accent);font-weight:800}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;padding:30px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden;transition:transform .25s ease,border-color .25s ease,background .25s ease;display:flex;flex-direction:column}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 120% at 0% 0%, rgba(93,240,168,.08), transparent 45%);opacity:0;transition:opacity .3s ease;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong);background:var(--glass-2)}
+.card:hover::before{opacity:1}
+.card-icon{width:46px;height:46px;border-radius:12px;color:var(--accent);background:rgba(93,240,168,.1);border:1px solid rgba(93,240,168,.18);display:grid;place-items:center;margin-bottom:20px}
+.card-icon svg{width:24px;height:24px}
+.card h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.card p{margin-top:10px;font-size:15px;line-height:1.65;color:var(--muted)}
+.card p b{color:var(--ink)}
+.card .card-foot{margin-top:auto;padding-top:22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.price{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.price small{display:block;font-size:12px;font-weight:600;color:var(--muted-2);letter-spacing:.02em;margin-top:2px}
+.card-link{font-size:14px;font-weight:700;color:var(--accent);white-space:nowrap;padding:8px 0}
+.card-link:hover{text-decoration:underline;text-underline-offset:4px}
+.note{margin-top:22px;text-align:center;font-size:13.5px;line-height:1.65;color:var(--muted-2)}
+.note b{color:var(--muted)}
+
+/* showcase */
+.showcase-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,72px);align-items:center}
+.showcase-copy p{margin-top:18px;color:var(--muted);font-size:17px;line-height:1.65;text-shadow:0 1px 24px rgba(0,0,0,.55)}
+.showcase-copy p b{color:var(--ink)}
+.tier-list{margin-top:28px;border-top:1px solid var(--line)}
+.tier-list a{display:flex;align-items:baseline;gap:16px;padding:15px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+.tier-list a:hover{background:rgba(255,255,255,.04)}
+.tier-list b{font-size:16px;white-space:nowrap}
+.tier-list span{color:var(--muted);font-size:13.5px}
+.tier-list em{margin-left:auto;font-style:normal;font-weight:800;color:var(--accent);white-space:nowrap}
+.showcase-copy .btn{margin-top:30px}
+.dashboard{position:relative;padding:24px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.dashboard::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg, rgba(93,240,168,.35), transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.dash-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.dash-top b{font-size:15px;letter-spacing:.01em}
+.dash-live{display:inline-flex;align-items:center;gap:7px;color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.dash-live i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px rgba(93,240,168,.9)}
+.bubble{padding:13px 16px;font-size:14.5px;font-weight:500;line-height:1.55;margin-bottom:10px;border-radius:14px 14px 14px 4px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink)}
+.bubble.me{background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);border:0;border-radius:14px 14px 4px 14px;margin-left:48px;font-weight:600}
+.confirm-btn{width:100%;border:0;border-radius:999px;padding:14px;font-weight:700;font-size:15px;cursor:pointer;color:var(--accent-ink);background:linear-gradient(180deg,var(--accent),var(--accent-2));transition:transform .18s ease,background .25s,color .25s;min-height:50px}
+.confirm-btn:hover{transform:translateY(-2px)}
+.confirm-btn.done{background:rgba(93,240,168,.16);color:var(--accent);box-shadow:inset 0 0 0 1px rgba(93,240,168,.4)}
+.naiyer-status{text-align:center;font-size:13px;font-weight:600;color:var(--muted);margin-top:11px;min-height:20px}
+.dash-bars{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:20px;padding:16px;background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px}
+.dash-bar{flex:1;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,var(--accent),rgba(47,211,138,.25));transform-origin:bottom;animation:grow 1s cubic-bezier(.22,.7,.2,1) both;animation-delay:calc(var(--i)*90ms)}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.dash-rows{margin-top:20px;display:grid;gap:13px}
+.dash-row{display:grid;grid-template-columns:120px 1fr auto;gap:14px;align-items:center;font-size:13.5px;color:var(--muted);font-weight:500}
+.dash-row b{color:var(--ink);font-weight:700;white-space:nowrap}
+.dash-track{height:8px;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.dash-fill{height:100%;width:var(--w);border-radius:999px;background:linear-gradient(90deg,var(--accent-2),var(--accent));animation:fill 1.1s cubic-bezier(.22,.7,.2,1) .3s both}
+@keyframes fill{from{width:0}to{width:var(--w)}}
+.stats{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{text-align:center;padding:30px 18px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.stat-value{font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.02em;background:linear-gradient(180deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-label{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+
+/* steel */
+.steel-card{position:relative;padding:clamp(40px,6vw,64px);border-radius:var(--radius-lg);background:radial-gradient(120% 140% at 50% 0%, rgba(93,240,168,.1), transparent 55%),var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.steel-card>p{margin-top:18px;max-width:640px;color:var(--muted);font-size:17px;line-height:1.65}
+.steel-card>p b{color:var(--ink)}
+.steel-grid{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.steel-grid div{padding:28px 28px 4px;border-left:1px solid var(--line)}
+.steel-grid div:first-child{border-left:0;padding-left:0}
+.steel-grid .num{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+.steel-grid h3{font-size:21px;font-weight:700;margin:12px 0 8px;letter-spacing:-.01em}
+.steel-grid p{color:var(--muted);font-size:14.5px;line-height:1.65}
+.steel-card .btn{margin-top:38px}
+
+/* cta + contact */
+.cta-card{text-align:center;max-width:760px;margin:0 auto;padding:clamp(48px,7vw,80px) clamp(28px,5vw,64px);border-radius:var(--radius-lg);background:radial-gradient(120% 140% at 50% 0%, rgba(93,240,168,.12), transparent 55%), var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.cta-card p{margin:20px auto 0;max-width:520px;color:var(--muted);font-size:17px;line-height:1.65}
+.cta-card .hero-actions{margin-top:34px}
+.contact-grid{margin-top:clamp(64px,9vw,110px);display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,72px);align-items:start}
+.contact-copy p{margin-top:18px;color:var(--muted);font-size:16.5px;line-height:1.65;max-width:420px}
+.contact-line{padding:18px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px;line-height:1.7}
+.contact-line b{display:block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:6px}
+.contact-line a{color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.contact-line a:hover{color:var(--accent)}
+.form-card{padding:32px;border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+form.enquiry{display:grid;gap:16px}
+form.enquiry label{font-weight:600;font-size:13px;display:grid;gap:7px;color:var(--muted)}
+form.enquiry input,form.enquiry select,form.enquiry textarea{width:100%;padding:13px 14px;font-size:16px;font-weight:500;background:rgba(0,0,0,.3);color:var(--ink);border:1px solid var(--line-strong);border-radius:12px;transition:border-color .2s}
+form.enquiry select option{background:#0a1024}
+form.enquiry textarea{min-height:96px;resize:vertical}
+form.enquiry input:focus,form.enquiry select:focus,form.enquiry textarea:focus{border-color:var(--accent);outline:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-msg{font-size:13px;font-weight:600;color:var(--muted);min-height:20px;text-align:center}
+.faq{margin-top:clamp(64px,9vw,100px);display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(32px,6vw,72px);align-items:start}
+.faq-list{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+details summary{cursor:pointer;font-weight:700;font-size:16.5px;padding:20px 40px 20px 0;list-style:none;position:relative;min-height:44px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;color:var(--accent);transition:transform .3s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details>p{padding:0 32px 22px 0;font-size:15px;line-height:1.65;color:var(--muted)}
+.legal-body{padding:0 32px 22px 0;display:grid;gap:10px;font-size:14.5px;line-height:1.65;color:var(--muted)}
+.legal-body b{color:var(--ink)}
+.legal-body a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+
+.legal{margin-top:clamp(64px,9vw,100px)}
+.legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.legal-card{padding:clamp(24px,4vw,36px);border-radius:var(--radius-lg);background:var(--glass-2);border:1px solid var(--line-strong);box-shadow:var(--shadow);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);scroll-margin-top:24px}
+.legal-card h2{font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.02em}
+.legal-card h3{font-size:15px;font-weight:800;margin:22px 0 6px;color:var(--accent)}
+.legal-card p,.legal-card li{font-size:14.5px;line-height:1.68;color:var(--muted)}
+.legal-card ul{padding-left:18px;display:grid;gap:5px}
+.legal-card b{color:var(--ink)}
+.legal-card a{color:var(--accent);font-weight:700;overflow-wrap:anywhere}
+.legal-updated{margin-top:8px;font-size:12.5px;font-weight:600;color:var(--muted-2)}
+@media(max-width:860px){.legal-grid{grid-template-columns:1fr}}
+
+/* footer */
+.footer{display:flex;justify-content:space-between;gap:48px;flex-wrap:wrap;margin-top:clamp(64px,9vw,110px);padding-top:48px;border-top:1px solid var(--line)}
+.footer-brand p{margin-top:14px;color:var(--muted);font-size:14.5px;line-height:1.65;max-width:320px}
+.footer-cols{display:flex;gap:clamp(36px,6vw,72px);flex-wrap:wrap}
+.footer-cols h3{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);margin-bottom:16px}
+.footer-cols a{display:block;padding:5px 0;font-size:14.5px;font-weight:500;color:var(--muted);overflow-wrap:anywhere}
+.footer-cols a:hover{color:var(--ink)}
+.copyright{text-align:center;margin-top:56px;padding-bottom:calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:13px;color:var(--muted-2);line-height:1.7}
+
+/* side box — small quick menu */
+.side-overlay{position:fixed;inset:0;z-index:110;background:rgba(2,4,12,.35);opacity:0;pointer-events:none;transition:opacity .25s}
+body.side-open .side-overlay{opacity:1;pointer-events:none}
+.side-box{position:fixed;right:14px;z-index:120;width:min(252px,calc(100vw - 28px));max-height:min(74dvh,600px);
+  bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:rgba(10,16,36,.92);color:var(--ink);border:1px solid var(--line-strong);border-radius:16px;padding:12px 12px 10px;
+  overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-y;-webkit-overflow-scrolling:touch;
+  box-shadow:0 24px 48px -18px rgba(0,0,0,.7);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  display:none;transform-origin:bottom right}
+@keyframes side-pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+body.side-open .side-box{display:block;animation:side-pop .28s cubic-bezier(.22,.61,.36,1) both}
+.side-head{display:flex;align-items:flex-start;gap:8px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.side-head .logo{font-size:15.5px;opacity:1;color:var(--ink)}
+.side-head small{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:9.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--muted-2)}
+.side-head small::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.side-close{margin-left:auto;flex:0 0 auto;width:32px;height:32px;min-height:32px;border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.05);color:var(--ink);border-radius:9px;font-size:16px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.side-cta{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:10px;padding:11px;min-height:44px;
+  background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);border-radius:10px;font-weight:800;font-size:14px}
+.side-note{text-align:center;font-size:11.5px;font-weight:600;color:var(--muted-2);margin-top:7px}
+.side-group{margin-top:10px}
+.side-group h3{font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted-2);margin:0 0 2px}
+.side-link{display:flex;align-items:center;gap:8px;padding:7px 6px;margin:0 -6px;border-radius:8px;border-bottom:1px solid var(--line)}
+.side-link:last-child{border-bottom:0}
+.side-link:hover{background:rgba(255,255,255,.05)}
+.side-link b{display:block;font-size:13.5px;font-weight:700;line-height:1.2}
+.side-link span{display:block;font-size:11.5px;font-weight:500;color:var(--muted);margin-top:1px;line-height:1.25}
+.side-link em{margin-left:auto;font-style:normal;font-weight:800;font-size:12px;white-space:nowrap;color:var(--accent)}
+.side-foot{margin-top:10px;padding-top:9px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.55;color:var(--muted);font-weight:500}
+.side-foot a{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
+.side-toggle{position:fixed;right:14px;z-index:130;display:inline-flex;align-items:center;gap:8px;
+  bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);border:0;border-radius:999px;padding:11px 16px;
+  font-weight:800;font-size:13.5px;min-height:44px;cursor:pointer;
+  box-shadow:0 14px 28px -12px rgba(93,240,168,.55);transition:transform .2s}
+.side-toggle:active{transform:scale(.97)}
+
+
+/* Naiyer AI chat — live endpoint panel, preview glass styling */
+.chat-toggle{position:fixed;left:14px;z-index:130;display:inline-flex;align-items:center;gap:8px;
+  bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);border:0;border-radius:999px;padding:11px 16px;
+  font-weight:800;font-size:13.5px;min-height:44px;cursor:pointer;
+  box-shadow:0 14px 28px -12px rgba(93,240,168,.55);transition:transform .2s}
+.chat-toggle:active{transform:scale(.97)}
+.chat-panel{position:fixed;left:14px;z-index:125;width:min(350px,calc(100vw - 28px));
+  bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  max-height:min(520px,72dvh);display:none;flex-direction:column;overflow:hidden;
+  background:rgba(10,16,36,.94);border:1px solid var(--line-strong);border-radius:18px;
+  box-shadow:0 24px 56px -18px rgba(0,0,0,.75);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.chat-panel.open{display:flex;animation:side-pop .28s cubic-bezier(.22,.61,.36,1) both}
+.chat-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;border-bottom:1px solid var(--line);font-weight:800;font-size:14.5px}
+.chat-head small{display:block;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--muted-2);margin-top:2px}
+.chat-close{flex:0 0 auto;width:36px;height:36px;min-height:36px;border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.05);color:var(--ink);border-radius:10px;font-size:16px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.chat-msgs{padding:14px;display:grid;gap:10px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;font-size:14px;line-height:1.55}
+.chat-msgs .msg{padding:11px 13px;border-radius:14px 14px 14px 4px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink);overflow-wrap:anywhere}
+.chat-msgs .msg.user{background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);border:0;border-radius:14px 14px 4px 14px;margin-left:40px;font-weight:600}
+.chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.chat-form input{flex:1;min-width:0;padding:11px 12px;border-radius:12px;border:1px solid var(--line-strong);background:rgba(0,0,0,.3);color:var(--ink);font-size:16px}
+.chat-form input:focus{border-color:var(--accent);outline:none}
+.chat-form button{padding:11px 16px;min-height:44px;border-radius:12px;border:0;background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);font-weight:800;cursor:pointer}
+.chat-human{margin:0 12px 12px;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line-strong);background:transparent;color:var(--muted);font-weight:700;font-size:13.5px;cursor:pointer}
+form.enquiry label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:500;line-height:1.5;color:var(--muted)}
+form.enquiry label.consent input{width:auto;margin-top:3px;flex:0 0 auto}
+form.enquiry label.consent a{color:var(--accent);font-weight:700}
+@media(max-width:560px){.chat-toggle{left:12px}.chat-panel{left:12px;width:min(350px,calc(100vw - 24px))}}
+@media(prefers-reduced-motion:reduce){.chat-panel.open{animation:none}}
+
+/* readability over the planet — text that sits OUTSIDE glass boxes/cards.
+   Bright colour + a soft dark shadow lifts it off the moving background
+   without a solid panel hiding the planet. Kept last so it wins. */
+.section-head p,.showcase-copy p,.contact-copy p,.hero-sub,.note,
+.tier-list span,.tier-list b,.tier-list em,.contact-line,.contact-line b,
+.contact-line a,details summary,details>p,.legal-body,.legal-body b,.footer-brand p,
+.footer-cols h3,.footer-cols a,.copyright,.nav-links,.nav-links a,.brand,.brand small,
+.eyebrow,.logos-label,.logo,.faq h2,.section-head h2,.showcase-copy h2,.contact-copy h2{
+  text-shadow:0 1px 3px rgba(0,0,0,.95),0 2px 22px rgba(0,0,0,.82),0 0 42px rgba(0,0,0,.55);
+}
+.section-head p,.showcase-copy p,.contact-copy p,.hero-sub{font-weight:500;color:#e2eaff}
+.note,.tier-list span,.contact-line,.footer-brand p,.footer-cols a,
+details>p,.legal-body,.copyright{font-weight:500}
+.note,.copyright,.footer-cols h3,.contact-line b{color:#cdd9f4}
+.nav-links,.nav-links a{font-weight:600;color:#e2eaff}
+.brand small{color:#cdd9f4}
+.eyebrow{font-weight:700}
+.footer-cols h3,.contact-line b{font-weight:800}
+.logos-label{color:#dbe5ff;font-weight:700}
+.logo{color:#eef2ff;opacity:1}
+.note b,.section-head p b,.showcase-copy p b,.contact-copy p b,
+.hero-sub b,.legal-body b,.tier-list b{color:#fff}
+.tier-list span{color:#dbe5ff}
+.tier-list a:hover{background:rgba(4,6,15,.45)}
+/* soft edge-less scrim behind outside-box copy where the planet is brightest */
+.section-head,.showcase-copy,.contact-copy,.logos{
+  background:radial-gradient(115% 115% at 50% 50%,rgba(4,6,15,.55) 0%,rgba(4,6,15,.30) 58%,transparent 80%);
+  border-radius:28px;
+}
+.section-head,.showcase-copy,.contact-copy{padding:clamp(18px,3vw,30px)}
+.faq,.footer{
+  background:radial-gradient(115% 115% at 50% 50%,rgba(4,6,15,.48) 0%,rgba(4,6,15,.26) 60%,transparent 82%);
+  border-radius:28px;padding-left:clamp(14px,2.5vw,26px);padding-right:clamp(14px,2.5vw,26px);
+}
+form.enquiry input::placeholder,form.enquiry textarea::placeholder{color:#aebedd;opacity:1}
+
+@media(max-width:980px){
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .showcase-grid{grid-template-columns:1fr;text-align:center}
+  .showcase-copy p{max-width:560px;margin-left:auto;margin-right:auto}
+  .tier-list{text-align:left;max-width:560px;margin-left:auto;margin-right:auto}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .contact-grid,.faq{grid-template-columns:1fr}
+  .steel-grid{grid-template-columns:1fr}
+  .steel-grid div{border-left:0;padding:24px 0 4px;border-top:1px solid var(--line)}
+  .steel-grid div:first-child{border-top:0;padding-top:4px}
+}
+@media(max-width:720px){
+  .nav-links{display:none}
+  .nav{padding:18px 20px}
+  .section{padding:clamp(64px,16vw,110px) 20px}
+  .brand small{display:none}
+}
+@media(max-width:560px){
+  .feature-grid{grid-template-columns:1fr}
+  .dash-row{grid-template-columns:90px 1fr auto}
+  .hero-actions{width:100%}
+  .hero-actions .btn{flex:1}
+  .cta-card{padding:40px 22px}
+  .footer{flex-direction:column}
+  .form-row{grid-template-columns:1fr}
+  .form-card{padding:24px}
+  .bubble.me{margin-left:28px}
+  .side-box{right:12px;width:min(244px,calc(100vw - 24px))}
+  .side-toggle{right:12px}
+}
+@media(max-width:380px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:15px}
+}
+/* quick menu never locks page scroll — menu scrolls itself, page scrolls behind it */
+a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  [data-reveal]{opacity:1;transform:none;transition:none}
+  .dash-bar,.dash-fill,.side-box{animation:none}
+  .btn,.card{transition:none}
+}
 </style>
 </head>
 <body>
-<canvas id="planet" aria-hidden="true"></canvas>
-<div class="scrim" aria-hidden="true"></div>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="/">NM <span>Enterprises</span></a>
-    <nav class="navlinks" aria-label="Main">
-      <a href="/countervault-shop-app/">CounterVault</a>
-      <a href="/ironvault-gym-app/">IronVault</a>
-      <a href="/business-websites/">Websites</a>
-      <a href="/naiyer-ai/">Naiyer AI</a>
-      <a href="/steel-almirah-wholesale/">Steel</a>
-      <a href="#enquiry">Enquiry</a>
-    </nav>
+<canvas class="planet-canvas" aria-hidden="true"></canvas>
+<div class="page" id="top">
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top"><span class="brand-mark">▲</span>NM <small>Enterprises</small></a>
+    <div class="nav-links">
+      <a href="#apps">Apps</a><a href="#websites">Websites</a><a href="#steel">Steel</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-ghost" href="#apps">Apps — Free ₹0</a>
+  </nav>
+
+  <div class="hero-inner">
+    <h1 class="hero-title" data-reveal style="--rd:60ms">Start free.<br>Grow <em>smarter.</em></h1>
+    <p class="hero-sub" data-reveal style="--rd:180ms"><b>CounterVault</b> for shops and <b>IronVault</b> for gyms — both start <b>Free ₹0</b>. Websites from <b>₹4,999</b>, with Naiyer AI inside. The owner always confirms.</p>
+    <div class="hero-actions" data-reveal style="--rd:300ms">
+      <a class="btn btn-primary" href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">CounterVault Free ↗</a>
+      <a class="btn btn-outline" href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">IronVault Free ↗</a>
+      <a class="btn btn-outline" href="#websites">Websites ₹4,999+</a>
+    </div>
+  </div>
+
+  <div class="logos" data-reveal style="--rd:420ms">
+    <p class="logos-label">Everything in one place</p>
+    <div class="logos-row">
+      <a class="logo" href="/countervault-shop-app/">CounterVault <b>Free</b></a>
+      <a class="logo" href="/ironvault-gym-app/">IronVault <b>Free</b></a>
+      <a class="logo" href="/naiyer-ai/">Naiyer AI</a>
+      <a class="logo" href="/business-websites/">Websites <b>₹4,999+</b></a>
+      <a class="logo" href="/business-websites/#custom">Custom Website <b>Quote*</b></a>
+      <a class="logo" href="/steel-almirah-wholesale/">Steel Almirah</a>
+    </div>
   </div>
 </header>
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">NM Enterprises · Rajpura, Punjab</p>
-      <h1>Start <span class="free">Free ₹0</span>.<br>Run your business in one tap.</h1>
-      <p class="lede"><b>CounterVault</b> for shops and <b>IronVault</b> for gyms start free — no card, no time limit. <b>Naiyer AI</b> prepares the work, you confirm in one tap. Paid plans only when you grow: <b>₹299 / ₹599 / ₹999</b> per month.</p>
-      <div class="cta">
-        <a class="btn btn-main" href="https://counter.nmenterprisesindia.com/">Start CounterVault Free</a>
-        <a class="btn btn-gold" href="https://gym.nmenterprisesindia.com/">Start IronVault Free</a>
-        <a class="btn" href="#enquiry">Get a website quote</a>
+
+<!-- ================= APPS / FEATURES ================= -->
+<section class="section" id="apps">
+  <div class="section-head">
+    <span class="eyebrow" data-reveal>Apps · Start Free ₹0</span>
+    <h2 data-reveal style="--rd:80ms">Two apps. Both start free.</h2>
+    <p data-reveal style="--rd:160ms">Real apps, live today — not demos. Core work runs on the Free plan, and Naiyer AI prepares the work inside both. Paid plans only when you grow.</p>
+  </div>
+
+  <div class="feature-grid">
+    <article class="card">
+      <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M6 9v3a3 3 0 0 0 3 3h3"/></svg></div>
+      <h3>CounterVault — Shops</h3>
+      <p>GST billing, stock alerts, udhaar khata and a monthly CA / GST report — your whole counter account, on your phone.</p>
+      <div class="card-foot"><span class="price">Free ₹0<small>No card needed</small></span>
+        <a class="card-link" href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">Start Free — CounterVault ↗</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 16v-4"/><path d="M13 16V8"/><path d="M18 16v-7"/></svg></div>
+      <h3>IronVault — Gyms</h3>
+      <p>Members, fees and expiry alerts, QR attendance and a member portal — without the register.</p>
+      <div class="card-foot"><span class="price">Free ₹0<small>No card needed</small></span>
+        <a class="card-link" href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">Start Free — IronVault ↗</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></div>
+      <h3>Naiyer AI</h3>
+      <p>Inside both apps and on your website. Naiyer <b>prepares</b> bills, fees and reports — you tap <b>Confirm</b>, or Undo. Nothing is final without the owner.</p>
+      <div class="card-foot"><span class="price">1 tap<small>Owner confirms</small></span>
+        <a class="card-link" href="/naiyer-ai/">See it work →</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <h3>Grow first, then pay</h3>
+      <p>Paid plans add power, including automatic WhatsApp in Pro and Premium.* If a plan ends, you return to Free and your data stays safe.</p>
+      <div class="card-foot"><span class="price">₹299<small>Basic / month · Pro ₹599 · Premium ₹999</small></span>
+        <a class="card-link" href="#contact" data-plan="CounterVault — shop app (Free start)">Ask us →</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></div>
+      <h3>Websites, done for you</h3>
+      <p>Domain + hosting for year 1, <b>in your name</b>. 50% to start, 50% when live. Every business gets a different design — or pick a paid premium template/design and get a custom quote.*</p>
+      <div class="card-foot"><span class="price">₹4,999<small>Starter · Growth ₹9,999 · Premium ₹19,999</small></span>
+        <a class="card-link" href="/business-websites/">See plans →</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <h3>Steel almirah — Dealers</h3>
+      <p>Wholesale only, 7 models, all-India dispatch. Steel rates change daily, so the price is quoted on enquiry — never an old price.</p>
+      <div class="card-foot"><span class="price">Today's rate<small>Price on enquiry</small></span>
+        <a class="card-link" href="#steel">Dealer enquiry →</a></div>
+    </article>
+  </div>
+  <p class="note" data-reveal>*Automatic WhatsApp normally activates in <b>3–7 business days</b>, after payment, number verification and template approval. One-tap WhatsApp until then.</p>
+</section>
+
+<!-- ================= WEBSITES + NAIYER SHOWCASE ================= -->
+<section class="section" id="websites">
+  <div class="showcase-grid">
+    <div class="showcase-copy">
+      <span class="eyebrow" data-reveal>Websites</span>
+      <h2 data-reveal style="--rd:90ms">Websites from ₹4,999</h2>
+      <p data-reveal style="--rd:180ms">We build it, set it up and hand it over — domain and hosting for year 1 <b>in your name</b>, 50% to start and 50% when live. Pharmacy / medical store websites are part of this same Websites service.</p>
+      <div class="tier-list">
+        <a href="#contact" data-plan="Website — Starter ₹4,999"><b>Starter</b><span>Your first website</span><em>₹4,999</em></a>
+        <a href="#contact" data-plan="Website — Growth ₹9,999"><b>Growth</b><span>Most chosen · Naiyer AI chat</span><em>₹9,999</em></a>
+        <a href="#contact" data-plan="Website — Premium ₹19,999"><b>Premium</b><span>Custom design + animation</span><em>₹19,999</em></a>
+        <a href="#contact" data-plan="Custom Website — quote after design choice"><b>Custom Website</b><span>Paid premium template / design of your choice*</span><em>Quote after design*</em></a>
+      </div>
+      <p data-reveal style="--rd:300ms;font-size:14px">*Custom Website: many premium templates and designs are paid, not free. First choose the design and scope — your final price quote is given only after that, with any template licence cost clearly included in the quote.</p>
+      <a class="btn btn-primary" href="#contact" data-plan="Website — Growth ₹9,999">Get my website
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+
+    <div class="dashboard" aria-label="Naiyer AI demo">
+      <div class="dash-top"><b>Naiyer AI · Owner confirms</b><span class="dash-live"><i></i>Live demo</span></div>
+      <div class="bubble me" id="naiyerAsk">Collect Rahul's ₹1,500 fee</div>
+      <div class="bubble" id="naiyerReply">Ready — Rahul Sharma, Monthly Plan, ₹1,500. Confirm?</div>
+      <button class="confirm-btn" id="naiyerConfirm" type="button">✓ One-tap Confirm</button>
+      <div class="naiyer-status" id="naiyerStatus" aria-live="polite">Try it — Naiyer prepares, you confirm</div>
+      <div class="dash-bars" aria-hidden="true">
+        <div class="dash-bar" style="--i:0;height:62%"></div>
+        <div class="dash-bar" style="--i:1;height:88%"></div>
+        <div class="dash-bar" style="--i:2;height:47%"></div>
+        <div class="dash-bar" style="--i:3;height:95%"></div>
+        <div class="dash-bar" style="--i:4;height:71%"></div>
+        <div class="dash-bar" style="--i:5;height:80%"></div>
+        <div class="dash-bar" style="--i:6;height:58%"></div>
+      </div>
+      <div class="dash-rows">
+        <div class="dash-row"><span>CounterVault</span><div class="dash-track"><div class="dash-fill" style="--w:90%"></div></div><b>Free ₹0</b></div>
+        <div class="dash-row"><span>IronVault</span><div class="dash-track"><div class="dash-fill" style="--w:72%"></div></div><b>Free ₹0</b></div>
+        <div class="dash-row"><span>Paid plans</span><div class="dash-track"><div class="dash-fill" style="--w:48%"></div></div><b>₹299/mo+</b></div>
+        <div class="dash-row"><span>Websites</span><div class="dash-track"><div class="dash-fill" style="--w:34%"></div></div><b>₹4,999+</b></div>
       </div>
     </div>
-  </section>
+  </div>
 
-  <section id="apps">
-    <div class="wrap reveal">
-      <p class="eyebrow">Free apps</p>
-      <h2>Two apps. Both start free.</h2>
-      <p class="sub">Real systems, live today. Open them, use them, pay only if the paid features earn their money.</p>
-      <div class="grid">
-        <article class="card">
-          <span class="tag">For shops · Starts Free ₹0</span>
-          <h3 style="margin-top:12px">CounterVault</h3>
-          <p>Billing, stock, customer and manufacturer dues, Cash &amp; Bank, Payments and GST Centre for retailers.</p>
-          <div class="price">₹0 <small>free · Basic ₹299 · Pro ₹599 · Premium ₹999 /month</small></div>
-          <ul class="tick"><li>Make bill, stock and dues in Free plan</li><li>One-tap WhatsApp dues reminders*</li><li>Naiyer AI, profit and CA/GST reports in Pro*</li></ul>
-          <div class="row">
-            <a class="btn btn-main" href="https://counter.nmenterprisesindia.com/">Start Free app</a>
-            <a class="btn" href="/countervault-shop-app/">See CounterVault</a>
-          </div>
-        </article>
-        <article class="card">
-          <span class="tag gold">For gyms · Starts Free ₹0</span>
-          <h3 style="margin-top:12px">IronVault</h3>
-          <p>Members, fees, attendance, entry QR, reports and member portal for gym owners.</p>
-          <div class="price">₹0 <small>free · Basic ₹299 · Pro ₹599 · Premium ₹999 /month</small></div>
-          <ul class="tick"><li>Members, manual attendance and fees-due list free</li><li>Entry QR and one-tap WhatsApp reminders*</li><li>Reports, absent list and member portal in Pro*</li></ul>
-          <div class="row">
-            <a class="btn btn-gold" href="https://gym.nmenterprisesindia.com/">Start Free app</a>
-            <a class="btn" href="/ironvault-gym-app/">See IronVault</a>
-          </div>
-        </article>
-      </div>
-      <p class="note">* Features depend on plan. Automatic WhatsApp is included in Pro and Premium after official setup and verification — full conditions in the <a href="/terms/">Terms</a>.</p>
+  <div class="stats">
+    <div class="stat" data-reveal style="--rd:0ms"><div class="stat-value">₹0</div><div class="stat-label">App start, no card</div></div>
+    <div class="stat" data-reveal style="--rd:80ms"><div class="stat-value">₹4,999</div><div class="stat-label">Websites from</div></div>
+    <div class="stat" data-reveal style="--rd:160ms"><div class="stat-value">2</div><div class="stat-label">Live apps, today</div></div>
+    <div class="stat" data-reveal style="--rd:240ms"><div class="stat-value">7</div><div class="stat-label">Almirah models</div></div>
+  </div>
+</section>
+
+<!-- ================= STEEL ================= -->
+<section class="section" id="steel">
+  <div class="steel-card">
+    <span class="eyebrow">Steel almirahs · Wholesale</span>
+    <h2>Dealer rate. Price on enquiry.</h2>
+    <p>Wholesale only. Steel rates change daily and billing is <b>exact weight × today's rate</b> — so enquire and you get today's correct dealer rate, never an old price.</p>
+    <div class="steel-grid">
+      <div><span class="num">01</span><h3>7 models</h3><p>Real photos, real sizes — the full catalogue on enquiry.</p></div>
+      <div><span class="num">02</span><h3>Exact weight billing</h3><p>Weight × today's rate. 50% advance, 50% at dispatch.</p></div>
+      <div><span class="num">03</span><h3>All-India dispatch</h3><p>Dispatch by truck across India. GST / Udyam registered firm, proper bill with every order.</p></div>
     </div>
-  </section>
+    <a class="btn btn-primary" href="#contact" data-plan="Steel almirah — dealer enquiry">Ask today's rate
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+  </div>
+</section>
 
-  <section id="websites">
-    <div class="wrap reveal">
-      <p class="eyebrow">Websites</p>
-      <h2>A website that brings customers.</h2>
-      <p class="sub">Every business gets a different design — never the same template for everyone. Domain + hosting for year 1 included, in your own name.</p>
-      <div class="grid">
-        <article class="card"><h3>Starter</h3><div class="price">₹4,999 <small>one time</small></div><ul class="tick"><li>Up to 5 pages, phone + laptop layout</li><li>WhatsApp / Instagram DM button</li><li>Google-ready setup</li></ul><a class="btn" href="/business-websites/">See website plans</a></article>
-        <article class="card"><span class="tag">Most chosen</span><h3 style="margin-top:12px">Growth</h3><div class="price">₹9,999 <small>one time</small></div><ul class="tick"><li>Up to 10 pages + photo gallery</li><li>Online enquiry form</li><li>Google Business setup help</li></ul><a class="btn" href="/business-websites/">See website plans</a></article>
-        <article class="card"><h3>Premium</h3><div class="price">₹19,999 <small>one time</small></div><ul class="tick"><li>Catalogue / price-list pages</li><li>Booking and order enquiry</li><li>6 months support included</li></ul><a class="btn" href="/business-websites/">See website plans</a></article>
-        <article class="card"><span class="tag gold">Custom Website</span><h3 style="margin-top:12px">Your design, your quote</h3><p style="margin-top:10px">Choose a premium paid template or design first. <b style="color:#fff">Final price quote is given after the design and scope are chosen</b> — any paid template licence cost is included in that quote, told clearly before work starts.</p><div class="row" style="margin-top:18px"><a class="btn btn-gold" href="/business-websites/#custom">Custom website option</a></div></article>
-      </div>
-      <p class="note">Pharmacy and medical-store websites are part of our Websites service — licence and pharmacist display, weekly stock board and counter QR. <a href="/business-websites/#pharmacy">See pharmacy websites inside Websites</a>. 50% to start, 50% when live.</p>
+<!-- ================= CTA + CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="cta-card">
+    <span class="eyebrow" data-reveal style="--rd:60ms">Ready when you are</span>
+    <h2 data-reveal style="--rd:140ms">Start free today</h2>
+    <p data-reveal style="--rd:220ms">Open a free app in minutes — no card needed. Or tell us what you need and we set everything up for you.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">CounterVault — Start Free ↗</a>
+      <a class="btn btn-outline" href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">IronVault — Start Free ↗</a>
+      <a class="btn btn-outline" href="mailto:info@nmenterprisesindia.com">Talk to us</a>
     </div>
-  </section>
+  </div>
 
-  <section id="naiyer">
-    <div class="wrap reveal">
-      <p class="eyebrow">Naiyer AI</p>
-      <h2>It prepares. You confirm.</h2>
-      <p class="sub">Naiyer AI lives inside our apps and websites. It reads your business data, prepares today's work — fees pending, dues to collect, low stock — and waits for your one tap.</p>
-      <div class="demo" aria-label="Naiyer AI one-tap demo">
-        <p class="tag">Try the idea · Demo data</p>
-        <div class="line" style="margin-top:14px"><span>Fees reminders ready</span><b>8 members</b></div>
-        <div class="line"><span>Customer dues to collect</span><b>₹12,400</b></div>
-        <div class="line"><span>Low stock items</span><b>3 items</b></div>
-        <div class="row">
-          <button class="btn btn-main" id="demoConfirm" type="button">Confirm ✓</button>
-          <button class="btn" id="demoUndo" type="button">Undo</button>
+  <div class="contact-grid">
+    <div class="contact-copy">
+      <span class="eyebrow" data-reveal>Contact</span>
+      <h2 data-reveal style="--rd:80ms">Tell us what you need</h2>
+      <p data-reveal style="--rd:160ms">Send the enquiry and we reply with the next step — app setup, website quote, or today's steel rate.</p>
+      <div>
+        <div class="contact-line"><b>Email</b><a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a></div>
+        <div class="contact-line"><b>Live now</b>
+          <a href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">counter.nmenterprisesindia.com ↗</a><br>
+          <a href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">gym.nmenterprisesindia.com ↗</a><br>
+          <a href="https://nmenterprisesindia.com" target="_blank" rel="noopener">nmenterprisesindia.com ↗</a></div>
+        <div class="contact-line" style="border-bottom:0"><b>Base</b>Rajpura, Punjab · Service and dispatch across India</div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <form class="enquiry" id="enquiryForm">
+        <div class="form-row">
+          <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Rahul Sharma"></label>
+          <label>Business name<input name="business" autocomplete="organization" placeholder="e.g. Sharma Gym"></label>
         </div>
-        <p id="demoMsg" role="status"></p>
-      </div>
-      <p class="note"><b style="color:#fff">Honest note:</b> Naiyer AI can make mistakes, so nothing is sent or saved without owner confirmation. <a href="/naiyer-ai/">More about Naiyer AI</a></p>
-    </div>
-  </section>
-
-  <section id="steel">
-    <div class="wrap reveal">
-      <p class="eyebrow">Steel almirahs</p>
-      <h2>Dealer rates, made in Rajpura.</h2>
-      <p class="sub">For wholesalers and dealers, dispatched across India. Final bill = exact scale weight × daily rate, so the price is <b>on enquiry</b> with the day's rate. 50% advance, 50% at dispatch, GST invoice on every order.</p>
-      <div class="cta"><a class="btn btn-gold" href="/steel-almirah-wholesale/">Steel almirah wholesale</a><a class="btn" href="#enquiry">Send dealer enquiry</a></div>
-    </div>
-  </section>
-
-  <section id="enquiry">
-    <div class="wrap reveal">
-      <p class="eyebrow">Enquiry</p>
-      <h2>Tell us what you run.</h2>
-      <p class="sub">Gym, shop, salon, pharmacy, manufacturer or steel dealer — send the enquiry and NM Enterprises will contact you. Or email <b>info@nmenterprisesindia.com</b>.</p>
-      <form class="enquiry" id="leadForm" novalidate>
-        <label>Your name<input name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name"></label>
-        <label>Mobile number<input name="phone" type="tel" autocomplete="tel" required maxlength="15" inputmode="tel" placeholder="10-digit mobile"></label>
-        <label>What do you run?
-          <select name="business" required>
-            <option value="">Choose one</option>
-            <option>CounterVault — shop app</option>
-            <option>IronVault — gym app</option>
-            <option>Business website</option>
-            <option>Custom website — design quote</option>
-            <option>Pharmacy website</option>
-            <option>Steel almirah — dealer</option>
-            <option>Naiyer AI — custom system</option>
-            <option>Other</option>
+        <div class="form-row">
+          <label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="10-digit number"></label>
+          <label>City<input name="city" autocomplete="address-level2" placeholder="e.g. Ludhiana"></label>
+        </div>
+        <label>What do you need?
+          <select name="interest" id="interest">
+            <option>CounterVault — shop app (Free start)</option>
+            <option>IronVault — gym app (Free start)</option>
+            <option>Website — Starter ₹4,999</option>
+            <option>Website — Growth ₹9,999</option>
+            <option>Website — Premium ₹19,999</option>
+            <option>Custom Website — quote after design choice</option>
+            <option>Steel almirah — dealer enquiry</option>
+            <option>Custom system / something else</option>
           </select>
         </label>
-        <label>Message<textarea name="message" rows="3" maxlength="600" placeholder="What do you need?"></textarea></label>
-        <label class="consent"><input name="consent" type="checkbox" required><span>I am 18 or older and I agree that NM Enterprises may contact me about this enquiry. See <a href="/privacy/" style="color:var(--mint)">Privacy Policy</a>.</span></label>
+        <label>Message<textarea name="message" placeholder="2–3 lines about your business…"></textarea></label>
+        <label class="consent"><input name="consent" type="checkbox" required><span>I am 18 or older and I agree that NM Enterprises may contact me about this enquiry. See <a href="/privacy/">Privacy Policy</a>.</span></label>
         <div id="turnstileBox"></div>
         <input name="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-        <button class="btn btn-main" type="submit" style="justify-content:center;text-align:center">Send — we will contact you</button>
-        <p id="leadMsg" role="status"></p>
+        <button class="btn btn-primary" type="submit" style="width:100%">Send enquiry
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <div class="form-msg" id="formMsg" aria-live="polite">We reply on your phone / WhatsApp or email.</div>
       </form>
     </div>
-  </section>
-
-  <section id="faq">
-    <div class="wrap reveal">
-      <p class="eyebrow">Questions</p>
-      <h2>What everyone asks.</h2>
-      <details><summary>Are the apps really free?</summary><p>Yes. CounterVault and IronVault Free plans are ₹0 always — no card, no time limit. Paid plans (₹299 / ₹599 / ₹999 per month) add features like entry QR, reports, Naiyer AI and automatic WhatsApp after setup.*</p></details>
-      <details><summary>How does the Custom Website price work?</summary><p>You choose a premium paid template or design first. The final quote depends on that design and the scope, and is given before work starts. Any paid template licence cost is included in the quote — no surprise charges later.*</p></details>
-      <details><summary>Is the website mine?</summary><p>Yes. Domain and hosting for year 1 are included in the package and registered in your name. From year 2 you renew directly with the provider — we do not sit in between.</p></details>
-      <details><summary>Can Naiyer AI make mistakes?</summary><p>Yes, like any AI. That is why Naiyer AI only prepares the work and the owner confirms with one tap before anything is sent, saved or charged.</p></details>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="cols">
-      <div class="col"><h4>NM Enterprises</h4><a href="/">Home</a><a href="#enquiry">Enquiry</a><a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a><a href="https://www.instagram.com/nm.enterprises.rajpura/">Instagram</a></div>
-      <div class="col"><h4>Apps</h4><a href="/countervault-shop-app/">CounterVault — shop app</a><a href="https://counter.nmenterprisesindia.com/">Start CounterVault Free</a><a href="/ironvault-gym-app/">IronVault — gym app</a><a href="https://gym.nmenterprisesindia.com/">Start IronVault Free</a></div>
-      <div class="col"><h4>Services</h4><a href="/business-websites/">Business Websites</a><a href="/business-websites/#custom">Custom Website</a><a href="/business-websites/#pharmacy">Pharmacy websites</a><a href="/naiyer-ai/">Naiyer AI</a><a href="/steel-almirah-wholesale/">Steel Almirah Wholesale</a></div>
-      <div class="col"><h4>Legal</h4><a href="/terms/">Terms &amp; Conditions</a><a href="/privacy/">Privacy Policy</a></div>
-    </div>
-    <p class="legal-note">* Conditions apply: app features depend on plan; automatic WhatsApp is included in Pro (NM number, 500 utility messages/month) and Premium (your own eligible business number, fair-use up to 2,000 utility messages/month) after payment, official setup and verification. Custom Website final quote is given after design and scope are chosen, including any paid template licence cost. Naiyer AI can make mistakes — owner confirmation is required before sending, saving or charging. Full details in the <a href="/terms/" style="color:var(--mint)">Terms &amp; Conditions</a> and <a href="/privacy/" style="color:var(--mint)">Privacy Policy</a>.</p>
-    <p class="legal-note">© NM Enterprises, Rajpura, Punjab, India.</p>
   </div>
-</footer>
 
-<button id="chatBtn" type="button" aria-expanded="false">✦ Naiyer AI</button>
-<div id="chatPanel" aria-hidden="true" role="dialog" aria-label="Naiyer AI chat">
-  <div id="chatHead"><span>Naiyer AI ✦</span><button id="chatClose" type="button" aria-label="Close chat">✕</button></div>
-  <div id="chatMsgs"></div>
-  <form id="chatForm"><input id="chatInput" type="text" placeholder="Ask about apps, websites, prices…" autocomplete="off" maxlength="500"><button type="submit">Send</button></form>
-  <button id="chatHuman" type="button">Talk to a real person</button>
+  <div class="faq">
+    <div>
+      <span class="eyebrow" data-reveal>Questions</span>
+      <h2 data-reveal style="--rd:80ms;font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.05;letter-spacing:-.02em">Before you start.</h2>
+    </div>
+    <div class="faq-list">
+      <details><summary>Is free really free?</summary><p>Yes. Both apps start on the Free plan — ₹0, no card needed. Paid plans start at ₹299/mo, only when your business grows. If a plan ends you return to Free and your data stays safe.</p></details>
+      <details><summary>What if Naiyer AI makes a mistake?</summary><p>Naiyer only prepares. You see everything before Confirm, and Undo is one tap. Nothing is final without the owner — AI can make mistakes, so check before you Confirm.</p></details>
+      <details><summary>What does ₹4,999 include?</summary><p>Your website, plus domain and hosting for the first year — registered in your name, not ours. Payment is 50% to start and 50% when the site is live.</p></details>
+      <details><summary>Why is there no almirah price?</summary><p>Steel rates change daily and billing is exact weight × daily rate. Enquire and you get today's correct dealer rate.</p></details>
+    </div>
+  </div>
+
+
+  <div class="legal">
+    <div class="legal-grid">
+      <article class="legal-card" id="terms">
+        <span class="eyebrow">Legal</span>
+        <h2>Terms &amp; Conditions</h2>
+        <p class="legal-updated">NM Enterprises, Rajpura, Punjab · Services for business owners aged 18+ · Contact: <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a></p>
+
+        <h3>1. Apps — Free and paid plans*</h3>
+        <ul>
+          <li><a href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">CounterVault</a> (shops) and <a href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">IronVault</a> (gyms) both start on the <b>Free plan — ₹0, no card needed</b>.</li>
+          <li>Paid plans: <b>Basic ₹299/mo, Pro ₹599/mo, Premium ₹999/mo</b>. Features included in each plan are shown inside the app before you pay.</li>
+          <li>If a paid plan ends, the app returns to Free and <b>your data stays safe</b>.*</li>
+        </ul>
+
+        <h3>2. Naiyer AI — owner confirms*</h3>
+        <p><b>Naiyer AI can make mistakes.</b> Naiyer only <b>prepares</b> work — bills, fee entries, stock alerts, reports and messages become final only after the <b>owner taps Confirm</b>. Always check amounts, names and GST figures before confirming; use Undo where shown. Naiyer AI is not a CA, lawyer or doctor, and does not give tax, legal or medical advice.</p>
+
+        <h3>3. Automatic WhatsApp*</h3>
+        <p>Automatic WhatsApp is included in <b>Pro</b> (NM number, 500 utility messages/month) and <b>Premium</b> (your own eligible number, fair-use 2,000/month). It normally activates in <b>3–7 business days</b>, after payment, number verification and template approval; one-tap WhatsApp is used until then. Marketing / promotional bulk messages are not included.*</p>
+
+        <h3>4. Websites — including Custom Website*</h3>
+        <ul>
+          <li>Starter ₹4,999 · Growth ₹9,999 · Premium ₹19,999. Domain + hosting for year 1 are registered <b>in your name</b>; renewal after year 1 is payable by you.*</li>
+          <li><b>Custom Website:</b> many premium templates and designs are <b>paid, not free</b>. You first choose the design/template and scope — the <b>final price quote is given only after that</b>, with any template licence cost clearly included in the quote.*</li>
+          <li>Pharmacy / medical store websites are part of this same Websites service. Prescription upload, where provided, is enquiry-only for pharmacist verification — never online sale, auto-confirmation, or medical advice.</li>
+          <li>You are responsible for the text, photos, logo and licences you give us for your website.</li>
+        </ul>
+
+        <h3>5. Payment &amp; refund*</h3>
+        <ul>
+          <li>Websites: <b>50% to start, 50% when the site is live</b>. Custom Website work starts after the quote is accepted and advance is paid.</li>
+          <li>App paid plans activate after payment confirmation.</li>
+          <li>Third-party costs already purchased in your name — domain, hosting, paid template/design licence — are <b>non-refundable</b> once purchased.*</li>
+          <li>If NM Enterprises cannot deliver the agreed service, the unused advance for work not done will be refunded. Work already completed is chargeable.*</li>
+        </ul>
+
+        <h3>6. Steel almirahs — wholesale only*</h3>
+        <p>Wholesale / dealer orders only. Steel rates change daily and billing is <b>exact weight × the daily rate</b>, quoted on enquiry. Payment: <b>50% advance, 50% at dispatch</b>. Dispatch is available across India; transport charges apply as quoted for your order.*</p>
+
+        <h3>7. Your account &amp; responsibilities</h3>
+        <ul>
+          <li>Keep your login, PIN and OTP private. Activity done from your account is treated as done by you or your staff.</li>
+          <li>Enter correct business data and keep your own records for GST / CA filing. App reports are a help, not a substitute for your CA.</li>
+          <li>Do not misuse the apps — no spam, fraud, or uploading content you have no right to use.</li>
+        </ul>
+
+        <h3>8. Service availability &amp; price changes*</h3>
+        <p>We work to keep apps and websites running, but uninterrupted service is not guaranteed; maintenance or third-party outages can happen. Prices may change for future purchases — a plan or quote already paid for is honoured for its paid period / agreed scope.*</p>
+
+        <h3>9. Contact</h3>
+        <p>Questions about these terms: <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a> · <a href="https://nmenterprisesindia.com" target="_blank" rel="noopener">nmenterprisesindia.com</a></p>
+        <p class="legal-updated">* Conditions marked with * apply as written in that point. If anything is unclear, ask us before paying — we will confirm in writing.</p>
+      </article>
+
+      <article class="legal-card" id="privacy">
+        <span class="eyebrow">Legal</span>
+        <h2>Privacy Policy</h2>
+        <p class="legal-updated">NM Enterprises, Rajpura, Punjab · Contact: <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a></p>
+
+        <h3>1. Your business data is yours</h3>
+        <p>Members, customers, bills, stock, fees and reports you enter in <a href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">CounterVault</a> or <a href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">IronVault</a> belong to your business. Changing or ending a paid plan does not delete them — the app returns to Free and your data stays safe.*</p>
+
+        <h3>2. What we collect</h3>
+        <ul>
+          <li><b>Enquiry details</b> you send us: name, business name, phone/WhatsApp, city and your message.</li>
+          <li><b>Account &amp; business data</b> you enter in the apps to run your shop or gym.</li>
+          <li><b>Basic technical data</b> needed for login, security and keeping the service running (for example session cookies).</li>
+        </ul>
+
+        <h3>3. How we use it</h3>
+        <p>Only to reply to your enquiry, set up and run the service you asked for, provide support, process payments, send service messages you have enabled (such as WhatsApp reminders*), and keep accounts secure. <b>We do not sell your personal data.</b></p>
+
+        <h3>4. Naiyer AI &amp; your data*</h3>
+        <p>Naiyer AI prepares work inside your account and <b>nothing is final until you confirm it</b>. Because AI can make mistakes, review AI-prepared entries before confirming. Do not enter data into the apps that you have no right to use.</p>
+
+        <h3>5. Sharing</h3>
+        <p>Data is shared only with service providers needed to run the service — such as hosting, email, payment and WhatsApp providers — and only as needed for that work, or where the law requires it. Your customer/member lists are not given to other businesses for marketing.</p>
+
+        <h3>6. Sensitive enquiries*</h3>
+        <p>Prescriptions sent through a pharmacy/medical store website enquiry go for <b>pharmacist verification only</b> — never for online sale, ads or offers — and Naiyer AI never gives medical advice or doses. Send sensitive documents only through the channel agreed with the business, not on personal numbers.</p>
+
+        <h3>7. Security</h3>
+        <p>Accounts are protected with login/PIN and owner-confirmation steps. No online system can promise 100% security, so keep your password, PIN and OTP private and tell us immediately at <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a> if you suspect misuse.</p>
+
+        <h3>8. Retention &amp; deletion*</h3>
+        <p>We keep account data while your account is active and as needed for billing, tax and legal records. You may request correction or deletion of your personal data by email; copies required by law or kept in routine backups may remain for the period required.*</p>
+
+        <h3>9. Your rights (DPDP)</h3>
+        <p>You may ask what personal data we hold about you, ask for correction, or raise a privacy grievance — write to <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a> and we will respond. Services are for business owners aged 18+; we do not knowingly collect children's data.</p>
+
+        <h3>10. Cookies &amp; updates</h3>
+        <p>Essential cookies/local storage are used for login sessions and preferences. If this policy changes, the updated version will be posted on this website.</p>
+        <p class="legal-updated">* Conditions marked with * apply as written in that point.</p>
+      </article>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><span class="brand-mark">▲</span>NM <small>Enterprises</small></a>
+      <p>Free apps, websites and steel almirahs — with Naiyer AI, under the owner's control.</p>
+    </div>
+    <div class="footer-cols">
+      <div><h3>Apps — Free</h3>
+        <a href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">CounterVault — Shops ↗</a>
+        <a href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">IronVault — Gyms ↗</a>
+        <a href="#apps">Paid plans ₹299/mo+</a></div>
+      <div><h3>Websites</h3>
+        <a href="#websites">Starter ₹4,999</a>
+        <a href="#websites">Growth ₹9,999</a>
+        <a href="#websites">Premium ₹19,999</a>
+        <a href="#websites">Custom Website — Quote*</a></div>
+      <div><h3>More</h3>
+        <a href="#steel">Steel almirah — dealers</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="#contact">Enquiry</a>
+        <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a>
+        <a href="https://nmenterprisesindia.com" target="_blank" rel="noopener">nmenterprisesindia.com ↗</a></div>
+    </div>
+  </footer>
+  <p class="copyright">© <span id="year">2027</span> NM Enterprises · Rajpura, Punjab · GST / Udyam registered<br>Services for business owners aged 18+</p>
+</section>
 </div>
 
-<button id="quickBtn" type="button" aria-expanded="false" aria-controls="quickMenu">☰ Quick menu</button>
-<nav id="quickMenu" aria-label="Quick menu">
-  <a href="https://counter.nmenterprisesindia.com/">CounterVault — Start Free</a>
-  <a href="https://gym.nmenterprisesindia.com/">IronVault — Start Free</a>
-  <a href="/countervault-shop-app/">CounterVault details</a>
-  <a href="/ironvault-gym-app/">IronVault details</a>
-  <a href="/business-websites/">Website plans ₹4,999+</a>
-  <a href="/business-websites/#custom">Custom Website quote</a>
-  <a href="/naiyer-ai/">Naiyer AI</a>
-  <a href="/steel-almirah-wholesale/">Steel — today's rate</a>
-  <a href="#enquiry">Send enquiry</a>
-  <a href="/terms/">Terms</a>
-  <a href="/privacy/">Privacy</a>
-</nav>
+<!-- ================= SIDE BOX ================= -->
+<div class="side-overlay" id="sideOverlay" aria-hidden="true"></div>
+<aside class="side-box" id="sideBox" aria-label="Quick access side box" data-lenis-prevent>
+  <div class="side-head">
+    <div>
+      <span class="logo">NM Enterprises</span>
+      <small>Quick access · Live</small>
+    </div>
+    <button class="side-close" id="sideClose" type="button" aria-label="Close side box">×</button>
+  </div>
+  <a class="side-cta" href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener">CounterVault — Start Free ↗</a>
+  <a class="side-cta" style="background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line-strong)" href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener">IronVault — Start Free ↗</a>
+  <p class="side-note">Free ₹0 · No card needed</p>
+  <div class="side-group">
+    <h3>Apps</h3>
+    <a class="side-link" href="https://counter.nmenterprisesindia.com/" target="_blank" rel="noopener"><span><b>CounterVault</b><span>Shops — billing, stock, udhaar</span></span><em>Free ↗</em></a>
+    <a class="side-link" href="https://gym.nmenterprisesindia.com/" target="_blank" rel="noopener"><span><b>IronVault</b><span>Gyms — members, fees</span></span><em>Free ↗</em></a>
+    <a class="side-link" href="#apps"><span><b>Paid plans</b><span>Grow first, then pay</span></span><em>₹299/mo+</em></a>
+  </div>
+  <div class="side-group">
+    <h3>Websites</h3>
+    <a class="side-link" href="#contact" data-plan="Website — Starter ₹4,999"><span><b>Starter</b><span>Your first website</span></span><em>₹4,999</em></a>
+    <a class="side-link" href="#contact" data-plan="Website — Growth ₹9,999"><span><b>Growth</b><span>Most chosen</span></span><em>₹9,999</em></a>
+    <a class="side-link" href="#contact" data-plan="Website — Premium ₹19,999"><span><b>Premium</b><span>Custom design + animation</span></span><em>₹19,999</em></a>
+    <a class="side-link" href="#contact" data-plan="Custom Website — quote after design choice"><span><b>Custom Website</b><span>Paid premium design of your choice*</span></span><em>Quote*</em></a>
+  </div>
+  <div class="side-group">
+    <h3>More</h3>
+    <a class="side-link" href="#contact" data-plan="Steel almirah — dealer enquiry"><span><b>Steel almirah</b><span>Wholesale · 7 models</span></span><em>Today's rate</em></a>
+    <a class="side-link" href="/terms/"><span><b>Terms &amp; Conditions</b><span>Plans, payment, Naiyer AI*</span></span><em>→</em></a>
+    <a class="side-link" href="/privacy/"><span><b>Privacy Policy</b><span>Your data, your control</span></span><em>→</em></a>
+    <a class="side-link" href="#contact"><span><b>Talk to us</b><span>We set everything up for you</span></span><em>→</em></a>
+  </div>
+  <div class="side-foot">
+    <a href="mailto:info@nmenterprisesindia.com">info@nmenterprisesindia.com</a><br>
+    Rajpura, Punjab · Service &amp; dispatch across India
+  </div>
+</aside>
 
+<!-- ================= NAIYER AI CHAT ================= -->
+<button class="chat-toggle" id="chatToggle" type="button" aria-label="Open Naiyer AI chat" aria-expanded="false" aria-controls="chatPanel">✦ Naiyer AI</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Naiyer AI chat" aria-hidden="true" data-lenis-prevent>
+  <div class="chat-head">
+    <span>Naiyer AI ✦<small>Prepares work · Owner confirms</small></span>
+    <button class="chat-close" id="chatClose" type="button" aria-label="Close Naiyer AI chat">✕</button>
+  </div>
+  <div class="chat-msgs" id="chatMsgs" aria-live="polite"></div>
+  <form class="chat-form" id="chatForm">
+    <input id="chatInput" type="text" placeholder="Ask about apps, websites, prices…" autocomplete="off" maxlength="500" aria-label="Message Naiyer AI">
+    <button type="submit">Send</button>
+  </form>
+  <button class="chat-human" id="chatHuman" type="button">Talk to a real person</button>
+</div>
+<button class="side-toggle" id="sideToggle" type="button" aria-label="Open quick access side box" aria-expanded="false">☰ Quick menu</button>
+
+<script src="assets/lenis.min.js"></script>
+<script src="assets/three.min.js"></script>
 <script>
 (function(){
 "use strict";
-var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.getElementById("year").textContent = new Date().getFullYear();
 
-/* ---------- WebGL Earth (procedural, lightweight) ---------- */
-(function planet(){
-  var canvas=document.getElementById("planet");
-  var gl=null;
-  try{gl=canvas.getContext("webgl",{alpha:true,antialias:false,depth:false,stencil:false,powerPreference:"low-power"})||canvas.getContext("experimental-webgl");}catch(e){}
-  if(!gl){canvas.style.display="none";return;}
-  var vs="attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}";
-  var fs=[
-  "precision highp float;varying vec2 v;uniform float t;uniform vec2 res;uniform float scroll;",
-  "float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}",
-  "float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}",
-  "float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*noise(p);p*=2.03;a*=.5;}return s;}",
-  "void main(){",
-  " vec2 uv=v;uv.x*=res.x/res.y;",
-  " float swing=sin(scroll*3.14159)*.38;",
-  " vec2 c=vec2(swing,-.92+scroll*.55);",
-  " float R=mix(1.28,.92,scroll);",
-  " vec2 d=uv-c;float r=length(d)/R;",
-  " vec3 col=vec3(0.);float alpha=0.;",
-  " vec2 sp=floor(v*vec2(res.x/res.y,1.)*90.);float star=step(.997,hash(sp));",
-  " col+=vec3(.8,.88,1.)*star*.55;alpha=max(alpha,star*.55);",
-  " float halo=smoothstep(1.45,1.0,r);col+=vec3(.16,.42,.85)*halo*.38;alpha=max(alpha,halo*.5);",
-  " if(r<1.){",
-  "  float z=sqrt(1.-r*r);vec3 n=normalize(vec3(d/R,z));",
-  "  float lon=atan(n.x,n.z)+t*.016;float lat=asin(clamp(n.y,-1.,1.));",
-  "  vec2 mp=vec2(lon*1.6,lat*2.6);",
-  "  float land=smoothstep(.52,.56,fbm(mp+fbm(mp*1.7)*1.4));",
-  "  float cloud=smoothstep(.58,.78,fbm(mp*2.2+vec2(t*.008,0.)));",
-  "  vec3 sun=normalize(vec3(-.65,.45,.62));float dif=max(dot(n,sun),0.);",
-  "  vec3 ocean=mix(vec3(.015,.09,.28),vec3(.05,.32,.62),dif);",
-  "  vec3 ground=mix(vec3(.02,.16,.10),vec3(.24,.52,.30),dif);",
-  "  ground=mix(ground,vec3(.55,.48,.28),smoothstep(.35,.85,fbm(mp*3.1))*.45*dif);",
-  "  vec3 surf=mix(ocean,ground,land);",
-  "  float night=smoothstep(.25,-.15,dif);",
-  "  float lights=land*night*step(.86,noise(mp*46.));",
-  "  surf+=vec3(1.,.72,.3)*lights*1.4;",
-  "  surf=mix(surf,vec3(.92,.96,1.)*(.25+.75*dif),cloud*.55);",
-  "  float rim=pow(1.-z,2.6);surf+=vec3(.3,.62,1.)*rim*.85;",
-  "  surf*= .32+.85*dif+.18;",
-  "  col=surf;alpha=1.;",
-  " }",
-  " gl_FragColor=vec4(col,alpha);",
-  "}"].join("\n");
-  function sh(type,src){var s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);return gl.getShaderParameter(s,gl.COMPILE_STATUS)?s:null;}
-  var vsh=sh(gl.VERTEX_SHADER,vs),fsh=sh(gl.FRAGMENT_SHADER,fs);
-  if(!vsh||!fsh){canvas.style.display="none";return;}
-  var prog=gl.createProgram();gl.attachShader(prog,vsh);gl.attachShader(prog,fsh);gl.linkProgram(prog);
-  if(!gl.getProgramParameter(prog,gl.LINK_STATUS)){canvas.style.display="none";return;}
-  gl.useProgram(prog);
-  var buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
-  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
-  var loc=gl.getAttribLocation(prog,"p");gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
-  var uT=gl.getUniformLocation(prog,"t"),uR=gl.getUniformLocation(prog,"res"),uS=gl.getUniformLocation(prog,"scroll");
-  var dpr=Math.min(window.devicePixelRatio||1,1.5);
-  function resize(){var w=Math.floor(window.innerWidth*dpr),h=Math.floor(window.innerHeight*dpr);if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h);}}
-  resize();window.addEventListener("resize",resize,{passive:true});
-  var scrollP=0,targetP=0,start=performance.now(),running=true;
-  function onScroll(){var max=document.documentElement.scrollHeight-window.innerHeight;targetP=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;}
-  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
-  document.addEventListener("visibilitychange",function(){running=!document.hidden;if(running)requestAnimationFrame(frame);});
-  function frame(now){
-    if(!running)return;
-    scrollP+=(targetP-scrollP)*.06;
-    gl.uniform1f(uT,reduced?40:(now-start)/1000);
-    gl.uniform2f(uR,canvas.width,canvas.height);
-    gl.uniform1f(uS,scrollP);
-    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
-    if(!reduced)requestAnimationFrame(frame);
+/* Lenis smooth scroll */
+var lenis = null;
+var coarsePointer = window.matchMedia("(pointer: coarse)").matches;
+if (!reduced && !coarsePointer && typeof Lenis !== "undefined") {
+  try {
+    lenis = new Lenis({ duration: 1.15, smoothWheel: true, syncTouch: false });
+    var rafLoop = function(t){ lenis.raf(t); requestAnimationFrame(rafLoop); };
+    requestAnimationFrame(rafLoop);
+  } catch(e){ lenis = null; }
+}
+var sideToggle = document.getElementById("sideToggle"),
+    sideClose = document.getElementById("sideClose"),
+    sideOverlay = document.getElementById("sideOverlay"),
+    sideOpenedAt = 0;
+function setSide(open){
+  document.body.classList.toggle("side-open", open);
+  sideToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  sideToggle.textContent = open ? "✕ Close" : "☰ Quick menu";
+  sideToggle.setAttribute("aria-label", open ? "Close quick access side box" : "Open quick access side box");
+  if (open) sideOpenedAt = Date.now();
+  /* never stop page scroll — quick menu must not lock the page */
+}
+sideToggle.addEventListener("click", function(){ setSide(!document.body.classList.contains("side-open")); });
+sideClose.addEventListener("click", function(){ setSide(false); sideToggle.focus(); });
+sideOverlay.addEventListener("click", function(){ setSide(false); });
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape" && document.body.classList.contains("side-open")) { setSide(false); sideToggle.focus(); }
+});
+/* scrolling the page itself closes the menu (menu's own inner scroll does not) */
+window.addEventListener("scroll", function(){
+  if (document.body.classList.contains("side-open") && Date.now() - sideOpenedAt > 400) setSide(false);
+}, { passive: true });
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener("click", function(e){
+    var id = a.getAttribute("href");
+    if (id.length < 2) return;
+    var target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    setSide(false); /* close first, then scroll — order matters */
+    if (lenis) lenis.scrollTo(target, { offset: -10 });
+    else target.scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+    try { history.replaceState(null, "", id); } catch(err){}
+  });
+});
+
+/* staggered reveal */
+var revealEls = document.querySelectorAll("[data-reveal]");
+if (reduced || !("IntersectionObserver" in window)) {
+  revealEls.forEach(function(el){ el.classList.add("in"); });
+} else {
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.01, rootMargin: "0px 0px 12% 0px" });
+  revealEls.forEach(function(el){
+    var r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) el.classList.add("in");
+    else io.observe(el);
+  });
+}
+
+/* Naiyer AI demo */
+var tasks = [
+  { ask:"Collect Rahul's ₹1,500 fee", reply:"Ready — Rahul Sharma, Monthly Plan, ₹1,500. Confirm?", done:"✓ Fee collected — Rahul Sharma ₹1,500 PAID" },
+  { ask:"Atta 10kg is down to 4 — set an alert", reply:"Ready — low-stock alert for Atta 10kg + supplier order note. Confirm?", done:"✓ Alert set — you will be reminded before stock ends" },
+  { ask:"Send today's sales summary", reply:"Ready — today's sales ₹9,240, 38 bills, GST report ready. Confirm?", done:"✓ Report ready — set to send to your CA" }
+];
+var confirmBtn = document.getElementById("naiyerConfirm"),
+    askEl = document.getElementById("naiyerAsk"),
+    replyEl = document.getElementById("naiyerReply"),
+    statusEl = document.getElementById("naiyerStatus"), ti = 0;
+confirmBtn.addEventListener("click", function(){
+  if (confirmBtn.classList.contains("done")) {
+    ti = (ti + 1) % tasks.length;
+    askEl.textContent = tasks[ti].ask;
+    replyEl.textContent = tasks[ti].reply;
+    confirmBtn.classList.remove("done");
+    confirmBtn.textContent = "✓ One-tap Confirm";
+    statusEl.textContent = "New work is ready — tap Confirm again";
+  } else {
+    confirmBtn.classList.add("done");
+    confirmBtn.textContent = "✓ Done! Next task →";
+    statusEl.textContent = tasks[ti].done;
   }
-  requestAnimationFrame(frame);
-  if(reduced){setTimeout(function(){onScroll();scrollP=targetP;requestAnimationFrame(frame);},60);}
-})();
-
-/* ---------- Reveal on scroll (content visible without JS animation) ---------- */
-var reveals=document.querySelectorAll(".reveal");
-if("IntersectionObserver" in window&&!reduced){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.08});
-  reveals.forEach(function(el){io.observe(el);});
-}else{reveals.forEach(function(el){el.classList.add("in");});}
-
-/* ---------- Quick menu ---------- */
-var qBtn=document.getElementById("quickBtn"),qMenu=document.getElementById("quickMenu");
-function setQuick(open){qMenu.classList.toggle("open",open);qBtn.setAttribute("aria-expanded",open?"true":"false");}
-qBtn.addEventListener("click",function(e){e.stopPropagation();setQuick(!qMenu.classList.contains("open"));});
-qMenu.addEventListener("click",function(e){if(e.target.tagName==="A")setQuick(false);});
-document.addEventListener("click",function(e){if(qMenu.classList.contains("open")&&!qMenu.contains(e.target)&&e.target!==qBtn)setQuick(false);});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"){setQuick(false);setChat(false);}});
-
-/* ---------- Naiyer one-tap demo ---------- */
-var demoMsg=document.getElementById("demoMsg"),demoState="ready";
-document.getElementById("demoConfirm").addEventListener("click",function(){
-  if(demoState==="done"){demoMsg.textContent="Already confirmed. Tap Undo to try again.";return;}
-  demoState="done";demoMsg.textContent="Done ✓ Reminders prepared and confirmed by owner. (Demo — nothing was sent.)";
-});
-document.getElementById("demoUndo").addEventListener("click",function(){
-  demoState="ready";demoMsg.textContent="Undone. Naiyer AI is waiting for your confirmation again.";
 });
 
-/* ---------- Enquiry form (live endpoint) ---------- */
-var form=document.getElementById("leadForm"),leadMsg=document.getElementById("leadMsg");
-window._tsToken="";
-fetch("https://ai.nmenterprisesindia.com/config").then(function(r){return r.json();}).then(function(cfg){
-  if(!cfg||!cfg.turnstile_site_key)return;
-  var s=document.createElement("script");s.src="https://challenges.cloudflare.com/turnstile/v0/api.js";s.async=true;
-  s.onload=function(){try{window.turnstile.render("#turnstileBox",{sitekey:cfg.turnstile_site_key,callback:function(tok){window._tsToken=tok;},"expired-callback":function(){window._tsToken="";}});}catch(e){}};
+/* plan preselect + enquiry email */
+var interest = document.getElementById("interest");
+document.querySelectorAll("[data-plan]").forEach(function(a){
+  a.addEventListener("click", function(){
+    var v = a.getAttribute("data-plan");
+    for (var i = 0; i < interest.options.length; i++) {
+      if (interest.options[i].text === v) { interest.selectedIndex = i; break; }
+    }
+  });
+});
+/* live enquiry endpoint (ai.nmenterprisesindia.com/lead); email fallback */
+window._tsToken = "";
+var cfgCtrl = ("AbortController" in window) ? new AbortController() : null;
+setTimeout(function(){ if (cfgCtrl) cfgCtrl.abort(); }, 4000);
+fetch("https://ai.nmenterprisesindia.com/config", { signal: cfgCtrl ? cfgCtrl.signal : undefined })
+.then(function(r){ return r.json(); }).then(function(cfg){
+  if (!cfg || !cfg.turnstile_site_key) return;
+  var s = document.createElement("script");
+  s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js"; s.async = true;
+  s.onload = function(){ try { window.turnstile.render("#turnstileBox", { sitekey: cfg.turnstile_site_key,
+    callback: function(tok){ window._tsToken = tok; },
+    "expired-callback": function(){ window._tsToken = ""; } }); } catch(e){} };
   document.head.appendChild(s);
 }).catch(function(){});
-var sending=false;
-form.addEventListener("submit",function(e){
-  e.preventDefault();if(sending)return;
-  var d=new FormData(form);
-  var name=String(d.get("name")||"").trim(),phone=String(d.get("phone")||"").replace(/[^0-9]/g,""),business=String(d.get("business")||""),consent=d.get("consent")==="on";
-  if(name.length<2){leadMsg.textContent="Please write your name.";return;}
-  if(phone.length<10){leadMsg.textContent="Please write a correct 10-digit mobile number.";return;}
-  if(!business){leadMsg.textContent="Please choose what you run.";return;}
-  if(!consent){leadMsg.textContent="Please tick the consent box so we can contact you.";return;}
-  sending=true;var btn=form.querySelector('button[type="submit"]');if(btn)btn.disabled=true;
-  leadMsg.textContent="Sending…";
-  var lead={name:name,phone:phone,business:business,message:String(d.get("message")||""),consent:true,age_confirmed:true,hp:d.get("hp")||"",turnstile_token:window._tsToken||""};
-  fetch("https://ai.nmenterprisesindia.com/lead",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(lead)})
-  .then(function(r){if(!r.ok)throw new Error("x");leadMsg.textContent="Done ✓ NM Enterprises will contact you soon.";form.reset();sending=false;if(btn)btn.disabled=false;})
-  .catch(function(){sending=false;if(btn)btn.disabled=false;leadMsg.textContent="Could not send right now. Please email info@nmenterprisesindia.com.";});
+var enquirySending = false;
+document.getElementById("enquiryForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  if (enquirySending) return;
+  var form = e.target, f = new FormData(form), msgEl = document.getElementById("formMsg");
+  var name = String(f.get("name") || "").trim();
+  var phone = String(f.get("phone") || "").replace(/[^0-9]/g, "");
+  var consent = f.get("consent") === "on";
+  if (name.length < 2) { msgEl.textContent = "Please write your name."; return; }
+  if (phone.length < 10) { msgEl.textContent = "Please write a correct 10-digit mobile number."; return; }
+  if (!consent) { msgEl.textContent = "Please tick the consent box so we can contact you."; return; }
+  var detail = ["Business: " + (f.get("business") || "-"), "City: " + (f.get("city") || "-"),
+    "I need: " + f.get("interest"), "", f.get("message") || ""].join("\n");
+  var lead = { name: name, phone: phone, business: String(f.get("interest") || ""),
+    message: detail, consent: true, age_confirmed: true,
+    hp: f.get("hp") || "", turnstile_token: window._tsToken || "" };
+  enquirySending = true;
+  var btn = form.querySelector('button[type="submit"]');
+  if (btn) btn.disabled = true;
+  msgEl.textContent = "Sending…";
+  var leadCtrl = ("AbortController" in window) ? new AbortController() : null;
+  setTimeout(function(){ if (leadCtrl) leadCtrl.abort(); }, 15000);
+  fetch("https://ai.nmenterprisesindia.com/lead", { method: "POST",
+    headers: { "Content-Type": "application/json" }, body: JSON.stringify(lead),
+    signal: leadCtrl ? leadCtrl.signal : undefined })
+  .then(function(r){ if (!r.ok) throw new Error("lead"); return r; })
+  .then(function(){
+    msgEl.textContent = "Done ✓ NM Enterprises will contact you soon.";
+    form.reset(); enquirySending = false; if (btn) btn.disabled = false;
+  })
+  .catch(function(){
+    enquirySending = false; if (btn) btn.disabled = false;
+    msgEl.textContent = "Opening your email app — press Send there and your enquiry reaches us.";
+    window.location.href = "mailto:info@nmenterprisesindia.com?subject=" +
+      encodeURIComponent("Enquiry — " + f.get("interest")) + "&body=" +
+      encodeURIComponent(["Name: " + name, "Phone/WhatsApp: " + phone, detail].join("\n"));
+  });
 });
 
-/* ---------- Naiyer AI chat (live endpoint + fallback) ---------- */
-var chatBtn=document.getElementById("chatBtn"),chatPanel=document.getElementById("chatPanel"),chatMsgs=document.getElementById("chatMsgs"),chatForm=document.getElementById("chatForm"),chatInput=document.getElementById("chatInput");
-var greeted=false,busy=false,history=[];
-function addMsg(text,who){var div=document.createElement("div");div.className="msg "+who;div.textContent=text;chatMsgs.appendChild(div);chatMsgs.scrollTop=chatMsgs.scrollHeight;}
-function setChat(open){
-  chatPanel.classList.toggle("open",open);
-  chatPanel.setAttribute("aria-hidden",open?"false":"true");
-  chatBtn.setAttribute("aria-expanded",open?"true":"false");
-  if(open&&!greeted){greeted=true;addMsg("Hello! I am Naiyer AI ✦ Ask me about CounterVault, IronVault, website prices or steel almirahs. Apps start Free ₹0.","bot");}
-  if(open)setTimeout(function(){chatInput.focus();},60);
+
+/* Naiyer AI chat — live endpoint + fallback.
+   Close fix: outside tap/click, ✕ button and Esc all close it;
+   page scroll is never locked, so scroll + quick menu work after close. */
+var chatToggle = document.getElementById("chatToggle"),
+    chatPanel = document.getElementById("chatPanel"),
+    chatClose = document.getElementById("chatClose"),
+    chatMsgs = document.getElementById("chatMsgs"),
+    chatForm = document.getElementById("chatForm"),
+    chatInput = document.getElementById("chatInput");
+var chatGreeted = false, chatBusy = false, chatHistory = [];
+function chatOpen(){ return chatPanel.classList.contains("open"); }
+function addChatMsg(text, who){
+  var div = document.createElement("div");
+  div.className = "msg" + (who === "user" ? " user" : "");
+  div.textContent = text;
+  chatMsgs.appendChild(div);
+  chatMsgs.scrollTop = chatMsgs.scrollHeight;
 }
-chatBtn.addEventListener("click",function(){setChat(!chatPanel.classList.contains("open"));});
-document.getElementById("chatClose").addEventListener("click",function(){setChat(false);});
+function setChat(open, refocus){
+  chatPanel.classList.toggle("open", open);
+  chatPanel.setAttribute("aria-hidden", open ? "false" : "true");
+  chatToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  chatToggle.setAttribute("aria-label", open ? "Close Naiyer AI chat" : "Open Naiyer AI chat");
+  if (open) {
+    setSide(false); /* one floating panel at a time */
+    if (!chatGreeted) {
+      chatGreeted = true;
+      addChatMsg("Hello! I am Naiyer AI ✦ Ask me about CounterVault, IronVault, website prices or steel almirahs. Apps start Free \u20B90.", "bot");
+    }
+  } else if (refocus) {
+    chatToggle.focus();
+  }
+  /* never lock page scroll — no overflow/position changes on body */
+}
+chatToggle.addEventListener("click", function(){ setChat(!chatOpen(), false); });
+chatClose.addEventListener("click", function(){ setChat(false, true); });
+/* tapping/clicking anywhere outside the panel (or its toggle) closes it */
+document.addEventListener("pointerdown", function(e){
+  if (!chatOpen()) return;
+  if (chatPanel.contains(e.target) || chatToggle.contains(e.target)) return;
+  setChat(false, false);
+}, true);
+document.addEventListener("keydown", function(e){
+  if (e.key === "Escape" && chatOpen()) setChat(false, true);
+});
 function fallbackAnswer(q){
-  q=q.toLowerCase();
-  if(q.indexOf("counter")>-1||q.indexOf("shop")>-1||q.indexOf("billing")>-1)return "CounterVault is our shop app — billing, stock and dues. It starts Free ₹0; Basic ₹299, Pro ₹599, Premium ₹999/month. Start here: counter.nmenterprisesindia.com";
-  if(q.indexOf("iron")>-1||q.indexOf("gym")>-1)return "IronVault is our gym app — members, fees, attendance and entry QR. It starts Free ₹0; Basic ₹299, Pro ₹599, Premium ₹999/month. Start here: gym.nmenterprisesindia.com";
-  if(q.indexOf("custom")>-1)return "For a Custom Website, you choose a premium paid design first and the final quote is given after design and scope are chosen, including any template licence cost.";
-  if(q.indexOf("website")>-1||q.indexOf("price")>-1||q.indexOf("cost")>-1)return "Websites: Starter ₹4,999, Growth ₹9,999, Premium ₹19,999 one time, domain + hosting year 1 included in your name. Custom Website quote depends on the design you choose.";
-  if(q.indexOf("steel")>-1||q.indexOf("almirah")>-1)return "Steel almirahs are for wholesalers and dealers. Final bill = exact scale weight × daily rate, so price is on enquiry with the day's rate. 50% advance, 50% at dispatch.";
-  if(q.indexOf("pharmacy")>-1||q.indexOf("medical")>-1)return "Pharmacy websites are part of our Websites service — licence and pharmacist display, weekly stock board and counter QR. See Business Websites page.";
+  q = q.toLowerCase();
+  if (q.indexOf("counter") > -1 || q.indexOf("shop") > -1 || q.indexOf("billing") > -1) return "CounterVault is our shop app — billing, stock and dues. It starts Free \u20B90; Basic \u20B9299, Pro \u20B9599, Premium \u20B9999/month. Start here: counter.nmenterprisesindia.com";
+  if (q.indexOf("iron") > -1 || q.indexOf("gym") > -1) return "IronVault is our gym app — members, fees, attendance and entry QR. It starts Free \u20B90; Basic \u20B9299, Pro \u20B9599, Premium \u20B9999/month. Start here: gym.nmenterprisesindia.com";
+  if (q.indexOf("custom") > -1) return "For a Custom Website, you choose a premium paid design first and the final quote is given after design and scope are chosen, including any template licence cost.";
+  if (q.indexOf("website") > -1 || q.indexOf("price") > -1 || q.indexOf("cost") > -1) return "Websites: Starter \u20B94,999, Growth \u20B99,999, Premium \u20B919,999 one time, domain + hosting year 1 included in your name. Custom Website quote depends on the design you choose.";
+  if (q.indexOf("steel") > -1 || q.indexOf("almirah") > -1) return "Steel almirahs are for wholesalers and dealers. Final bill = exact scale weight \u00D7 daily rate, so price is on enquiry with the day's rate. 50% advance, 50% at dispatch.";
+  if (q.indexOf("pharmacy") > -1 || q.indexOf("medical") > -1) return "Pharmacy websites are part of our Websites service — licence and pharmacist display, weekly stock board and counter QR. See the Websites section above.";
   return "I can help with CounterVault, IronVault, website prices, Custom Website quotes and steel almirahs. For anything else, email info@nmenterprisesindia.com.";
 }
-chatForm.addEventListener("submit",function(e){
-  e.preventDefault();var text=chatInput.value.trim();if(!text||busy)return;
-  busy=true;chatInput.value="";addMsg(text,"user");
-  var done=false;
-  function fb(){if(done)return;done=true;busy=false;var r=fallbackAnswer(text);addMsg(r,"bot");history.push({role:"user",content:text},{role:"assistant",content:r});}
-  var ctrl=("AbortController" in window)?new AbortController():null;
-  var timer=setTimeout(function(){if(ctrl)ctrl.abort();fb();},20000);
-  fetch("https://ai.nmenterprisesindia.com/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:text,history:history.slice(-6)}),signal:ctrl?ctrl.signal:undefined})
-  .then(function(r){if(!r.ok)throw new Error("ai");return r.json();})
-  .then(function(data){var reply=data&&data.reply?String(data.reply).trim():"";if(!reply)throw new Error("empty");if(done)return;done=true;busy=false;clearTimeout(timer);addMsg(reply,"bot");history.push({role:"user",content:text},{role:"assistant",content:reply});})
-  .catch(function(){clearTimeout(timer);fb();});
+chatForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  var text = chatInput.value.trim();
+  if (!text || chatBusy) return;
+  chatBusy = true; chatInput.value = ""; addChatMsg(text, "user");
+  var done = false;
+  function fb(){
+    if (done) return; done = true; chatBusy = false;
+    var r = fallbackAnswer(text); addChatMsg(r, "bot");
+    chatHistory.push({ role: "user", content: text }, { role: "assistant", content: r });
+  }
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var timer = setTimeout(function(){ if (ctrl) ctrl.abort(); fb(); }, 20000);
+  fetch("https://ai.nmenterprisesindia.com/chat", { method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ message: text, history: chatHistory.slice(-6) }),
+    signal: ctrl ? ctrl.signal : undefined })
+  .then(function(r){ if (!r.ok) throw new Error("ai"); return r.json(); })
+  .then(function(data){
+    var reply = data && data.reply ? String(data.reply).trim() : "";
+    if (!reply) throw new Error("empty");
+    if (done) return; done = true; chatBusy = false; clearTimeout(timer);
+    addChatMsg(reply, "bot");
+    chatHistory.push({ role: "user", content: text }, { role: "assistant", content: reply });
+  })
+  .catch(function(){ clearTimeout(timer); fb(); });
 });
-var humanBusy=false;
-document.getElementById("chatHuman").addEventListener("click",function(){
-  if(humanBusy)return;humanBusy=true;setTimeout(function(){humanBusy=false;},60000);
-  addMsg("Connecting you to a real person from NM Enterprises…","bot");
-  var convo=history.map(function(h){return (h.role==="user"?"Visitor: ":"Naiyer AI: ")+h.content;}).join("\n");
-  fetch("https://ai.nmenterprisesindia.com/talk",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({conversation:convo})})
-  .then(function(r){if(!r.ok)throw new Error("x");return r.json();})
-  .then(function(){addMsg("Done. NM Enterprises has been informed that you are waiting. Please also email contact@nmenterprisesindia.com — reply will come soon.","bot");})
-  .catch(function(){addMsg("Please email contact@nmenterprisesindia.com directly — we will reply soon.","bot");});
+var humanBusy = false;
+document.getElementById("chatHuman").addEventListener("click", function(){
+  if (humanBusy) return; humanBusy = true;
+  setTimeout(function(){ humanBusy = false; }, 60000);
+  addChatMsg("Connecting you to a real person from NM Enterprises…", "bot");
+  var convo = chatHistory.map(function(h){
+    return (h.role === "user" ? "Visitor: " : "Naiyer AI: ") + h.content;
+  }).join("\n");
+  fetch("https://ai.nmenterprisesindia.com/talk", { method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ conversation: convo }) })
+  .then(function(r){ if (!r.ok) throw new Error("x"); return r.json(); })
+  .then(function(){ addChatMsg("Done. NM Enterprises has been informed that you are waiting. Please also email contact@nmenterprisesindia.com — reply will come soon.", "bot"); })
+  .catch(function(){ addChatMsg("Please email contact@nmenterprisesindia.com directly — we will reply soon.", "bot"); });
+});
+
+})();
+</script>
+<script>
+/* ================= WebGL planet =================
+   Planet scene ported to classic scripts + local three.js bundle.
+   Planet geometry/textures are the same Earth assets, decoded at
+   build time into assets/ so no DRACO decoder or remote bucket is
+   needed at runtime. */
+(function(){
+"use strict";
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (typeof THREE === "undefined") { document.body.classList.add("no-webgl"); return; }
+
+var CONFIG = {
+  rimColor:'#c1faff', rimPower:2.4, nightLights:10, terrainDepth:0.33, terrainShade:1.3,
+  oceanGlint:0.45, oceanDeep:0.12, oceanFlow:3, oceanFlowSpeed:0.8, oceanFlowScale:2.1,
+  glowColor:'#3a6cff', glowIntensity:3.35, planetRadius:1.95, spin:0.03, initRotation:2.07,
+  tilt:0.37, autoRotate:0,
+  cloud1Height:1.005, cloud1Opacity:0.6, cloud1Spin:0.06,
+  cloud2Height:1.03, cloud2Opacity:0.5, cloud2Spin:0.14,
+  cloud3Height:1.075, cloud3Opacity:0.5, cloud3Spin:0.1,
+  bgColor:'#040a1e', flameColor:'#3a6cff', flameColor2:'#c1faff', flameAmt:0.15,
+  atmoColor:'#9fc4ff', atmoCount:320, atmoSize:22, atmoSpeed:0.8,
+  starColor:'#cfe0ff', starCount:1400, starSize:1.6, starFlicker:1,
+  markerColor:'#ffd27a', markerCount:60, markerSize:16, markerSpeed:0.5
+};
+var LAYERS = { NONE:0, TORUS_SCENE:1, BLOOM_SCENE:2, ENTIRE_SCENE:3 };
+var STOPS_X = [{p:0,v:0},{p:0.32,v:-3.1},{p:0.64,v:3.2},{p:1,v:0}];
+var STOPS_Y = [{p:0,v:-4.5},{p:0.32,v:0.55},{p:0.64,v:0.45},{p:1,v:0.15}];
+var STOPS_S = [{p:0,v:2.15},{p:0.32,v:1.0},{p:0.64,v:0.92},{p:1,v:1.12}];
+
+function clamp(v,lo,hi){ return Math.max(lo, Math.min(hi, v)); }
+function hexToVec3(hex){
+  var n = parseInt(hex.slice(1), 16);
+  return new THREE.Vector3(((n>>16)&255)/255, ((n>>8)&255)/255, (n&255)/255);
+}
+function sample(stops,p){
+  if (p <= stops[0].p) return stops[0].v;
+  for (var i = 1; i < stops.length; i++) {
+    if (p <= stops[i].p) {
+      var a = stops[i-1], b = stops[i];
+      var t = (p - a.p) / (b.p - a.p);
+      t = t*t*(3-2*t);
+      return a.v + (b.v - a.v) * t;
+    }
+  }
+  return stops[stops.length-1].v;
+}
+
+var SNOISE = [
+"vec4 permute(vec4 x){return mod(((x*34.0)+1.0)*x, 289.0);}",
+"vec4 taylorInvSqrt(vec4 r){return 1.79284291400159 - 0.85373472095314 * r;}",
+"float snoise(vec3 v){",
+"  const vec2 C = vec2(1.0/6.0, 1.0/3.0); const vec4 D = vec4(0.0, 0.5, 1.0, 2.0);",
+"  vec3 i = floor(v + dot(v, C.yyy)); vec3 x0 = v - i + dot(i, C.xxx);",
+"  vec3 g = step(x0.yzx, x0.xyz); vec3 l = 1.0 - g;",
+"  vec3 i1 = min(g.xyz, l.zxy); vec3 i2 = max(g.xyz, l.zxy);",
+"  vec3 x1 = x0 - i1 + 1.0 * C.xxx; vec3 x2 = x0 - i2 + 2.0 * C.xxx; vec3 x3 = x0 - 1.0 + 3.0 * C.xxx;",
+"  i = mod(i, 289.0);",
+"  vec4 p = permute(permute(permute(i.z + vec4(0.0, i1.z, i2.z, 1.0)) + i.y + vec4(0.0, i1.y, i2.y, 1.0)) + i.x + vec4(0.0, i1.x, i2.x, 1.0));",
+"  float n_ = 1.0/7.0; vec3 ns = n_ * D.wyz - D.xzx;",
+"  vec4 j = p - 49.0 * floor(p * ns.z *ns.z);",
+"  vec4 x_ = floor(j * ns.z); vec4 y_ = floor(j - 7.0 * x_);",
+"  vec4 x = x_ *ns.x + ns.yyyy; vec4 y = y_ *ns.x + ns.yyyy; vec4 h = 1.0 - abs(x) - abs(y);",
+"  vec4 b0 = vec4(x.xy, y.xy); vec4 b1 = vec4(x.zw, y.zw);",
+"  vec4 s0 = floor(b0)*2.0 + 1.0; vec4 s1 = floor(b1)*2.0 + 1.0; vec4 sh = -step(h, vec4(0.0));",
+"  vec4 a0 = b0.xzyw + s0.xzyw*sh.xxyy; vec4 a1 = b1.xzyw + s1.xzyw*sh.zzww;",
+"  vec3 p0 = vec3(a0.xy,h.x); vec3 p1 = vec3(a0.zw,h.y); vec3 p2 = vec3(a1.xy,h.z); vec3 p3 = vec3(a1.zw,h.w);",
+"  vec4 norm = taylorInvSqrt(vec4(dot(p0,p0), dot(p1,p1), dot(p2, p2), dot(p3,p3)));",
+"  p0 *= norm.x; p1 *= norm.y; p2 *= norm.z; p3 *= norm.w;",
+"  vec4 m = max(0.5 - vec4(dot(x0,x0), dot(x1,x1), dot(x2,x2), dot(x3,x3)), 0.0); m = m * m;",
+"  return 42.0 * dot(m*m, vec4(dot(p0,x0), dot(p1,x1), dot(p2,x2), dot(p3,x3)));",
+"}"
+].join("\n");
+
+var canvas = document.querySelector(".planet-canvas");
+var renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true });
+} catch(e) { document.body.classList.add("no-webgl"); return; }
+var DPR = Math.min(window.devicePixelRatio || 1, 1.5);
+renderer.setPixelRatio(DPR);
+renderer.setSize(window.innerWidth, window.innerHeight, false);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.VSMShadowMap;
+
+var scene = new THREE.Scene();
+scene.background = new THREE.Color(0x000000);
+var camera = new THREE.PerspectiveCamera(40, window.innerWidth/window.innerHeight, 0.1, 200);
+camera.position.set(0, 0, 8);
+camera.layers.enable(LAYERS.TORUS_SCENE);
+camera.layers.enable(LAYERS.BLOOM_SCENE);
+camera.layers.enable(LAYERS.ENTIRE_SCENE);
+scene.add(camera);
+
+var ambient = new THREE.AmbientLight(0xffffff, 1.05);
+ambient.layers.set(LAYERS.ENTIRE_SCENE);
+scene.add(ambient);
+var sun = new THREE.DirectionalLight(0xffffff, 0.8);
+sun.position.set(0, 10, 2);
+sun.layers.set(LAYERS.ENTIRE_SCENE);
+scene.add(sun);
+
+/* gamma correction shader (same as three's GammaCorrectionShader) */
+var GammaCorrectionShader = {
+  uniforms: { tDiffuse: { value: null } },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+  fragmentShader: "uniform sampler2D tDiffuse; varying vec2 vUv;" +
+    "void main(){ vec4 tex = texture2D(tDiffuse, vUv);" +
+    " gl_FragColor = vec4(pow(max(tex.rgb, vec3(0.0)), vec3(0.454545)), tex.a); }"
+};
+
+var FinalPass = {
+  uniforms: {
+    iTime:{value:0}, tDiffuse:{value:null}, torusTexture:{value:null}, bloomTexture:{value:null}, haloTexture:{value:null},
+    uBg:{value:hexToVec3(CONFIG.bgColor)}, uFlameA:{value:hexToVec3(CONFIG.flameColor)},
+    uFlameB:{value:hexToVec3(CONFIG.flameColor2)}, uFlameAmt:{value:CONFIG.flameAmt}
+  },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position, 1.0); }",
+  fragmentShader: [
+    "uniform float iTime; uniform sampler2D tDiffuse; uniform sampler2D bloomTexture; uniform sampler2D torusTexture; uniform sampler2D haloTexture;",
+    "uniform vec3 uBg; uniform vec3 uFlameA; uniform vec3 uFlameB; uniform float uFlameAmt;",
+    "varying vec2 vUv;",
+    "vec3 warp3d(vec3 pos, float t){ float curv=.8,a=1.9,b=0.7; pos*=2.;",
+    "  pos.x+=curv*sin(t+a*pos.y)+t*b; pos.y+=curv*cos(t+a*pos.x);",
+    "  pos.y+=curv*sin(t+a*pos.z)+t*b; pos.z+=curv*cos(t+a*pos.y);",
+    "  pos.z+=curv*sin(t+a*pos.x)+t*b; pos.x+=curv*cos(t+a*pos.z);",
+    "  return 0.5+0.5*cos(pos.xyz+vec3(1,2,4)); }",
+    "void main(){",
+    "  vec2 uv = 2.*vUv - 1.;",
+    "  vec3 w = pow(warp3d(vec3(uv.x, sin(uv.y), uv.y), iTime*1.5), vec3(1.5));",
+    "  vec3 flame = 1.5*uFlameA*w.x; flame*=w.y; flame += uFlameB*w.z;",
+    "  flame *= smoothstep(0.25, 1., abs(uv.y));",
+    "  float md = smoothstep(-0.7, 1., -uv.y*uv.x); flame *= md*md;",
+    "  vec3 bg = uBg * (1.0 - 0.4 * length(uv));",
+    "  vec3 halo = texture2D(haloTexture, vUv).xyz;",
+    "  vec3 sceneCol = pow(max(texture2D(tDiffuse, vUv).xyz, vec3(0.0)), vec3(0.454545));",
+    "  gl_FragColor = vec4(bg + flame*uFlameAmt + texture2D(bloomTexture, vUv).xyz * 0.38 + texture2D(torusTexture, vUv).xyz + sceneCol + halo, 1.);",
+    "}"
+  ].join("\n")
+};
+
+var W = window.innerWidth, H = window.innerHeight;
+function makeComposer(){
+  var c = new THREE.EffectComposer(renderer);
+  c.setPixelRatio(DPR);
+  c.setSize(W, H);
+  return c;
+}
+var torusComposer = makeComposer();
+torusComposer.renderToScreen = false;
+torusComposer.addPass(new THREE.RenderPass(scene, camera));
+torusComposer.addPass(new THREE.ShaderPass(GammaCorrectionShader));
+torusComposer.addPass(new THREE.UnrealBloomPass(new THREE.Vector2(W/2, H/2), 0.22, 0.2, 0));
+torusComposer.addPass(new THREE.ShaderPass({
+  uniforms: { tDiffuse: { value: null }, opacity: { value: 1.0 } },
+  vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+  fragmentShader: "uniform float opacity; uniform sampler2D tDiffuse; varying vec2 vUv;" +
+    "void main(){ vec4 tex = texture2D(tDiffuse, vUv); gl_FragColor = opacity * tex; }"
+}));
+
+var bloomComposer = makeComposer();
+bloomComposer.renderToScreen = false;
+bloomComposer.addPass(new THREE.RenderPass(scene, camera));
+bloomComposer.addPass(new THREE.UnrealBloomPass(new THREE.Vector2(W/2, H/2), 0.5, 0.6, 0));
+bloomComposer.addPass(new THREE.ShaderPass(GammaCorrectionShader));
+
+var finalComposer = makeComposer();
+finalComposer.addPass(new THREE.RenderPass(scene, camera));
+var finalPass = new THREE.ShaderPass(FinalPass);
+finalPass.uniforms.bloomTexture.value = bloomComposer.renderTarget1.texture;
+finalPass.uniforms.torusTexture.value = torusComposer.renderTarget1.texture;
+finalComposer.addPass(finalPass);
+
+var controls = null;
+if (THREE.OrbitControls) {
+  controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.06;
+  controls.enablePan = false;
+  controls.enabled = false;
+  controls.autoRotate = true;
+  controls.autoRotateSpeed = CONFIG.autoRotate;
+  controls.minDistance = 3.5;
+  controls.maxDistance = 16;
+  controls.target.set(0, 0, 0);
+}
+
+/* shared time uniforms */
+var planetTime = { value: 0 };
+var cloudTime = { value: 0 };
+var starTime = { value: 0 };
+var markerTime = { value: 0 };
+var resUniforms = [];
+
+function setLayers(obj, bloom){
+  obj.layers.set(LAYERS.ENTIRE_SCENE);
+  if (bloom) obj.layers.enable(LAYERS.BLOOM_SCENE);
+}
+
+/* groups */
+var worldGroup = new THREE.Group();
+var planetGroup = new THREE.Group();
+planetGroup.rotation.z = CONFIG.tilt;
+var cloudGroup = new THREE.Group();
+cloudGroup.rotation.z = CONFIG.tilt;
+cloudGroup.visible = false;
+worldGroup.add(planetGroup);
+worldGroup.add(cloudGroup);
+worldGroup.position.set(STOPS_X[0].v, STOPS_Y[0].v, 0);
+worldGroup.scale.setScalar(STOPS_S[0].v);
+scene.add(worldGroup);
+
+/* atmosphere halo glow */
+var glowMesh = new THREE.Mesh(
+  new THREE.PlaneGeometry(2, 2),
+  new THREE.ShaderMaterial({
+    transparent: true, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending,
+    uniforms: { uGlow:{value:hexToVec3(CONFIG.glowColor)}, uIntensity:{value:CONFIG.glowIntensity*0.42} },
+    vertexShader: "varying vec2 vUv; void main(){ vUv=uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
+    fragmentShader: "uniform vec3 uGlow; uniform float uIntensity; varying vec2 vUv;" +
+      "void main(){ float d = length(vUv - 0.5) * 2.0;" +
+      " float a = pow(clamp(1.0 - d, 0.0, 1.0), 2.2);" +
+      " gl_FragColor = vec4(uGlow * a * uIntensity, a); }"
+  })
+);
+glowMesh.scale.setScalar(CONFIG.planetRadius * 2.3);
+glowMesh.layers.set(LAYERS.BLOOM_SCENE);
+worldGroup.add(glowMesh);
+
+/* starfield */
+(function(){
+  var pos = new Float32Array(CONFIG.starCount * 3);
+  var seed = new Float32Array(CONFIG.starCount);
+  var bright = new Float32Array(CONFIG.starCount);
+  for (var i = 0; i < CONFIG.starCount; i++) {
+    var u = Math.random()*2 - 1, th = Math.random()*Math.PI*2;
+    var r = Math.sqrt(1 - u*u);
+    pos[i*3] = 90 * r * Math.cos(th);
+    pos[i*3+1] = 90 * u;
+    pos[i*3+2] = 90 * r * Math.sin(th);
+    seed[i] = Math.random() * Math.PI * 2;
+    bright[i] = 0.35 + Math.random() * 0.65;
+  }
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute("seed", new THREE.BufferAttribute(seed, 1));
+  geo.setAttribute("bright", new THREE.BufferAttribute(bright, 1));
+  var uRes = { value: new THREE.Vector2(W*DPR, H*DPR) };
+  resUniforms.push(uRes);
+  var mat = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, depthTest: true, blending: THREE.AdditiveBlending,
+    uniforms: { uTime: starTime, uSize:{value:CONFIG.starSize}, uFlicker:{value:CONFIG.starFlicker},
+      uColor:{value:hexToVec3(CONFIG.starColor)}, uRes: uRes },
+    vertexShader: [
+      "attribute float seed; attribute float bright;",
+      "uniform float uTime; uniform float uSize; uniform float uFlicker; uniform vec2 uRes;",
+      "varying float vTw;",
+      "void main(){",
+      "  vec4 mv = modelViewMatrix * vec4(position, 1.0);",
+      "  float tw = 0.6 + 0.4 * sin(uTime * uFlicker + seed);",
+      "  vTw = bright * tw;",
+      "  gl_PointSize = max(uSize * uRes.y / 900.0 * (90.0 / max(-mv.z, 1.0)), 1.0);",
+      "  gl_Position = projectionMatrix * mv;",
+      "}"
+    ].join("\n"),
+    fragmentShader: [
+      "uniform vec3 uColor; varying float vTw;",
+      "void main(){",
+      "  vec2 p = gl_PointCoord - 0.5; float l = length(p); if (l > 0.5) discard;",
+      "  float core = smoothstep(0.5, 0.0, l);",
+      "  gl_FragColor = vec4(uColor, core * vTw);",
+      "}"
+    ].join("\n")
+  });
+  var stars = new THREE.Points(geo, mat);
+  stars.frustumCulled = false;
+  setLayers(stars, false);
+  scene.add(stars);
+})();
+
+/* ambient atmosphere motes */
+var motes;
+(function(){
+  var pos = new Float32Array(CONFIG.atmoCount * 3);
+  var size = new Float32Array(CONFIG.atmoCount);
+  var seed = new Float32Array(CONFIG.atmoCount);
+  for (var i = 0; i < CONFIG.atmoCount; i++) {
+    pos[i*3] = Math.random()*2 - 1;
+    pos[i*3+1] = Math.random()*2 - 1;
+    pos[i*3+2] = Math.random()*2 - 1;
+    size[i] = CONFIG.atmoSize * (0.4 + Math.random());
+    seed[i] = Math.random() * Math.PI * 2;
+  }
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute("size", new THREE.BufferAttribute(size, 1));
+  geo.setAttribute("seed", new THREE.BufferAttribute(seed, 1));
+  var uRes = { value: new THREE.Vector2(W*DPR, H*DPR) };
+  resUniforms.push(uRes);
+  var mat = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+    uniforms: { uTime:{value:0}, uColor:{value:hexToVec3(CONFIG.atmoColor)}, uRes: uRes },
+    vertexShader: [
+      "attribute float size; attribute float seed; uniform float uTime; uniform vec2 uRes;",
+      "varying float vA;",
+      "vec3 warp(vec3 p, float t){ float c=0.9,a=1.9,b=0.02,s=0.05; p*=2.;",
+      "  p.x+=c*sin(s*t+a*p.y)+t*b; p.y+=c*cos(s*t+a*p.x); p.y+=c*sin(s*t+a*p.z)+t*b;",
+      "  p.z+=c*cos(s*t+a*p.y); p.z+=c*sin(s*t+a*p.x)+t*b; p.x+=c*cos(s*t+a*p.z);",
+      "  return cos(p+vec3(1,2,4)); }",
+      "void main(){",
+      "  vec3 v = position*4.0 + warp(position, uTime)*1.2;",
+      "  vec4 mv = modelViewMatrix * vec4(v, 1.0);",
+      "  float r = length(v); float farF = 1.0 - smoothstep(5.0, 6.5, r); float nearF = smoothstep(0.0, 0.5, -mv.z);",
+      "  vA = farF * nearF;",
+      "  gl_PointSize = size * uRes.y / 900.0 / -mv.z; gl_PointSize = max(gl_PointSize, 1.0);",
+      "  gl_Position = projectionMatrix * mv;",
+      "}"
+    ].join("\n"),
+    fragmentShader: [
+      "uniform vec3 uColor; varying float vA;",
+      "void main(){ vec2 p = gl_PointCoord - 0.5; float l = length(p); if (l > 0.5) discard;",
+      "  float tex = smoothstep(0.5, 0.0, l); gl_FragColor = vec4(uColor * tex, tex * vA * 0.55); }"
+    ].join("\n")
+  });
+  motes = new THREE.Points(geo, mat);
+  motes.frustumCulled = false;
+  motes.layers.set(LAYERS.BLOOM_SCENE);
+  motes.onBeforeRender = function(){
+    var perfNow = performance.now() / 1000;
+    mat.uniforms.uTime.value = perfNow * CONFIG.atmoSpeed * 8;
+    motes.position.copy(camera.position);
+    finalPass.uniforms.iTime.value = perfNow * CONFIG.atmoSpeed;
+  };
+  scene.add(motes);
+})();
+
+/* textures + planet */
+var texLoader = new THREE.TextureLoader();
+function loadTex(url, srgb){
+  var t = texLoader.load(url);
+  if (srgb && THREE.SRGBColorSpace) t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = 4;
+  return t;
+}
+var diffuseTex = loadTex("assets/earth-diffuse.webp", true);
+var nightTex = loadTex("assets/earth-night.webp", true);
+var normalTex = loadTex("assets/earth-normal.webp", false);
+var roughnessTex = loadTex("assets/earth-roughness.webp", false);
+
+var planetMesh = null;
+var entryStart = -1;
+var ENTRY_DUR = 1.9, ENTRY_START_Y = -6.5;
+
+function buildPlanet(geometry){
+  geometry.computeBoundingSphere();
+  var radius = geometry.boundingSphere ? geometry.boundingSphere.radius : 1;
+  var mat = new THREE.MeshStandardMaterial({
+    map: diffuseTex, normalMap: normalTex, roughnessMap: roughnessTex,
+    metalness: 0, roughness: 1, envMapIntensity: 0
+  });
+  mat.normalScale = new THREE.Vector2(1.4, 1.4);
+  mat.onBeforeCompile = function(shader){
+    shader.uniforms.time = planetTime;
+    shader.uniforms.noiseScale = { value: 30 };
+    shader.uniforms.speedX = { value: 1.5 };
+    shader.uniforms.speedY = { value: 2.0 };
+    shader.uniforms.speedZ = { value: 2.5 };
+    shader.uniforms.rimColor = { value: hexToVec3(CONFIG.rimColor) };
+    shader.uniforms.rimPower = { value: CONFIG.rimPower };
+    shader.uniforms.nightBlendTexture = { value: nightTex };
+    shader.uniforms.nightLights = { value: CONFIG.nightLights };
+    shader.uniforms.terrainDepth = { value: CONFIG.terrainDepth };
+    shader.uniforms.terrainShade = { value: CONFIG.terrainShade };
+    shader.uniforms.oceanGlint = { value: CONFIG.oceanGlint };
+    shader.uniforms.oceanDeep = { value: CONFIG.oceanDeep };
+    shader.uniforms.oceanFlow = { value: CONFIG.oceanFlow };
+    shader.uniforms.oceanFlowSpeed = { value: CONFIG.oceanFlowSpeed };
+    shader.uniforms.oceanFlowScale = { value: CONFIG.oceanFlowScale };
+    shader.vertexShader = "varying vec2 vCustomUv;\n" + shader.vertexShader.replace(
+      "void main() {", "void main() {\n vCustomUv = uv;");
+    shader.fragmentShader = [
+      "varying vec2 vCustomUv;",
+      "uniform float time; uniform float noiseScale;",
+      "uniform float speedX; uniform float speedY; uniform float speedZ;",
+      "uniform vec3 rimColor; uniform float rimPower;",
+      "uniform sampler2D nightBlendTexture; uniform float nightLights;",
+      "uniform float terrainDepth; uniform float terrainShade;",
+      "uniform float oceanGlint; uniform float oceanDeep;",
+      "uniform float oceanFlow; uniform float oceanFlowSpeed; uniform float oceanFlowScale;",
+      SNOISE
+    ].join("\n") + "\n" + shader.fragmentShader.replace(
+      "#include <dithering_fragment>",
+      [
+      "#include <dithering_fragment>",
+      "vec3 normalizedNormal = normalize(vNormal);",
+      "vec3 viewDir = normalize(vViewPosition);",
+      "float rim = 1.0 - max(dot(viewDir, normalizedNormal), 0.0);",
+      "rim = pow(rim, rimPower); rim = pow(rim, 1.5); rim *= 0.7;",
+      "vec3 currentColor = gl_FragColor.rgb;",
+      "float blueDom = currentColor.b - max(currentColor.r, currentColor.g);",
+      "float waterMask = clamp(smoothstep(-0.005, 0.03, blueDom), 0.0, 1.0);",
+      "float shimmer = snoise(vec3(vCustomUv.x * noiseScale + time * speedX, vCustomUv.y * noiseScale - time * speedY, time * speedZ));",
+      "gl_FragColor.rgb += waterMask * shimmer * 0.025;",
+      "float fT = time * oceanFlowSpeed * 4.0;",
+      "float fS = 4.0 * oceanFlowScale;",
+      "float warp = snoise(vec3(vCustomUv.x * fS - fT * 0.5, vCustomUv.y * fS + fT * 0.4, fT * 0.5));",
+      "float flow = snoise(vec3(vCustomUv.x * fS * 2.0 + fT * 0.6 + warp, vCustomUv.y * fS * 2.0 - fT * 0.5, fT * 0.7));",
+      "flow = warp * 0.6 + flow * 0.4;",
+      "gl_FragColor.rgb += waterMask * flow * 0.12 * oceanFlow;",
+      "gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(0.01, 0.06, 0.16), waterMask * oceanDeep);",
+      "vec3 finalColor = mix(gl_FragColor.rgb, rimColor, rim);",
+      "gl_FragColor = vec4(finalColor, 1.0);",
+      "vec3 surfPos = -vViewPosition;",
+      "float terrH = dot(texture2D(map, vCustomUv).rgb, vec3(0.299, 0.587, 0.114));",
+      "vec3 sigX = dFdx(surfPos), sigY = dFdy(surfPos);",
+      "vec3 vR1 = cross(sigY, normalizedNormal), vR2 = cross(normalizedNormal, sigX);",
+      "float fDet = dot(sigX, vR1);",
+      "vec3 vGrad = sign(fDet) * (dFdx(terrH) * vR1 + dFdy(terrH) * vR2);",
+      "vec3 bumpedNormal = normalize(abs(fDet) * normalizedNormal - terrainDepth * vGrad);",
+      "vec3 shadeNormal = mix(bumpedNormal, normalizedNormal, waterMask);",
+      "vec3 cityLights = texture2D(nightBlendTexture, vCustomUv).rgb * gl_FragColor.rgb * nightLights;",
+      "vec3 viewSunDir = normalize(vec3(-0.9, 0.18, 0.4));",
+      "float ndl = dot(normalizedNormal, viewSunDir);",
+      "float dayAmt = smoothstep(-0.05, 0.35, ndl);",
+      "float relief = dot(shadeNormal, viewSunDir) - ndl;",
+      "gl_FragColor.rgb *= clamp(1.0 + relief * terrainShade * dayAmt, 0.55, 1.6);",
+      "float nightFactor  = smoothstep(0.18, -0.30, ndl);",
+      "float lightsFactor = smoothstep(0.30, -0.35, ndl);",
+      "gl_FragColor.rgb = mix(gl_FragColor.rgb, gl_FragColor.rgb * 0.08, nightFactor);",
+      "gl_FragColor.rgb += cityLights * lightsFactor;",
+      "vec3 halfDir = normalize(viewSunDir + viewDir);",
+      "float ripple = snoise(vec3(vCustomUv * 240.0, time * 4.0));",
+      "float ndh = max(dot(normalizedNormal, halfDir) + ripple * 0.02, 0.0);",
+      "float glint = pow(ndh, 140.0);",
+      "gl_FragColor.rgb += glint * waterMask * dayAmt * oceanGlint * vec3(1.0, 0.97, 0.88);"
+      ].join("\n"));
+  };
+  planetMesh = new THREE.Mesh(geometry, mat);
+  planetMesh.scale.setScalar(CONFIG.planetRadius / radius);
+  setLayers(planetMesh, false);
+  planetGroup.add(planetMesh);
+  cloudGroup.visible = true;
+  if (!reduced) entryStart = performance.now() / 1000;
+  buildMarkers(geometry);
+}
+
+/* golden radar markers on land */
+function buildMarkers(geometry){
+  var img = new Image();
+  img.onload = function(){
+    try {
+      var S = 512;
+      var c = document.createElement("canvas"); c.width = S; c.height = S;
+      var ctx = c.getContext("2d", { willReadFrequently: true });
+      ctx.drawImage(img, 0, 0, S, S);
+      var pixels = ctx.getImageData(0, 0, S, S).data;
+      var posAttr = geometry.getAttribute("position");
+      var uvAttr = geometry.getAttribute("uv");
+      var index = geometry.getIndex();
+      var triCount = index ? index.count / 3 : posAttr.count / 3;
+      var areas = new Float64Array(triCount);
+      var total = 0;
+      var a = new THREE.Vector3(), b = new THREE.Vector3(), cc = new THREE.Vector3();
+      var ab = new THREE.Vector3(), ac = new THREE.Vector3();
+      function vi(t, k){ return index ? index.getX(t*3 + k) : t*3 + k; }
+      for (var t = 0; t < triCount; t++) {
+        a.fromBufferAttribute(posAttr, vi(t,0));
+        b.fromBufferAttribute(posAttr, vi(t,1));
+        cc.fromBufferAttribute(posAttr, vi(t,2));
+        ab.subVectors(b, a); ac.subVectors(cc, a);
+        total += ab.cross(ac).length() / 2;
+        areas[t] = total;
+      }
+      var pts = [], seeds = [], guard = 0;
+      while (pts.length / 3 < CONFIG.markerCount && guard++ < 20000) {
+        var r = Math.random() * total, lo = 0, hi = triCount - 1;
+        while (lo < hi) { var mid = (lo + hi) >> 1; if (areas[mid] < r) lo = mid + 1; else hi = mid; }
+        var u = Math.random(), v = Math.random();
+        if (u + v > 1) { u = 1 - u; v = 1 - v; }
+        var w0 = 1 - u - v;
+        var i0 = vi(lo,0), i1 = vi(lo,1), i2 = vi(lo,2);
+        var pu = uvAttr.getX(i0)*w0 + uvAttr.getX(i1)*u + uvAttr.getX(i2)*v;
+        var pv = uvAttr.getY(i0)*w0 + uvAttr.getY(i1)*u + uvAttr.getY(i2)*v;
+        var px = clamp(Math.floor(pu * S), 0, S-1);
+        var py = clamp(Math.floor((1 - pv) * S), 0, S-1);
+        var o = (py * S + px) * 4;
+        var cr = pixels[o], cg = pixels[o+1], cb = pixels[o+2];
+        if (cb > cr + 6 && cb > cg + 6) continue;
+        var x = posAttr.getX(i0)*w0 + posAttr.getX(i1)*u + posAttr.getX(i2)*v;
+        var y = posAttr.getY(i0)*w0 + posAttr.getY(i1)*u + posAttr.getY(i2)*v;
+        var z = posAttr.getZ(i0)*w0 + posAttr.getZ(i1)*u + posAttr.getZ(i2)*v;
+        pts.push(x * 1.012, y * 1.012, z * 1.012);
+        seeds.push(Math.random());
+      }
+      var geo = new THREE.BufferGeometry();
+      geo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(pts), 3));
+      geo.setAttribute("seed", new THREE.BufferAttribute(new Float32Array(seeds), 1));
+      var uRes = { value: new THREE.Vector2(window.innerWidth*DPR, window.innerHeight*DPR) };
+      resUniforms.push(uRes);
+      var mat = new THREE.ShaderMaterial({
+        transparent: true, depthTest: true, depthWrite: false, blending: THREE.AdditiveBlending,
+        uniforms: { uTime: markerTime, uColor:{value:hexToVec3(CONFIG.markerColor)},
+          uSize:{value:CONFIG.markerSize}, uSpeed:{value:CONFIG.markerSpeed}, uRes: uRes },
+        vertexShader: [
+          "attribute float seed; uniform float uSize; uniform vec2 uRes;",
+          "varying float vSeed; varying float vFade;",
+          "void main(){",
+          "  vSeed = seed;",
+          "  vec4 mv = modelViewMatrix * vec4(position, 1.0);",
+          "  vec3 vn = normalize(normalMatrix * normalize(position));",
+          "  vec3 vd = normalize(-mv.xyz);",
+          "  vFade = smoothstep(0.15, 0.5, dot(vn, vd));",
+          "  gl_PointSize = max(uSize * uRes.y / 900.0 * (7.0 / max(-mv.z, 1.0)), 2.0);",
+          "  gl_Position = projectionMatrix * mv;",
+          "}"
+        ].join("\n"),
+        fragmentShader: [
+          "uniform vec3 uColor; uniform float uTime; uniform float uSpeed;",
+          "varying float vSeed; varying float vFade;",
+          "void main(){",
+          "  if (vFade <= 0.001) discard;",
+          "  vec2 p = gl_PointCoord - 0.5;",
+          "  float d = length(p) * 2.0;",
+          "  if (d > 1.0) discard;",
+          "  float core = smoothstep(0.30, 0.0, d) * 1.2;",
+          "  float ph = fract(uTime * uSpeed + vSeed);",
+          "  float ring = smoothstep(0.07, 0.0, abs(d - ph)) * (1.0 - ph);",
+          "  gl_FragColor = vec4(uColor, clamp(core + ring, 0.0, 1.0) * vFade);",
+          "}"
+        ].join("\n")
+      });
+      var markers = new THREE.Points(geo, mat);
+      setLayers(markers, false);
+      planetMesh.add(markers);
+    } catch(e){ /* markers are decorative */ }
+  };
+  img.src = "assets/earth-diffuse.webp";
+}
+
+/* cloud shells */
+var cloudMeshes = [];
+(function(){
+  var tex = loadTex("assets/planet-clouds.webp", true);
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.repeat.set(5, 5);
+  var layers = [
+    { h:CONFIG.cloud1Height, o:CONFIG.cloud1Opacity, spin:CONFIG.cloud1Spin, ry:0.0, phase:0.0 },
+    { h:CONFIG.cloud2Height, o:CONFIG.cloud2Opacity, spin:CONFIG.cloud2Spin, ry:2.2, phase:13.0 },
+    { h:CONFIG.cloud3Height, o:CONFIG.cloud3Opacity, spin:CONFIG.cloud3Spin, ry:4.3, phase:27.0 }
+  ];
+  layers.forEach(function(layer){
+    var mat = new THREE.MeshStandardMaterial({ map: tex, transparent: true, depthWrite: false });
+    mat.onBeforeCompile = function(shader){
+      shader.uniforms.uTime = cloudTime;
+      shader.uniforms.noiseScale = { value: 20 };
+      shader.uniforms.uSpeedX = { value: 1 };
+      shader.uniforms.uSpeedY = { value: 2 };
+      shader.uniforms.uSpeedZ = { value: 2 };
+      shader.uniforms.uOpacity = { value: layer.o };
+      shader.uniforms.uPhase = { value: layer.phase };
+      shader.vertexShader = "varying vec2 vCloudUv;\n" + shader.vertexShader.replace(
+        "void main() {", "void main() {\n vCloudUv = uv;");
+      shader.fragmentShader = [
+        "varying vec2 vCloudUv;",
+        "uniform float uTime; uniform float noiseScale;",
+        "uniform float uSpeedX; uniform float uSpeedY; uniform float uSpeedZ;",
+        "uniform float uOpacity; uniform float uPhase;",
+        SNOISE
+      ].join("\n") + "\n" + shader.fragmentShader.replace(
+        "#include <dithering_fragment>",
+        [
+        "#include <dithering_fragment>",
+        "gl_FragColor.rgb = vec3(1.0);",
+        "float cloudNoise = snoise(vec3(vCloudUv.x * noiseScale + uTime * uSpeedX + uPhase, vCloudUv.y * noiseScale - uTime * uSpeedY + uPhase, uTime * uSpeedZ + uPhase));",
+        "float cloudNdv = max(dot(normalize(vNormal), normalize(vViewPosition)), 0.0);",
+        "float cloudEdge = pow(1.0 - cloudNdv, 3.0);",
+        "float cloudMod = mix(cloudNoise, 1.0, cloudEdge);",
+        "float cloudNdl = dot(normalize(vNormal), normalize(vec3(-0.9, 0.18, 0.4)));",
+        "float cloudDay = 1.0 - smoothstep(0.30, -0.30, cloudNdl) * 0.9;",
+        "gl_FragColor.a *= cloudMod * uOpacity * cloudDay;"
+        ].join("\n"));
+    };
+    var mesh = new THREE.Mesh(new THREE.SphereGeometry(CONFIG.planetRadius * layer.h, 48, 48), mat);
+    mesh.rotation.y = layer.ry;
+    mesh.renderOrder = 2;
+    mesh.userData.spin = layer.spin;
+    setLayers(mesh, false);
+    cloudGroup.add(mesh);
+    cloudMeshes.push(mesh);
+  });
+})();
+
+/* load decoded planet geometry, sphere fallback */
+fetch("assets/planet.bin").then(function(r){
+  if (!r.ok) throw new Error("planet geometry missing");
+  return r.arrayBuffer();
+}).then(function(buf){
+  var head = new Uint32Array(buf, 0, 2);
+  var vCount = head[0], iCount = head[1];
+  var off = 8;
+  var pos = new Float32Array(buf, off, vCount*3); off += vCount*3*4;
+  var nor = new Float32Array(buf, off, vCount*3); off += vCount*3*4;
+  var uv = new Float32Array(buf, off, vCount*2); off += vCount*2*4;
+  var idx = new Uint16Array(buf, off, iCount);
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(pos), 3));
+  geo.setAttribute("normal", new THREE.BufferAttribute(new Float32Array(nor), 3));
+  geo.setAttribute("uv", new THREE.BufferAttribute(new Float32Array(uv), 2));
+  geo.setIndex(new THREE.BufferAttribute(new Uint16Array(idx), 1));
+  buildPlanet(geo);
+}).catch(function(){
+  buildPlanet(new THREE.SphereGeometry(1, 64, 64));
+});
+
+/* scroll storytelling + render loop */
+var curP = 0, curX = STOPS_X[0].v, curY = STOPS_Y[0].v, curS = STOPS_S[0].v;
+var spinPhase = 0, last = performance.now() / 1000;
+
+function frame(){
+  requestAnimationFrame(frame);
+  var now = performance.now() / 1000;
+  var dt = Math.min(now - last, 0.05);
+  last = now;
+
+  planetTime.value += dt / 12;
+  cloudTime.value += dt / 20;
+  starTime.value += dt;
+  markerTime.value += dt;
+  spinPhase += dt * CONFIG.spin;
+  cloudMeshes.forEach(function(m){ m.rotation.y += dt * m.userData.spin; });
+
+  var maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+  var pTarget = clamp(window.scrollY / maxScroll, 0, 1);
+  curP += (pTarget - curP) * Math.min(1, dt * 4.5);
+  var sideScale = clamp(window.innerWidth / 1200, 0.5, 1);
+  var k = Math.min(1, dt * 3.2);
+  curX += (sample(STOPS_X, curP) * sideScale - curX) * k;
+  curY += (sample(STOPS_Y, curP) - curY) * k;
+  curS += (sample(STOPS_S, curP) - curS) * k;
+
+  var entryY = 0;
+  if (entryStart > 0) {
+    var t = clamp((now - entryStart) / ENTRY_DUR, 0, 1);
+    var eased = 1 - Math.pow(1 - t, 3);
+    entryY = ENTRY_START_Y * (1 - eased);
+    if (t >= 1) entryStart = -1;
+  }
+  worldGroup.position.set(curX, curY + entryY, 0);
+  worldGroup.scale.setScalar(curS);
+  planetGroup.rotation.y = CONFIG.initRotation + spinPhase + curP * Math.PI * 1.6;
+  glowMesh.quaternion.copy(camera.quaternion);
+  if (controls) controls.update();
+
+  camera.layers.set(LAYERS.TORUS_SCENE);
+  torusComposer.render();
+  camera.layers.set(LAYERS.BLOOM_SCENE);
+  bloomComposer.render();
+  camera.layers.set(LAYERS.ENTIRE_SCENE);
+  finalComposer.render();
+}
+requestAnimationFrame(frame);
+
+window.addEventListener("resize", function(){
+  var w = window.innerWidth, h = window.innerHeight;
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+  renderer.setPixelRatio(DPR);
+  renderer.setSize(w, h, false);
+  [torusComposer, bloomComposer, finalComposer].forEach(function(c){
+    c.setPixelRatio(DPR);
+    c.setSize(w, h);
+  });
+  finalPass.uniforms.bloomTexture.value = bloomComposer.renderTarget1.texture;
+  finalPass.uniforms.torusTexture.value = torusComposer.renderTarget1.texture;
+  resUniforms.forEach(function(u){ u.value.set(w * DPR, h * DPR); });
 });
 })();
 </script>
