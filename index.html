@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RDqld2qS49CB6VRGHdhC6m94U1zK1OZdc+GpUsiCO+E=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-XYA7bq08kUcrHTVzc08FMvG+lcrBr7r7dvyXL/yq0H4=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QdbieyMYh0vZ1e1eDIAzhXc4rwteKepp6JCGC0y9wXM=' 'sha256-F2233CHYUKh+qdV8wFsj7wt84AAClfSz1YknoJvPOJo=' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'self' 'sha256-GQYLin9kZspCG3sAqGkshWQhwQ/OGr8MeQJ5ZymoDDk=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://ai.nmenterprisesindia.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="description" content="NM Enterprises builds premium business websites from ₹4,999 — a different design for every client, domain and hosting for year 1 in your name, enquiry form and Google-ready pages. New Year Premium website ₹14,999 till 26 January. IronVault and CounterVault apps start Free ₹0 with Naiyer AI inside.">
 <link rel="icon" type="image/png" href="/nm-logo.png">
 <title>NM Enterprises — Websites &amp; Naiyer AI Automation</title>
@@ -222,7 +222,7 @@ details>p{padding:0 32px 22px 0;font-size:15px;line-height:1.65;color:var(--mute
 
 /* side box — small quick menu */
 .side-overlay{position:fixed;inset:0;z-index:110;background:rgba(2,4,12,.35);opacity:0;pointer-events:none;transition:opacity .25s}
-body.side-open .side-overlay{opacity:1;pointer-events:none}
+body.side-open .side-overlay{opacity:1;pointer-events:auto}
 .side-box{position:fixed;right:14px;z-index:120;width:min(252px,calc(100vw - 28px));max-height:min(74dvh,600px);
   bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
   background:rgba(10,16,36,.92);color:var(--ink);border:1px solid var(--line-strong);border-radius:16px;padding:12px 12px 10px;
@@ -250,12 +250,16 @@ body.side-open .side-box{display:block;animation:side-pop .28s cubic-bezier(.22,
 .side-link em{margin-left:auto;font-style:normal;font-weight:800;font-size:12px;white-space:nowrap;color:var(--accent)}
 .side-foot{margin-top:10px;padding-top:9px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.55;color:var(--muted);font-weight:500}
 .side-foot a{color:var(--ink);font-weight:700;overflow-wrap:anywhere}
-.side-toggle{position:fixed;right:14px;z-index:130;display:inline-flex;align-items:center;gap:8px;
+.side-toggle{position:fixed;right:14px;z-index:130;width:46px;height:46px;min-height:46px;padding:0;
   bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-  background:linear-gradient(180deg,var(--accent),var(--accent-2));color:var(--accent-ink);border:0;border-radius:999px;padding:11px 16px;
-  font-weight:800;font-size:13.5px;min-height:44px;cursor:pointer;
-  box-shadow:0 14px 28px -12px rgba(93,240,168,.55);transition:transform .2s}
-.side-toggle:active{transform:scale(.97)}
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  background:rgba(10,16,36,.82);border:1px solid var(--line-strong);border-radius:13px;cursor:pointer;
+  box-shadow:0 14px 28px -14px rgba(0,0,0,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .2s}
+.side-toggle span{display:block;width:19px;height:2px;border-radius:2px;background:#fff;transition:transform .25s,opacity .2s}
+body.side-open .side-toggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.side-open .side-toggle span:nth-child(2){opacity:0}
+body.side-open .side-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.side-toggle:active{transform:scale(.95)}
 
 
 /* Naiyer AI chat — live endpoint panel, preview glass styling */
@@ -406,6 +410,22 @@ a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
   .card{padding:30px 0 26px}
   .stat{padding-top:24px}
   .legal-card{padding-top:26px}
+}
+/* mobile hero overlap fix — header, heading and CTAs never layer */
+@media(max-width:720px){
+  .hero{min-height:100dvh}
+  .nav{padding:16px 18px 10px;gap:12px;flex:0 0 auto}
+  .brand{font-size:17px;flex:0 0 auto}
+  .nav .btn-ghost{padding:8px 13px;min-height:40px;font-size:13px;flex:0 1 auto}
+  .hero-inner{flex:0 1 auto;justify-content:flex-start;transform:none;padding:18px 20px 4px}
+  .hero-title{font-size:clamp(38px,11vw,48px);line-height:1.06}
+  .hero-sub{margin-top:14px;font-size:15.5px;line-height:1.5}
+  .hero-actions{margin-top:20px;width:100%;flex-direction:column;gap:9px}
+  .hero-actions .btn{width:100%;flex:none}
+  .hero-includes{margin-top:16px;font-size:13px;line-height:1.65}
+  .hero-includes span{white-space:normal}
+  .logos{padding:22px 20px 104px}
+  .logos-row{gap:10px 20px}
 }
 </style>
 </head>
@@ -838,7 +858,7 @@ a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transpare
   </form>
   <button class="chat-human" id="chatHuman" type="button">Talk to a real person</button>
 </div>
-<button class="side-toggle" id="sideToggle" type="button" aria-label="Open quick access side box" aria-expanded="false">☰ Quick menu</button>
+<button class="side-toggle" id="sideToggle" type="button" aria-label="Open side box" aria-expanded="false"><span></span><span></span><span></span></button>
 
 <script src="assets/lenis.min.js"></script>
 <script src="assets/three.min.js"></script>
@@ -865,8 +885,7 @@ var sideToggle = document.getElementById("sideToggle"),
 function setSide(open){
   document.body.classList.toggle("side-open", open);
   sideToggle.setAttribute("aria-expanded", open ? "true" : "false");
-  sideToggle.textContent = open ? "✕ Close" : "☰ Quick menu";
-  sideToggle.setAttribute("aria-label", open ? "Close quick access side box" : "Open quick access side box");
+  sideToggle.setAttribute("aria-label", open ? "Close side box" : "Open side box");
   if (open) sideOpenedAt = Date.now();
   /* never stop page scroll — quick menu must not lock the page */
 }
