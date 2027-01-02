@@ -100,7 +100,7 @@ body{min-height:900vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidd
 .cursor-inner,.cursor-outer{display:none;}body,*{cursor:auto!important;}
 }
 </style>
-<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/examples/jsm/loaders/GLTFLoader.js":"https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js","three/examples/jsm/libs/meshopt_decoder.module.js":"https://unpkg.com/three@0.160.0/examples/jsm/libs/meshopt_decoder.module.js"}}</script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/examples/jsm/loaders/GLTFLoader.js":"https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js","three/examples/jsm/libs/meshopt_decoder.module.js":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/meshopt_decoder.module.js"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://unpkg.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap"></head><body>
 <div class="cursor-inner"></div><div class="cursor-outer"></div>
 <div class="cinematic-container">
@@ -145,7 +145,7 @@ body{min-height:900vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidd
 <a href="https://nmenterprisesindia.com/terms/">Terms</a>
 <a href="https://nmenterprisesindia.com/privacy/">Privacy</a>
 </nav>
-<canvas id="webgl"></canvas>
+<canvas id="webgl"></canvas><script>window.addEventListener('error',function(e){var l=document.getElementById('loading');if(l&&l.textContent.indexOf('Loading')===0)l.textContent='Error: '+(e.message||(e.target&&e.target.src)||e.type);},true);window.addEventListener('unhandledrejection',function(e){var l=document.getElementById('loading');if(l)l.textContent='Error: '+e.reason;});</script>
 <script>
 const I18N={
 en:{nav1:"Gym App",nav2:"Portals",nav3:"Get a quote",nav4:"Download",startFree:"Get a quote",t1:"IronVault<br>Gym App",d1a:"Members, entry QR attendance and fees due — your whole gym in one app. Get a quote, no card needed.",d1b:"Naiyer AI prepares reminders and today's work. You confirm in one tap. English, Hindi and Punjabi.",demo:"Get a quote",features:"All Features",t2:"Two<br>Portals",d2:"Gym portal for the owner: members, permanent entry QR, fees and reports. Member portal for members: check-in, fees and expiry. Real app screens, demo data.",gymPortal:"Gym Portal",memberPortal:"Member Portal",t3:"Get a quote",d3:"Get a quote for IronVault for your gym — contact NM Enterprises on Instagram for a tailored quote.",t4:"Download<br>The App",d4:"Open <b>gym.nmenterprisesindia.com</b><br>iPhone: Safari → Share → Add to Home Screen<br>Android: Chrome → ⋮ → Install app / Add to Home screen<br>Login stays saved 30 days with daily use.",openApp:"Open IronVault",talk:"Talk to NM",sb1:"IronVault — Get a quote",sb2:"IronVault Features",sb3:"CounterVault — Shop App"},
