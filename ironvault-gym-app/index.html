@@ -19,7 +19,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"IronVault","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","url":"https://nmenterprisesindia.com/ironvault-gym-app/","publisher":{"@type":"Organization","name":"NM Enterprises","url":"https://nmenterprisesindia.com/"}}</script>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap');
+ 
 *{margin:0;padding:0;box-sizing:border-box;user-select:none;}
 html,body{width:100%;margin:0;padding:0;background:#000;-ms-overflow-style:none;scrollbar-width:none;}
 body{min-height:900vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidden;cursor:none;}
@@ -100,8 +100,8 @@ body{min-height:900vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidd
 .cursor-inner,.cursor-outer{display:none;}body,*{cursor:auto!important;}
 }
 </style>
-<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/examples/jsm/loaders/GLTFLoader.js":"https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js"}}</script>
-</head><body>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/examples/jsm/loaders/GLTFLoader.js":"https://unpkg.com/three@0.160.0/examples/jsm/loaders/GLTFLoader.js","three/examples/jsm/libs/meshopt_decoder.module.js":"https://unpkg.com/three@0.160.0/examples/jsm/libs/meshopt_decoder.module.js"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://unpkg.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@1,500&display=swap"></head><body>
 <div class="cursor-inner"></div><div class="cursor-outer"></div>
 <div class="cinematic-container">
 <div class="main-header">
@@ -118,8 +118,8 @@ body{min-height:900vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidd
 <div class="slide" id="slide-4"><h2 class="slide-title" data-i18n="t4">Download<br>The App</h2><p class="slide-desc" data-i18n-html="d4"></p>
 <div class="cta-row"><a class="cta" href="https://gym.nmenterprisesindia.com/" data-i18n="openApp">Open IronVault</a><a class="cta ghost" href="https://nmenterprisesindia.com/#enquiry" data-i18n="talk">Talk to NM</a></div></div>
 </div>
-<div id="slide-2-img"><img src="assets/app-dashboard.png" alt="IronVault gym owner portal — real app screen"></div>
-<div id="slide-2-img2"><img src="assets/member-portal.png" alt="IronVault member portal — real app screen"></div>
+<div id="slide-2-img"><img src="assets/app-dashboard.webp" alt="IronVault gym owner portal — real app screen" width="430" height="932" loading="lazy" decoding="async"></div>
+<div id="slide-2-img2"><img src="assets/member-portal.webp" alt="IronVault member portal — real app screen" width="430" height="932" loading="lazy" decoding="async"></div>
 <div class="portal-label" id="label-gym" data-i18n="gymPortal">Gym Portal</div>
 <div class="portal-label" id="label-member" data-i18n="memberPortal">Member Portal</div>
 <div id="loading">Loading bronze horse…</div>
@@ -163,7 +163,7 @@ if(window.innerWidth>720)document.getElementById('cta1').style.marginLeft='60px'
 </script>
 <script type="module">
 import * as THREE from 'three';
-import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 const ASSET_BASE_URL="https://api.getlayers.ai/storage/v1/object/public/public/assets/laocoon-59f84455c6";
 const canvas=document.querySelector('#webgl');
 let scene,camera,renderer,gltfModel,modelPivot,mixer;const clock=new THREE.Clock();
@@ -175,7 +175,7 @@ scene=new THREE.Scene();scene.background=new THREE.Color('#000000');scene.fog=ne
 camera=new THREE.PerspectiveCamera(50,sizes.width/sizes.height,0.1,100);camera.position.set(0,0.2,3.0);scene.add(camera);
 createBackgroundShader();
 renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:"high-performance"});
-renderer.setSize(sizes.width,sizes.height);renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(sizes.width,sizes.height);renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<768?1.5:2));
 renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
 renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=2.2;
 scene.add(new THREE.AmbientLight('#ffffff',0.1));
@@ -189,7 +189,7 @@ if(Math.random()<.6)col.set([1,.4+Math.random()*.15,.05+Math.random()*.1],i*3);e
 sparkData.push({speedX:(Math.random()-.5)*.4,speedY:.15+Math.random()*.3,speedZ:(Math.random()-.5)*.4,swaySpeed:.5+Math.random()*1.5,swayRadius:.05+Math.random()*.15,phase:Math.random()*Math.PI*2});}
 geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
 sparkParticles=new THREE.Points(geo,new THREE.PointsMaterial({size:.025,vertexColors:true,transparent:true,opacity:.85,blending:THREE.AdditiveBlending,depthWrite:false,map:createSparkTexture()}));scene.add(sparkParticles);}
-function loadModel(){const loader=new GLTFLoader();const onLoad=gltf=>{gltfModel=gltf.scene;modelPivot=new THREE.Group();scene.add(modelPivot);modelPivot.add(gltfModel);
+function loadModel(){const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);const onLoad=gltf=>{gltfModel=gltf.scene;modelPivot=new THREE.Group();scene.add(modelPivot);modelPivot.add(gltfModel);
 gltfModel.traverse(ch=>{if(ch.isMesh){ch.castShadow=ch.receiveShadow=true;if(ch.material){ch.material.roughness=.42;ch.material.metalness=.92;ch.material.flatShading=false;if(ch.material.map)ch.material.map.anisotropy=16;}}});
 if(gltf.animations?.length){mixer=new THREE.AnimationMixer(gltfModel);gltf.animations.forEach(c=>mixer.clipAction(c).play());}
 const b0=new THREE.Box3().setFromObject(gltfModel),s0=b0.getSize(new THREE.Vector3()),md=Math.max(s0.x,s0.y,s0.z);
@@ -198,8 +198,8 @@ const bs=new THREE.Box3().setFromObject(gltfModel);gltfModel.position.sub(bs.get
 document.getElementById('loading').style.opacity='0';};
 let horseDone=false;const horseOk=g=>{if(horseDone)return;horseDone=true;onLoad(g);};
 const horseLocal=()=>{if(horseDone)return;loader.load('assets/bronze_horse.glb',horseOk,undefined,e2=>{console.error(e2);document.getElementById('loading').textContent='Horse could not load — check connection';});};
-setTimeout(horseLocal,6000);
-loader.load(ASSET_BASE_URL+'/bronze_horse.glb',horseOk,undefined,e=>{console.error('Remote horse failed, local fallback',e);horseLocal();});}
+horseLocal();
+}
 function createBackgroundShader(){
 const vertexShader=`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}`;
 const fragmentShader=`varying vec2 vUv;uniform float uTime;uniform vec2 uResolution;uniform vec2 uMouse;uniform float uScroll;
@@ -222,7 +222,7 @@ vec3 color=mix(c0s,c1s,t);color=mix(color,mix(c0b,c1b,t),smoothstep(-0.6,0.2,wav
 color+=mix(c0c,c1c,t)*crest*1.4;color*=1.0-dot(uv,uv)*0.12;gl_FragColor=vec4(color,1.0);}`;
 bgMaterial=new THREE.ShaderMaterial({vertexShader,fragmentShader,uniforms:shaderUniforms,depthWrite:false,depthTest:false});
 const m=new THREE.Mesh(new THREE.PlaneGeometry(30,30),bgMaterial);m.position.set(0,0,-8);m.renderOrder=-10;camera.add(m);}
-function onWindowResize(){sizes.width=innerWidth;sizes.height=innerHeight;camera.aspect=sizes.width/sizes.height;camera.updateProjectionMatrix();renderer.setSize(sizes.width,sizes.height);renderer.setPixelRatio(Math.min(devicePixelRatio,2));shaderUniforms.uResolution.value.set(sizes.width,sizes.height);}
+function onWindowResize(){sizes.width=innerWidth;sizes.height=innerHeight;camera.aspect=sizes.width/sizes.height;camera.updateProjectionMatrix();renderer.setSize(sizes.width,sizes.height);renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<768?1.5:2));shaderUniforms.uResolution.value.set(sizes.width,sizes.height);}
 addEventListener('mousemove',e=>{cursorX=e.clientX;cursorY=e.clientY;const ci=document.querySelector('.cursor-inner');ci.style.left=cursorX+'px';ci.style.top=cursorY+'px';targetMouseX=e.clientX/innerWidth*2-1;targetMouseY=e.clientY/innerHeight*2-1;});
 addEventListener('resize',onWindowResize);
 function updateGridDots(scroll){document.querySelectorAll('.grid-dot').forEach((dot,i)=>{const startY=(i*17)%80+10;let speed=90+(i*55)%180;if(i%2===0)speed=-speed;let y=startY+scroll*speed;y=((y%100)+100)%100;dot.style.top=y+'%';});}
@@ -234,7 +234,7 @@ const a2=act(scroll,.28,.40);document.getElementById('slide-2').classList.toggle
 document.getElementById('slide-3').classList.toggle('active',act(scroll,.56,.68));
 document.getElementById('slide-4').classList.toggle('active',act(scroll,.84,1.05));}
 function setupNavigation(){const targets=[0,.34,.62,.94];document.querySelectorAll('.nav-link').forEach((l,i)=>{if(l.getAttribute('href'))return;l.addEventListener('click',e=>{e.preventDefault();scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*targets[i],behavior:'smooth'});}));}
-function animate(){requestAnimationFrame(animate);const dt=clock.getDelta();if(mixer)mixer.update(dt);
+function animate(){requestAnimationFrame(animate);if(document.hidden)return;const dt=clock.getDelta();if(mixer)mixer.update(dt);
 const maxScroll=document.documentElement.scrollHeight-innerHeight;
 const targetScroll=maxScroll>0?scrollY/maxScroll:0;
 currentScroll+=(targetScroll-currentScroll)*.025;
