@@ -233,7 +233,7 @@ const a2=act(scroll,.28,.40);document.getElementById('slide-2').classList.toggle
 ['slide-2-img','slide-2-img2','label-gym','label-member'].forEach(id=>document.getElementById(id).classList.toggle('active',a2));
 document.getElementById('slide-3').classList.toggle('active',act(scroll,.56,.68));
 document.getElementById('slide-4').classList.toggle('active',act(scroll,.84,1.05));}
-function setupNavigation(){const targets=[0,.34,.62,.94];document.querySelectorAll('.nav-link').forEach((l,i)=>{if(l.getAttribute('href'))return;l.addEventListener('click',e=>{e.preventDefault();scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*targets[i],behavior:'smooth'});}));}
+function setupNavigation(){const targets=[0,.34,.62,.94];document.querySelectorAll('.nav-link').forEach((l,i)=>{if(l.getAttribute('href'))return;l.addEventListener('click',e=>{e.preventDefault();scrollTo({top:(document.documentElement.scrollHeight-innerHeight)*targets[i],behavior:'smooth'});});});}
 function animate(){requestAnimationFrame(animate);if(document.hidden)return;const dt=clock.getDelta();if(mixer)mixer.update(dt);
 const maxScroll=document.documentElement.scrollHeight-innerHeight;
 const targetScroll=maxScroll>0?scrollY/maxScroll:0;
